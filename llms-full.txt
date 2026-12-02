@@ -251,6 +251,8 @@ Use this page to find your way around the main areas of the GitKraken Desktop in
 
 Use this page to find your way around the main areas of the GitKraken Desktop interface: the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Each area links to a task guide when you need the full steps.
 
+Use this page to find your way around the main areas of the GitKraken Desktop interface: the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Each area links to a task guide when you need the full steps.
+
 ## Requirements and limits
 
 - Scope: Interface overview, not full task-specific workflows
@@ -1155,6 +1157,8 @@ Learn a basic GitKraken Desktop workflow: clone a repository, create a branch, m
 
 Learn a basic GitKraken Desktop workflow: clone a repository, create a branch, make and stage changes, commit them, push the branch, and merge the work back. These steps are for new Git users who want a practical first path through GitKraken Desktop.
 
+Learn a basic GitKraken Desktop workflow: clone a repository, create a branch, make and stage changes, commit them, push the branch, and merge the work back. These steps are for new Git users who want a practical first path through GitKraken Desktop.
+
 ## Requirements and limits
 
 - The steps cover a basic workflow, not every GitKraken Desktop option or edge case.
@@ -1504,6 +1508,8 @@ Note: This page covers creating, deleting, and filtering files inside a reposito
 
 Note: This page covers creating, deleting, and filtering files inside a repository. To add or remove a remote repository, see Remote Repositories and Pushing/Pulling.
 
+Note: This page covers creating, deleting, and filtering files inside a repository. To add or remove a remote repository, see Remote Repositories and Pushing/Pulling.
+
 Use this page to create files, create folders, delete files, and filter repository contents from inside GitKraken Desktop. It covers both Command Palette and context-menu workflows, plus the `View all files` mode you need when you want to delete or locate files outside the current staged or changed set.
 
 ## Requirements and limits
@@ -1843,7 +1849,7 @@ Sidebar shows rebase confirmation
 
 Rebasing rewrites history but results in a more linear and readable commit tree.
 
-To rebase every branch in a GitHub.com pull request stack at once, right-click a local branch in the stack and select **Rebase all branches in PR stack**. See [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
+To rebase every branch in a GitHub.com pull request stack at once, right-click a local branch in the stack and select **Rebase all branches in PR stack**, which names the stack and its base branch, such as **Rebase all branches in PR stack 11 onto origin/main**. See [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
 
 ### How to rebase a range of commits onto another branch
 
@@ -2608,7 +2614,7 @@ When the stack's base branch gets new commits, rebase the whole stack in one act
 
 1. Start the rebase in one of these ways:
    - In GitHub Pull Request View, click **Rebase stack** above the list of pull requests in the stack.
-   - In the graph or the Left Panel, right-click a local branch in the stack and select **Rebase all branches in PR stack**.
+   - In the graph or the Left Panel, right-click a local branch in the stack and select **Rebase all branches in PR stack**. The menu item names the stack and the branch it rebases onto, such as **Rebase all branches in PR stack 11 onto origin/main**.
 2. Click **Yes, Start Rebase** to confirm. The confirmation also tells you if GitKraken Desktop must first stash your changes, check out the top branch of the stack, or create local branches for pull requests that have none yet.
 3. If a conflict stops the rebase, resolve it and continue the rebase as usual.
 4. When the rebase finishes, click **Force Push** to update the stack's remote branches, or **No** to keep them as they are.
@@ -5042,7 +5048,7 @@ Use this page to install, initialize, and manage Git LFS in GitKraken Desktop wh
 - GitKraken Desktop requirement: Version 7.0.0 or later
 - Setup limitation: Git must be installed for Git LFS workflows even though GitKraken Desktop does not usually require Git for basic use
 - Tracking limitation: New tracking patterns apply only to new files unless existing files are removed and re-added
-- Auto behavior: GitKraken Desktop runs an LFS pull automatically after clone or submodule initialization. After you finish a merge, cherry-pick, revert, or rebase, or abort a merge or rebase, it downloads any LFS files that are still missing
+- Auto behavior: GitKraken Desktop runs an LFS pull automatically after clone or submodule initialization. After you finish a merge, cherry-pick, revert, or rebase, or abort a merge or rebase, it downloads only the LFS files that are still missing
 - Destructive action warning: `git lfs prune` removes unreferenced LFS objects and should be used carefully
 
 | Requirement | Needed? | Notes |
@@ -9041,6 +9047,8 @@ sudo chmod +x /usr/local/bin/docker-compose
 ```
 
 ## How to install Docker CE on RHEL7
+
+Follow the steps for a server with internet access, or for one without it.
 
 ### How to install on RHEL7 with internet access
 
