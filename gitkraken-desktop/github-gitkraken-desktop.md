@@ -11,13 +11,13 @@ git_hosts: [GitHub]
 integrations: [GitHub]
 hosted_variant: cloud
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [github, integration, oauth, ssh, pull-requests]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to connect GitKraken Desktop to GitHub for sign-in, repository access, SSH setup, pull request work, and account management on GitHub.com. If repositories or remotes are missing after you connect, see [How to fix missing repositories or remotes](#how-to-fix-missing-repositories-or-remotes).
 
@@ -234,7 +234,7 @@ In Pull Request View, you can edit:
 
 To review the files affected by a pull request, click <kbd>Review on GitKraken.dev</kbd> below the number of changed files. The pull request opens in GitKraken Code Review in your browser. For other ways to start a review, see [How to review pull requests with GitKraken Code Review](/working-with-repositories/pull-requests/#how-to-review-pull-requests-with-gitkraken-code-review).
 
-If the pull request is part of a stack, the Pull Request View header shows its position in the stack, with arrows to move between the pull requests in the stack. For details, see [stacked pull requests](/working-with-repositories/pull-requests/).
+If the pull request is part of a stack, the Pull Request View header shows its position in the stack, with arrows to move between the pull requests in the stack. Click **Rebase stack** above the list of stacked pull requests to rebase every branch in the stack. For details, see [stacked pull requests](/gitkraken-desktop/pull-requests/) and [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
 
 ### How to accept or reject code suggestions
 

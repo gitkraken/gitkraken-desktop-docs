@@ -11,13 +11,13 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [submodules, git, update, nested-repos, repositories]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to add, update, initialize, and manage Git submodules in GitKraken Desktop when one repository needs to reference another repository at a fixed commit. You can also change the commit the parent repository points to and turn on automatic submodule updates.
 
@@ -147,9 +147,9 @@ Possible submodule states and how to resolve them:
 - **Added but not initialized**: Right-click the submodule and select <kbd>Initialize *[submodule]*</kbd>.
 - **Added and initialized but not committed**: Commit the submodule folder and update `.gitmodules`.
 
-Before an action that can move or reset your submodules, such as a checkout, rebase, reset, or undo, GitKraken Desktop checks them and asks first:
+Before an action that can move or reset your submodules, such as a checkout, merge, pull, rebase, cherry-pick, revert, applying a Cloud Patch, reset, or undo, GitKraken Desktop checks them and asks first:
 
-- **A submodule is checked out at a commit that is not staged**: The action can move the submodule back to the commit the repository records, which leaves a commit made only in the submodule on no branch. Click **Stage and Continue** to stage the submodule's commit first, **Continue** to go on without staging, or **Cancel**. If the action would move the submodule back even after staging, only **Continue** and **Cancel** appear.
+- **A submodule is checked out at a commit that is not staged**: The action can move the submodule back to the commit the repository records, which leaves a commit made only in the submodule on no branch. GitKraken Desktop asks only when no branch or tag in the submodule holds that commit. For any action other than a checkout, it also asks only when **Keep submodules up to date** is on. Click **Stage and Continue** to stage the submodule's commit first, **Continue** to go on without staging, or **Cancel**. If staging would not keep the submodule at that commit, for example during a merge or when other changes are stashed too, only **Continue** and **Cancel** appear.
 - **A submodule has changes that will be lost**: With **Keep submodules up to date** on, **Discard all changes**, a hard reset, and some undo and redo actions throw away edits inside a submodule. GitKraken Desktop names each affected submodule. Click **Continue** to go on or **Cancel** to keep the edits. Undo cannot bring them back.
 - **A submodule has a merge conflict**: GitKraken Desktop cannot stash your changes and stops the action with **Error Creating Stash**. Resolve the conflict, then try again.
 

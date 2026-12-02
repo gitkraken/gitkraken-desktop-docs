@@ -11,17 +11,17 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [branches, merge, rebase, conflicts, squash]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to create, rename, delete, merge, and rebase branches in GitKraken Desktop, resolve merge conflicts, and set up an external merge tool. Compare merge-based and rebase-based workflows to choose the right history strategy for your branch.
 
-**Key constraints**
+**Key constraints:**
 - Merge strategy: Use merge to preserve branch history; use rebase to move commits onto a new base and keep history more linear
 - Merge conflict editor: The in-app merge conflict output editor requires a paid GitKraken license
 - Squash merge behavior: With **Squash** enabled, GitKraken Desktop stages the merge result but does not create the final commit automatically
@@ -60,7 +60,7 @@ Looking for a quick summary? See [how GitKraken solves merge conflicts](https://
 1. Drag the source branch onto the target branch and select **Rebase**.
 2. Resolve any conflicts if prompted, then confirm.
 
-To delete a branch, first check out a different branch, then right-click the target branch and select **Delete**. Use <kbd>Shift</kbd> or <kbd>Cmd</kbd>/<kbd>Ctrl</kbd> in the Left Panel to select and delete multiple branches at once.
+To delete a branch, first check out a different branch, then right-click the target branch and select **Delete**. Use <kbd>Shift</kbd> or <kbd>Ctrl/⌘</kbd> in the Left Panel to select and delete multiple branches at once.
 
 ***
 
@@ -107,7 +107,7 @@ Right-click the branch label or use the Left Panel to rename the current branch.
   <figcaption style="text-align:center; color:#888">Rename a branch from the graph or Left Panel</figcaption>
 </figure>
 
-You can also rename a branch from the Command Palette (<kbd>Cmd</kbd>/<kbd>Ctrl</kbd> + <kbd>P</kbd>):
+You can also rename a branch from the Command Palette (<kbd>Ctrl/⌘ + P</kbd>):
 
 <figure>
   <img src="/wp-content/uploads/rename-branch-command-palette@2x.png" class="help-center-img img-bordered" alt="Command Palette in GitKraken Desktop showing filtered results for 'Rename Branch'">
@@ -125,7 +125,7 @@ If the branch is checked out in a [worktree](/gitkraken-desktop/worktrees/), its
 
 Use multi-select in the Left Panel to delete several branches at once:
 - <kbd>Shift</kbd> to select a range
-- <kbd>&#8984;</kbd> / <kbd>Ctrl</kbd> to select specific branches
+- <kbd>Ctrl/⌘</kbd> to select specific branches
 
 <figure>
   <img src="/wp-content/uploads/multi-delete-branches.gif" class="help-center-img img-bordered" alt="Confirmation prompt for deleting multiple local branches in GitKraken Desktop">
@@ -256,7 +256,7 @@ Use checkboxes or click <button class='button button--success button--ui button-
 After resolving, save and commit the output.
 
 <div class='callout callout--basic'>
-  <p><strong>Tip:</strong> Use <kbd>Cmd</kbd>/<kbd>Ctrl</kbd> + <kbd>F</kbd> to search inside the Merge Tool.</p>
+  <p><strong>Tip:</strong> Use <kbd>Ctrl/⌘ + F</kbd> to search inside the Merge Tool.</p>
 </div>
 
 <figure>
@@ -347,13 +347,15 @@ To rebase:
 
 Rebasing rewrites history but results in a more linear and readable commit tree.
 
+To rebase every branch in a GitHub.com pull request stack at once, right-click a local branch in the stack and select **Rebase all branches in PR stack**. See [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
+
 ### How to rebase a range of commits onto another branch
 
 You can rebase a specific range of commits onto another branch without performing a full interactive rebase. Use this to move only a subset of commits from your current branch onto a target branch.
 
 GitKraken Desktop provides 2 ways to do this:
 
-**Option 1: Multi-select a range of commits**
+**Option 1:** Multi-select a range of commits:
 1. Check out the target branch.
 2. In the Commit Graph, hold <kbd>Shift</kbd> and click to select a range of commits on the source branch.
 3. Right-click the base branch and select **Rebase N commits onto [branch]**.
@@ -363,7 +365,7 @@ GitKraken Desktop provides 2 ways to do this:
   <figcaption style="text-align:center; color:#888">Right-click the target branch after selecting a commit range to rebase</figcaption>
 </figure>
 
-**Option 2: Select a single pivot commit**
+**Option 2:** Select a single pivot commit:
 1. Select one commit in the middle of your current branch. The commits between the selected commit and the head of the branch must not include a merge commit.
 2. Right-click the target branch.
 3. Select **Rebase N commits onto [branch]**.
