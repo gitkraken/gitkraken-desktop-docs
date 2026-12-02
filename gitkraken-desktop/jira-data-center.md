@@ -11,14 +11,14 @@ git_hosts: [Jira Data Center]
 integrations: [Jira Data Center]
 hosted_variant: self-hosted
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [jira-data-center, issues, pat, self-hosted, jql]
 taxonomy:
     category: gitkraken-desktop
 ---
 
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to connect GitKraken Desktop to Jira Data Center so you can preview, create, and manage Jira issues from the Left Panel. This integration requires an Advanced subscription tier or higher, supports Jira Data Center 8.4 or newer, and uses a Personal Access Token instead of the Jira Cloud authorization flow.
 
@@ -103,11 +103,11 @@ The Jira Data Center integration includes the same functionality as the Jira Clo
     <p><strong>Use the in-app Jira workflow when:</strong> you want issue preview, issue creation, and issue-based branching inside GitKraken Desktop. <strong>Don't rely on it alone when:</strong> you need Jira administration or broader project workflows outside the integration scope.</p>
 </div>
 
-- [Preview Jira Issues](/integrations/jira/#preview-jira-issues)
-- [View Jira Issue Details](/integrations/jira/#view-jira-issue-details)
-- [Create New Jira Issue](/integrations/jira/#create-new-jira-issue)
-- [Create Filters](/integrations/jira/#create-filters)
-- [Create Branch from Issue](/integrations/jira/#create-branches-from-issue)
-- [Copy Issue link or View in Jira](/integrations/jira/#copy-issue-link-or-view-in-jira)
+- [Preview Jira Issues](/gitkraken-desktop/jira/#how-to-preview-jira-issues)
+- [View Jira Issue Details](/gitkraken-desktop/jira/#how-to-view-jira-issue-details)
+- [Create New Jira Issue](/gitkraken-desktop/jira/#how-to-create-a-new-jira-issue)
+- [Create Filters](/gitkraken-desktop/jira/#how-to-create-jira-filters)
+- [Create Branch from Issue](/gitkraken-desktop/jira/#how-to-create-branches-from-jira-issues)
+- [Copy Issue link or View in Jira](/gitkraken-desktop/jira/#how-to-copy-an-issue-link-or-open-it-in-jira)
 
-For more information on each feature, refer to the [Jira Cloud integration guide](/integrations/jira).
+For more information on each feature, refer to the [Jira Cloud integration guide](/gitkraken-desktop/jira/).

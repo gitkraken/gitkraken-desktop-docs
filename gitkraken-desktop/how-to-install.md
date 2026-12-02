@@ -64,7 +64,7 @@ If you want to use advanced features such as the terminal, experimental tools, o
 Below are platform-specific installation instructions and system requirements.
 
 <div class='callout callout--basic'>
-    <p>Looking for <em>GitKraken On-Premise Self-Hosted</em> installation instructions? Please begin with our <a href="/enterprise/system-requirements">On-Premise System Requirements</a> page.</p>
+    <p>Looking for <em>GitKraken On-Premise Self-Hosted</em> installation instructions? Please begin with our <a href="/gitkraken-desktop/system-requirements/">On-Premise System Requirements</a> page.</p>
 </div>
 
 ---

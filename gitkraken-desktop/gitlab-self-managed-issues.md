@@ -11,14 +11,14 @@ git_hosts: [GitLab Self-Managed]
 integrations: [GitLab Self-Managed]
 hosted_variant: self-hosted
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [gitlab-self-managed, issues, self-hosted, filters, branching]
 taxonomy:
     category: gitkraken-desktop
 ---
 
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to connect GitKraken Desktop to GitLab Self-Managed Issues so you can preview, manage, filter, and branch from issues alongside your repository work. This integration shares the GitLab Self-Managed connection, requires GitLab Self-Managed 13.1 or newer, and is view-only for Community users.
 
@@ -59,7 +59,7 @@ Use this page to connect GitKraken Desktop to GitLab Self-Managed Issues so you 
 2. Open the **ISSUES** section in the Left Panel to load issues from the connected instance.
 3. Preview, filter, and open issue details directly in GitKraken Desktop.
 
-To edit issues, create issue-based branches, or open issues in GitLab Self-Managed, use the same workflows documented for [GitLab Issues](/integrations/gitlab-issues/).
+To edit issues, create issue-based branches, or open issues in GitLab Self-Managed, use the same workflows documented for [GitLab Issues](/gitkraken-desktop/gitlab-issues/).
 
 ---
 
@@ -73,7 +73,7 @@ The GitLab Self-Managed and GitLab Self-Managed Issues integrations share the sa
 
 Set up the integration from the ISSUES section in the Left Panel or from <kbd>Preferences > Integrations</kbd>.
 
-Follow these [GitLab Self-Managed authentication steps](/integrations/gitlab-self-hosted/#gitlab-self-managed-authentication) to connect your instance.
+Follow these [GitLab Self-Managed authentication steps](/gitkraken-desktop/gitlab-self-hosted/#how-to-authenticate-with-gitlab-self-managed) to connect your instance.
 
 ---
 
@@ -85,9 +85,9 @@ Once connected, the GitLab Self-Managed Issues integration provides the same fun
     <p><strong>Use the in-app issue workflow when:</strong> you want issue context, filtering, and branching without leaving GitKraken Desktop. <strong>Don't rely on it alone when:</strong> you need broader project-management features outside the issue workflows documented here.</p>
 </div>
 
-- [Preview GitLab Issues](/integrations/gitlab-issues/#preview-gitlab-issues)
-- [View and Edit GitLab Issue Details](/integrations/gitlab-issues/#view-and-edit-gitlab-issue-details)
-- [Create GitLab Issues](/integrations/gitlab-issues/#create-new-gitlab-issue)
-- [Create GitLab Filters](/integrations/gitlab-issues/#create-filters)
-- [Create Branch from Issue](/integrations/gitlab-issues/#create-branches-from-issue)
-- [Shortcuts to view Issues in GitLab](/integrations/gitlab-issues/#copy-issue-link-or-view-in-gitlab)
+- [Preview GitLab Issues](/gitkraken-desktop/gitlab-issues/#how-to-preview-gitlab-issues)
+- [View and Edit GitLab Issue Details](/gitkraken-desktop/gitlab-issues/#how-to-view-and-edit-gitlab-issue-details)
+- [Create GitLab Issues](/gitkraken-desktop/gitlab-issues/#how-to-create-a-new-gitlab-issue)
+- [Create GitLab Filters](/gitkraken-desktop/gitlab-issues/#how-to-create-gitlab-issue-filters)
+- [Create Branch from Issue](/gitkraken-desktop/gitlab-issues/#how-to-create-branches-from-gitlab-issues)
+- [Shortcuts to view Issues in GitLab](/gitkraken-desktop/gitlab-issues/#how-to-copy-an-issue-link-or-open-it-in-gitlab)

@@ -11,13 +11,13 @@ git_hosts: [GitLab Self-Managed]
 integrations: [GitLab Self-Managed]
 hosted_variant: self-hosted
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [gitlab-self-managed, self-hosted, pat, ssh, pull-requests]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to connect GitKraken Desktop to a GitLab Self-Managed server so you can authenticate with a personal access token, manage SSH keys, discover repositories, and work with pull requests in your self-hosted GitLab environment. This integration requires a Pro subscription tier or higher.
 
@@ -63,7 +63,7 @@ To configure SSH access after connecting:
 - In <kbd>Preferences > Integrations</kbd>, click **Generate SSH key and add to GitLab** to generate and upload a key automatically.
 - Or click **Add key to GitLab** to upload your existing SSH default.
 
-Once connected, GitKraken Desktop lets you clone from your self-hosted repository list, add remotes, and create or view pull requests. To manage more than one GitLab Self-Managed account, use multiple [profiles](/start-here/profiles) with a GitKraken Pro plan.
+Once connected, GitKraken Desktop lets you clone from your self-hosted repository list, add remotes, and create or view pull requests. To manage more than one GitLab Self-Managed account, use multiple [profiles](/gitkraken-desktop/profiles/) with a GitKraken Pro plan.
 
 ### What the GitLab Self-Managed integration lets you do
 
@@ -73,7 +73,7 @@ Once connected, GitKraken Desktop lets you clone from your self-hosted repositor
 - Clone from your GitLab Self-Managed repository list.
 - Add and manage remotes for GitLab Self-Managed.
 - Create and view pull requests.
-- Manage [GitLab Self-Managed Issues](/integrations/gitlab-self-managed-issues/).
+- Manage [GitLab Self-Managed Issues](/gitkraken-desktop/gitlab-self-managed-issues/).
 
 ***
 
@@ -142,7 +142,7 @@ You can also:
 
 ## How to connect multiple GitLab Self-Managed accounts
 
-GitKraken supports one GitLab Self-Managed account per profile. Use multiple [profiles](/start-here/profiles) with GitKraken Pro to manage separate accounts.
+GitKraken supports one GitLab Self-Managed account per profile. Use multiple [profiles](/gitkraken-desktop/profiles/) with GitKraken Pro to manage separate accounts.
 
 <div class='callout callout--basic'>
   <p><strong>Use multiple profiles when:</strong> you need to switch between separate GitLab Self-Managed servers or identities. <strong>Don't use multiple profiles when:</strong> one self-hosted account already covers the repositories you need to manage.</p>

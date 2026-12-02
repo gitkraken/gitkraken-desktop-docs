@@ -11,14 +11,14 @@ git_hosts: [GitHub Enterprise Server]
 integrations: [GitHub Enterprise Server]
 hosted_variant: self-hosted
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [github-enterprise-server, issues, self-hosted, filters, branching]
 taxonomy:
     category: gitkraken-desktop
 ---
 
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 This page explains how GitKraken Desktop connects to GitHub Enterprise Server Issues so you can preview, filter, and create issues alongside your repository work. Use it when you already work with GitHub Enterprise Server and want issue access inside GitKraken Desktop instead of switching to the web interface.
 
@@ -55,7 +55,7 @@ The GitHub Enterprise Server integration and GitHub Enterprise Server Issues int
 
 You can set up the integration from the ISSUES section in the Left Panel or from <kbd>Preferences > Integrations</kbd>.
 
-Follow these [GitHub Enterprise authentication steps](/integrations/github-enterprise/#github-enterprise-authentication) to connect your instance.
+Follow these [GitHub Enterprise authentication steps](/gitkraken-desktop/github-enterprise/#how-to-connect-github-enterprise-server) to connect your instance.
 
 ---
 
@@ -67,9 +67,9 @@ Once connected, this integration offers the same features as the GitHub Issues i
     <p><strong>Use the in-app issue workflow when:</strong> you want preview, filtering, and issue-based actions inside GitKraken Desktop. <strong>Don't rely on it alone when:</strong> you need broader enterprise issue-management features outside the workflow covered here.</p>
 </div>
 
-- [Preview GitHub Issues](/integrations/github-issues/#preview-github-issues)
-- [View and Edit GitHub Issue Details](/integrations/github-issues/#view-and-edit-github-issue-details)
-- [Create GitHub Issues](/integrations/github-issues/#create-new-github-issue)
-- [Create GitHub Filters](/integrations/github-issues/#create-filters)
-- [Create Branch from Issue](/integrations/github-issues/#create-branches-from-issue)
-- [Shortcuts to view Issues in GitHub](/integrations/github-issues/#copy-issue-link-or-view-in-github)
+- [Preview GitHub Issues](/gitkraken-desktop/github-issues/#how-to-preview-github-issues)
+- [View and Edit GitHub Issue Details](/gitkraken-desktop/github-issues/#how-to-view-and-edit-github-issue-details)
+- [Create GitHub Issues](/gitkraken-desktop/github-issues/#how-to-create-a-new-github-issue)
+- [Create GitHub Filters](/gitkraken-desktop/github-issues/#how-to-create-github-issue-filters)
+- [Create Branch from Issue](/gitkraken-desktop/github-issues/#how-to-create-branches-from-github-issues)
+- [Shortcuts to view Issues in GitHub](/gitkraken-desktop/github-issues/#how-to-copy-an-issue-link-or-open-it-in-github)

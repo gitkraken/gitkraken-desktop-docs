@@ -11,14 +11,14 @@ git_hosts: [Jira Cloud]
 integrations: [Jira Cloud]
 hosted_variant: both
 status: sunset
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: false
 tags: [timelines, legacy, sunset, jira]
 taxonomy:
     category: gitkraken-desktop
 ---
 
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 <div class='callout callout--danger'>
     <p>GitKraken Boards and GitKraken Timelines sunset at the end of 2022. Read our <a href="https://www.gitkraken.com/boards-and-timelines" target="_blank">full announcement and FAQ</a> to learn more.</p>
@@ -66,7 +66,5 @@ You can also select a specific timeline to open from the drop-down menu. Clickin
 ## How to remove Timelines from the toolbar
 
 To remove Timelines from the toolbar, go to <em class='context-menu'>Preferences <i class='fa fa-caret-right'></i> UI Preferences</em> and clear _Show Timelines button in toolbar_.
-
-[Learn more](/timelines/overview/) about Timelines.
 
 ***

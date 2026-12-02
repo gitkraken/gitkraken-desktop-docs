@@ -88,9 +88,9 @@ OpenCode and Gemini CLI can run in fully air-gapped environments when they are c
 Get answers about integrations, platforms, accounts, and everyday tasks.
 
 ### Does GitKraken support TFS, Visual Studio Team Services, or Azure DevOps?
-Yes. GitKraken Desktop integrates with [Azure DevOps](/integrations/azure-devops/). For TFS, clone the repository manually using <kbd>File > Clone Repo</kbd> and provide the HTTPS URL. On macOS or Linux, enable _Basic Authentication_ in IIS for TFS. If password authentication fails, use a personal access token (PAT).
+Yes. GitKraken Desktop integrates with [Azure DevOps](/gitkraken-desktop/azure-devops/). For TFS, clone the repository manually using <kbd>File > Clone Repo</kbd> and provide the HTTPS URL. On macOS or Linux, enable _Basic Authentication_ in IIS for TFS. If password authentication fails, use a personal access token (PAT).
 
-For more information, see [SSH and HTTPS authentication](/integrations/authentication).
+For more information, see [SSH and HTTPS authentication](/gitkraken-desktop/authentication/).
 
 ### What Linux distributions are supported?
 GitKraken Desktop supports:
@@ -101,7 +101,7 @@ GitKraken Desktop supports:
 Other distributions may work but are not officially supported.
 
 ### Can I use multiple GitHub/GitLab/Bitbucket/Azure DevOps accounts?
-Yes, with a paid license. Use [Profiles](/start-here/profiles) to configure separate integrations for each account.
+Yes, with a paid license. Use [Profiles](/gitkraken-desktop/profiles/) to configure separate integrations for each account.
 
 ### How do I change my commit avatar?
 GitKraken Desktop shows the [Gravatar](https://gravatar.com/) linked to the email address in your `.gitconfig`. To change your avatar, update your Gravatar.
@@ -166,7 +166,7 @@ Make sure you are signed in with the email address associated with your subscrip
 
 ### Why can’t GitKraken connect to the internet (firewall or proxy)?
 - GitKraken Desktop works with most firewalls, but some proxy auto-config (PAC) files or proxy settings need manual configuration.
-- Use `http.proxy` or `remote.<name>.proxy` in Git config. See [Authentication](/integrations/authentication).
+- Use `http.proxy` or `remote.<name>.proxy` in Git config. See [Authentication](/gitkraken-desktop/authentication/).
 
 ### Why is the graph missing commits or showing errors?
 Run `git gc` in a terminal, or clone the repository into a new directory.

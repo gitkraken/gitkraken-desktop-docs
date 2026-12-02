@@ -57,7 +57,7 @@ To configure SSH access after connecting:
 - In <kbd>Preferences > Integrations</kbd>, click **Generate SSH key and add to GitHub Enterprise Server** to generate and upload a new key automatically.
 - Or click **Add key to GitHub Enterprise Server** to upload your existing SSH default.
 
-Once connected, you can browse repositories when cloning, add remotes, and create and view pull requests from within GitKraken Desktop. GitKraken Desktop supports one GitHub Enterprise Server account per profile. Use multiple [profiles](/start-here/profiles) to work with more than one account.
+Once connected, you can browse repositories when cloning, add remotes, and create and view pull requests from within GitKraken Desktop. GitKraken Desktop supports one GitHub Enterprise Server account per profile. Use multiple [profiles](/gitkraken-desktop/profiles/) to work with more than one account.
 
 ### What you can do after connecting
 
@@ -132,7 +132,7 @@ You can:
 
 ## How to use multiple GitHub Enterprise Server accounts
 
-GitKraken supports one GitHub Enterprise Server account per profile. Use [multiple profiles](/start-here/profiles) to switch between accounts.
+GitKraken supports one GitHub Enterprise Server account per profile. Use [multiple profiles](/gitkraken-desktop/profiles/) to switch between accounts.
 
 <div class='callout callout--basic'>
     <p><strong>Use multiple profiles when:</strong> you need to switch between separate enterprise servers or distinct enterprise identities. <strong>Don't use multiple profiles when:</strong> one enterprise account already covers the repositories you work with.</p>

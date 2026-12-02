@@ -59,7 +59,7 @@ Use this page to connect GitKraken Desktop to GitHub for sign-in, repository acc
 
 **To review a pull request:** Right-click the pull request in the Left Panel and select **Review on GitKraken.dev**. The pull request opens in GitKraken Code Review in your browser.
 
-To use multiple GitHub accounts, [connect another GitHub account](#how-to-connect-multiple-github-accounts) and switch between them, or create separate [profiles](/start-here/profiles) in GitKraken Desktop (Pro plan required).
+To use multiple GitHub accounts, [connect another GitHub account](#how-to-connect-multiple-github-accounts) and switch between them, or create separate [profiles](/gitkraken-desktop/profiles/) in GitKraken Desktop (Pro plan required).
 
 With the GitHub integration, you can:
 
@@ -301,4 +301,4 @@ Each GitKraken Desktop profile uses one GitHub account at a time. You can connec
 2. To add an account, click **Connect another GitHub account** and log in with that account in your browser.
 3. To switch accounts, click **Use a different GitHub account for this profile** and choose the account.
 
-With a Pro plan, you can also use <a href="/start-here/profiles">multiple profiles</a>. You can associate each profile with a different GitHub account, then switch accounts by switching profiles.
+With a Pro plan, you can also use <a href="/gitkraken-desktop/profiles/">multiple profiles</a>. You can associate each profile with a different GitHub account, then switch accounts by switching profiles.

@@ -11,13 +11,13 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [terminal, shell, git, commands, auto-complete]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to run commands in the open repository or worktree from the GitKraken Desktop in-app terminal. You can open several terminal tabs, use command and flag autocomplete, keep separate terminals for each worktree, run coding agents manually, and change the shell and terminal appearance.
 
@@ -33,7 +33,7 @@ Use this page to run commands in the open repository or worktree from the GitKra
 - Focus: The terminal output dims while you work elsewhere in the app. Turn this off with **Dim terminal when unfocused** in <kbd>Preferences &gt; In-App Terminal</kbd>
 - Coding agents: You can run supported or unsupported coding agent CLIs manually in the embedded terminal
 
-To get started, open a repository and click the Terminal <i class="fa fa-terminal" aria-hidden="true"></i> button in the toolbar, or search for "terminal" using the <a href="/working-with-repositories/command-palette">Command Palette</a>.
+To get started, open a repository and click the Terminal <i class="fa fa-terminal" aria-hidden="true"></i> button in the toolbar, or search for "terminal" using the <a href="/gitkraken-desktop/command-palette/">Command Palette</a>.
 
 ***
 

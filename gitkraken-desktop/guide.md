@@ -127,7 +127,7 @@ After editing, select the <kbd>//WIP</kbd> node to view unstaged changes. To sta
 
 Then enter a commit message and click <button class='button button--success button--ui button--nolink'>Commit Changes to 1 File</button>.
 
-Learn more about [staging](/working-with-commits/staging) and [committing](/working-with-commits/commits).
+Learn more about [staging](/gitkraken-desktop/staging/) and [committing](/gitkraken-desktop/commits/).
 
 ### How to merge back to main
 

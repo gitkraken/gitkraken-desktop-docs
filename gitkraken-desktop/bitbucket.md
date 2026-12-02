@@ -11,13 +11,13 @@ git_hosts: [Bitbucket]
 integrations: [Bitbucket]
 hosted_variant: cloud
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [bitbucket, integration, oauth, ssh, pull-requests]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to connect GitKraken Desktop to Bitbucket.org for repository discovery, SSH setup, clone and remote workflows, and pull request activity.
 
@@ -163,7 +163,7 @@ You can still enter repository URLs manually.
 
 ## How to connect multiple Bitbucket accounts
 
-GitKraken Desktop supports 1 Bitbucket account per profile. With GitKraken Pro, use multiple [profiles](/start-here/profiles) to manage several Bitbucket identities.
+GitKraken Desktop supports 1 Bitbucket account per profile. With GitKraken Pro, use multiple [profiles](/gitkraken-desktop/profiles/) to manage several Bitbucket identities.
 
 <div class='callout callout--basic'>
   <p><strong>Use multiple profiles when:</strong> you need separate Bitbucket identities or workspaces in the same GitKraken Desktop install. <strong>Do not use multiple profiles when:</strong> one Bitbucket account already covers the repositories you work with.</p>

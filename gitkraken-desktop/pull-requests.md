@@ -153,6 +153,11 @@ When the stack's base branch gets new commits, rebase the whole stack in one act
 3. If a conflict stops the rebase, resolve it and continue the rebase as usual.
 4. When the rebase finishes, click **Force Push** to update the stack's remote branches, or **No** to keep them as they are.
 
+<figure>
+  <img src="/wp-content/uploads/gkd-pr-stack-rebase-01@2x.png" style="max-width: 75%; height: auto; margin: 0 auto;" class="help-center-img img-bordered" alt="The stack panel in GitHub Pull Request View with the Rebase stack button highlighted above three stacked pull requests, from the viewed pull request down to the main branch they are built on.">
+  <figcaption style="color:#888; text-align:center">Rebase the whole stack from GitHub Pull Request View</figcaption>
+</figure>
+
 To reverse a stack rebase, click **Undo** in the toolbar. One undo moves every rebased local branch back but leaves remote branches you already force pushed as they are. See [How to Undo and Redo Git Actions](/gitkraken-desktop/undo-and-redo/).
 
 If **Rebase stack** is disabled, hover over it to see why. For example, the stack's remote base branch is missing until you fetch, or a rebase is still in progress.

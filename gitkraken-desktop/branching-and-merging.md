@@ -77,7 +77,7 @@ Create a new branch when working on a feature or fix. Right-click any commit to 
   <figcaption style="text-align:center; color:#888">Create a branch by right-clicking on a commit</figcaption>
 </figure>
 
-A branch is a pointer to a specific commit. Use branches to isolate changes from the main codebase. Consider adopting [GitFlow](/git-workflows-and-extensions/git-flow) for structured branching strategies.
+A branch is a pointer to a specific commit. Use branches to isolate changes from the main codebase. Consider adopting [GitFlow](/gitkraken-desktop/git-flow/) for structured branching strategies.
 
 ### How to check out a branch
 

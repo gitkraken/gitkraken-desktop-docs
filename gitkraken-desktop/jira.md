@@ -11,14 +11,14 @@ git_hosts: [Jira Cloud, Jira Data Center]
 integrations: [Jira Cloud, Jira Data Center]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [jira, issues, jql, branching, integration]
 taxonomy:
     category: gitkraken-desktop
 ---
 
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to connect GitKraken Desktop to Jira Cloud or Jira Data Center so you can preview, create, edit, filter, and branch from Jira issues alongside your repository work. Jira is view-only for Community users, while paid GitKraken subscriptions unlock the full issue management workflow.
 
@@ -182,4 +182,4 @@ Click the <kbd><i class="fa fa-ellipsis-v"></i></kbd> icon on an issue card to c
 
 ## More Jira integration options
 
-For deeper integration between Git and Jira, see <a href="/integrations/git-integration-for-jira">Git Integration for Jira</a>.
+For deeper integration between Git and Jira, see <a href="/gitkraken-desktop/git-integration-for-jira/">Git Integration for Jira</a>.

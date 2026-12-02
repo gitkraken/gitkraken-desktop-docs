@@ -11,17 +11,17 @@ git_hosts: [GitHub]
 integrations: [GitHub]
 hosted_variant: cloud
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [fork, github, remotes, repositories, integration]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to fork GitHub or GitHub Enterprise Server repositories from GitKraken Desktop and add the fork as a remote without leaving the app. Forking is useful when you need your own copy of a repository to contribute changes, open pull requests, or maintain a separate version of a project.
 
-With the [GitHub integration](/gitkraken-desktop/github-gitkraken-desktop/) or [GitHub Enterprise Server integration](/integrations/github-enterprise/), you can fork repositories directly from GitKraken Desktop.
+With the [GitHub integration](/gitkraken-desktop/github-gitkraken-desktop/) or [GitHub Enterprise Server integration](/gitkraken-desktop/github-enterprise/), you can fork repositories directly from GitKraken Desktop.
 
 ## Requirements and limits
 
@@ -53,7 +53,7 @@ The fork appears in the Left Panel under **Remote** and is ready to use for push
 
 ## How to fork a repository
 
-1. [Open the repository](/working-with/open-clone-init/#opening-an-existing-project) you want to fork.
+1. [Open the repository](/gitkraken-desktop/open-clone-init/#how-to-open-an-existing-project) you want to fork.
 2. In the Left Panel, hover over <em class='context-menu'><img alt="" src='/wp-content/uploads/gk-remote-icon.svg' style='height:1em;'> Remote</em> and click the <button class='button button--success button--ui button--nolink'>+</button> icon.
 3. Select the <kbd>GitHub.com</kbd> or <kbd>GitHub Enterprise Server</kbd> tab.
 
@@ -94,4 +94,4 @@ GitKraken Desktop will detect the existing fork and offer to add it.
 
 Click <button class='button button--success button--ui button--nolink'>Add this Remote</button> to link your fork.
 
-You can also [add any remote](/working-with/pushing-and-pulling/#adding-remotes) manually using an HTTPS or SSH URL.
+You can also [add any remote](/gitkraken-desktop/pushing-and-pulling/#how-to-add-a-remote) manually using an HTTPS or SSH URL.

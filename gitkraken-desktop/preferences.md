@@ -97,7 +97,7 @@ On Windows, if your global `.gitconfig` has no `core.autocrlf` value, GitKraken 
 
 Each profile keeps its own settings, tabs, and integrations, so you can keep separate setups when you work with more than one account.
 
-See [how to create and switch profiles](/start-here/profiles).
+See [how to create and switch profiles](/gitkraken-desktop/profiles/).
 
 ***
 
@@ -164,7 +164,7 @@ Control product and marketing messages:
 ## How UI customization preferences work
 
 Change the theme and how the Commit Graph looks:
-- [Themes](/start-here/themes)
+- [Themes](/gitkraken-desktop/themes/)
 - Notification location
 - Date/time locale and formatting
 - Author initials or avatars
@@ -226,7 +226,7 @@ These settings apply only to the open repository, so you can configure each repo
 - [Gitflow](/gitkraken-desktop/git-flow/)
 - [Git Hooks](/gitkraken-desktop/githooks/)
 - [LFS](/gitkraken-desktop/git-lfs/)
-- [Commit settings](/working-with-commits/commits/)
+- [Commit settings](/gitkraken-desktop/commits/)
 - [Issues](/gitkraken-desktop/jira/)
 - [Team View](/gitkraken-desktop/team-view/)
 - [Submodules](/gitkraken-desktop/submodules/#keep-submodules-up-to-date)

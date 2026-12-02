@@ -11,13 +11,13 @@ git_hosts: [n/a]
 integrations: []
 hosted_variant: self-hosted
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [self-hosted, docker, install, linux, on-premise]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to install GitKraken Self-Hosted Server on a Linux host with Docker and Docker Compose. It covers the initial server setup flow, offline installation notes, and platform-specific Docker installation steps for CentOS, Ubuntu, and RHEL7 before you bring the GitKraken services online.
 
@@ -235,6 +235,7 @@ sudo mv docker-compose-Linux-x86_64 /usr/local/bin/docker-compose
 6. Apply executable permissions:
 ```bash
 sudo chmod +x /usr/local/bin/docker-compose
+```
 
 <a id="install_rhel7"></a>
 
@@ -338,7 +339,7 @@ Edit or create the `/etc/docker/daemon.json` file:
 sudo systemctl start docker
 ```
 
-8. Proceed to the [installation section](#install_enterprise).
+8. Proceed to the [installation section](#install-gitkraken-self-hosted-server).
 
 ## Install GitKraken Self-Hosted Server
 
