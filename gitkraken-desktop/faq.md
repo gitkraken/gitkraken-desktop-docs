@@ -11,14 +11,14 @@ git_hosts: [GitHub, GitLab, Bitbucket, Azure DevOps, generic]
 integrations: [GitHub, GitLab, Bitbucket, Azure DevOps]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [faq, troubleshooting, ssh, plans, os-support]
 
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Find quick answers to common GitKraken Desktop questions about supported platforms, accounts and plans, authentication, remote access, and troubleshooting.
 
@@ -113,10 +113,10 @@ Yes. Subscriptions are linked to your email address, not a specific machine.
 The drop-down shows only forks. Use the [URL option](/gitkraken-desktop/pushing-and-pulling/#how-to-add-a-remote) to add other remotes.
 
 ### How do I push a local project to GitHub or other remotes?
-1. [Initialize a new project](/working-with-repositories/open-clone-init/#initialize-a-new-project) remotely.
-2. [Open your local project](/working-with-repositories/open-clone-init/#opening-an-existing-project).
-3. Add the new project as a [remote](/working-with-repositories/pushing-and-pulling/).
-4. Set your branch's [upstream](/working-with-repositories/pushing-and-pulling/#setting-the-upstream-branch).
+1. [Initialize a new project](/gitkraken-desktop/open-clone-init/#how-to-initialize-a-new-project) remotely.
+2. [Open your local project](/gitkraken-desktop/open-clone-init/#how-to-open-an-existing-project).
+3. Add the new project as a [remote](/gitkraken-desktop/pushing-and-pulling/).
+4. Set your branch's [upstream](/gitkraken-desktop/pushing-and-pulling/#how-to-set-an-upstream-branch).
 5. Push and confirm the Force Push prompt.
 
 ### How do I sign in to GitKraken?

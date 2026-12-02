@@ -11,13 +11,13 @@ git_hosts: [GitHub Enterprise Server]
 integrations: [GitHub Enterprise Server]
 hosted_variant: self-hosted
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [github-enterprise-server, self-hosted, token, ssh, pull-requests]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 This page explains how to connect GitKraken Desktop to GitHub Enterprise Server so you can authenticate, browse repositories, manage remotes, upload SSH keys, and work with pull requests from one interface. Use it when setting up a self-hosted GitHub Enterprise Server connection or switching between enterprise accounts with profiles.
 
@@ -63,7 +63,7 @@ Once connected, you can browse repositories when cloning, add remotes, and creat
 
 - Create new repositories on GitHub Enterprise Server with options to add a .gitignore and license file.
 - Automatically generate and upload an SSH key to GitHub Enterprise Server.
-- [Fork repositories](/working-with-repositories/fork/) directly from GitKraken.
+- [Fork repositories](/gitkraken-desktop/fork/) directly from GitKraken Desktop.
 - Save GitHub Enterprise Server authentication into [profiles](/gitkraken-desktop/profiles/).
 - Clone repositories using the integrated repo list.
 - Add remotes from GitHub Enterprise Server.

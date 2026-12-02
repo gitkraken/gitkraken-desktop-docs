@@ -393,7 +393,7 @@ Active PRs appear with this icon <em class='context-menu'><img alt="" style='hei
   <figcaption style="text-align:center; color:#888">Pull request panel and filters</figcaption>
 </figure>
 
-Use the predefined filters **My Pull Requests** or **All Pull Requests**, or [create custom filters](/working-with-repositories/pull-requests-filter-syntax/).
+Use the predefined filters **My Pull Requests** or **All Pull Requests**, or [create custom filters](/gitkraken-desktop/pull-requests-filter-syntax/).
 
 Tooltips show branch, author, status, and more:
 

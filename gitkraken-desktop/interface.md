@@ -11,13 +11,13 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [interface, toolbar, left-panel, commit-graph, commit-panel, status-bar]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to find your way around the main areas of the GitKraken Desktop interface: the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Each area links to a task guide when you need the full steps.
 
@@ -321,4 +321,4 @@ Filter commits by author via the <i class='fa fa-filter'></i> in the AUTHOR colu
 
 GitKraken Desktop saves column selections, widths, and order for each repository. You can also configure columns from <kbd><strong>Preferences > UI Customization</strong></kbd>.
 
-For more advanced views, see [Hiding and Soloing](/working-with-repositories/hiding-and-soloing).
+For more advanced views, see [Hiding and Soloing](/gitkraken-desktop/hiding-and-soloing/).

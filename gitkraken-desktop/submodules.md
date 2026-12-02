@@ -143,7 +143,7 @@ Both actions are also in the submodule's right-click menu.
 
 Possible submodule states and how to resolve them:
 
-- **Out of sync**: The pointer commit changed. Commit or discard the change. A stash does not save a submodule's pointer or the changes inside it.
+- **Out of sync**: The pointer commit changed. Commit or discard the change. A stash saves the new pointer only when you stash other changes with it. It never saves changes inside the submodule.
 - **Added but not initialized**: Right-click the submodule and select <kbd>Initialize *[submodule]*</kbd>.
 - **Added and initialized but not committed**: Commit the submodule folder and update `.gitmodules`.
 

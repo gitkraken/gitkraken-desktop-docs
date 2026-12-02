@@ -32,7 +32,7 @@ taxonomy:
 - Shallow clone: Supports branch, depth, since-date, and custom clone flags
 - Sparse checkout: Root-level files are always checked out even when path rules are applied
 - Initialize workflow: Creates a `.git` directory and can optionally add a `README.md`, `.gitignore`, and `LICENSE`
-- Command line: You can open a repository by passing its path as an argument (for example, `gitkraken .` or `gitkraken /path/to/repo`) without the `--path` flag
+- Command line: You can open a repository by passing its path as an argument (for example, `gitkraken .` or `gitkraken /path/to/repo`)
 
 ***
 
@@ -44,7 +44,7 @@ taxonomy:
 2. Click **Browse** and select your repository folder.
 
 **To open a repository from the command line:**
-Pass the repository path directly as an argument, for example `gitkraken .` to open the current directory or `gitkraken /path/to/repo` to open a specific path. You do not need the `--path` flag.
+Pass the repository path directly as an argument, for example `gitkraken .` to open the current directory or `gitkraken /path/to/repo` to open a specific path.
 
 **To clone a remote repository:**
 1. Open the Repository Management tab and click **Clone**.

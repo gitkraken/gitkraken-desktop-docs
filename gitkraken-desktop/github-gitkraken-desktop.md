@@ -66,11 +66,11 @@ With the GitHub integration, you can:
 * Sign in to GitKraken Desktop with your GitHub account
 * Create repositories on GitHub with `.gitignore` and license options
 * Generate an SSH key pair and add it to GitHub
-* [Fork repositories](/working-with-repositories/fork/) from GitKraken Desktop
+* [Fork repositories](/gitkraken-desktop/fork/) from GitKraken Desktop
 * Save authentication into profiles
 * Clone from your list of GitHub repositories
 * Add remotes for GitHub repositories
-* Create and work with [pull requests](/working-with-repositories/pull-requests/#how-assignees-labels-and-reviewers-work)
+* Create and work with [pull requests](/gitkraken-desktop/pull-requests/#how-assignees-labels-and-reviewers-work)
 
 <div class='callout callout--warning'>
     <p>Note: The <a href="https://www.gitkraken.com/pricing?source=help_center&product=gitkraken" target="_blank">GitKraken Community plan</a> only supports public repositories.</p>
@@ -180,7 +180,7 @@ With GitHub connected, you can:
 
 ### How to create pull requests from GitKraken Desktop
 
-Create and manage [pull requests](/working-with-repositories/pull-requests/#how-assignees-labels-and-reviewers-work) in GitKraken Desktop. When you create one, you can:
+Create and manage [pull requests](/gitkraken-desktop/pull-requests/#how-assignees-labels-and-reviewers-work) in GitKraken Desktop. When you create one, you can:
 
 - Add reviewers
 - Assign teammates
@@ -232,7 +232,7 @@ In Pull Request View, you can edit:
 - Milestones
 - Labels
 
-To review the files affected by a pull request, click <kbd>Review on GitKraken.dev</kbd> below the number of changed files. The pull request opens in GitKraken Code Review in your browser. For other ways to start a review, see [How to review pull requests with GitKraken Code Review](/working-with-repositories/pull-requests/#how-to-review-pull-requests-with-gitkraken-code-review).
+To review the files affected by a pull request, click <kbd>Review on GitKraken.dev</kbd> below the number of changed files. The pull request opens in GitKraken Code Review in your browser. For other ways to start a review, see [How to review pull requests with GitKraken Code Review](/gitkraken-desktop/pull-requests/#how-to-review-pull-requests-with-gitkraken-code-review).
 
 If the pull request is part of a stack, the Pull Request View header shows its position in the stack, with arrows to move between the pull requests in the stack. Click **Rebase stack** above the list of stacked pull requests to rebase every branch in the stack. For details, see [stacked pull requests](/gitkraken-desktop/pull-requests/) and [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
 
@@ -289,7 +289,7 @@ If remotes or repositories are missing in the Add Remote or Clone menus:
 
 1. Check that GitKraken has access in your [GitHub Applications](https://github.com/settings/connections/applications/a7557949433b7d282a76).
 2. Ask your organization to allow [Organization Approval](https://help.github.com/articles/requesting-organization-approval-for-your-authorized-applications/).
-3. If the repo is owned by another individual, they must also [install GitKraken](/gitkraken-client/how-to-install/) and authorize it.
+3. If the repo is owned by another individual, they must also [install GitKraken Desktop](/gitkraken-desktop/how-to-install/) and authorize it.
 4. Read GitHub's guide to [third-party application restrictions](https://help.github.com/articles/about-third-party-application-restrictions/).
 
 
