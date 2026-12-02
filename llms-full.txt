@@ -253,6 +253,8 @@ Use this page to find your way around the main areas of the GitKraken Desktop in
 
 Use this page to find your way around the main areas of the GitKraken Desktop interface: the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Each area links to a task guide when you need the full steps.
 
+Use this page to find your way around the main areas of the GitKraken Desktop interface: the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Each area links to a task guide when you need the full steps.
+
 ## Requirements and limits
 
 - Scope: Interface overview, not full task-specific workflows
@@ -1159,6 +1161,8 @@ Learn a basic GitKraken Desktop workflow: clone a repository, create a branch, m
 
 Learn a basic GitKraken Desktop workflow: clone a repository, create a branch, make and stage changes, commit them, push the branch, and merge the work back. These steps are for new Git users who want a practical first path through GitKraken Desktop.
 
+Learn a basic GitKraken Desktop workflow: clone a repository, create a branch, make and stage changes, commit them, push the branch, and merge the work back. These steps are for new Git users who want a practical first path through GitKraken Desktop.
+
 ## Requirements and limits
 
 - The steps cover a basic workflow, not every GitKraken Desktop option or edge case.
@@ -1499,6 +1503,8 @@ Audience: developer
 Plan required: all
 Status: GA
 Last verified: 2026-03
+
+Note: This page covers creating, deleting, and filtering files inside a repository. To add or remove a remote repository, see Remote Repositories and Pushing/Pulling.
 
 Note: This page covers creating, deleting, and filtering files inside a repository. To add or remove a remote repository, see Remote Repositories and Pushing/Pulling.
 
@@ -2325,7 +2331,7 @@ Use this page to stash, apply, pop, rename, and partially restore uncommitted ch
 ## Requirements and limits
 
 - Workflow scope: Uncommitted local changes only
-- Submodule limitation: Changes inside a submodule and folders that hold their own Git repository are not stashed. A submodule checked out at another commit is stashed only together with other changes. If it is your only change, GitKraken Desktop shows **Nothing to stash**. Commit or stash changes inside a submodule from the submodule itself
+- Submodule limitation: GitKraken Desktop does not stash changes inside a submodule or in folders that hold their own Git repository. GitKraken Desktop stashes a submodule checked out at another commit only together with other changes. If the submodule is your only change, GitKraken Desktop shows **Nothing to stash**. Commit or stash changes inside a submodule from the submodule itself
 - Apply vs. pop: **Apply Stash** keeps the stash; **Pop Stash** applies it and removes it
 - Partial stash behavior: Applying a single file from a partial stash does not remove the stash
 - Naming option: Name the stash before creating it in the WIP node's `// WIP` field or the **Stash title** field in the Commit Panel
@@ -2487,9 +2493,15 @@ You can undo the following actions in GitKraken Desktop:
 + Remove remote
 + Reset branch to a commit
 + Rebase operations, including Interactive Rebase, Multi-Commit Cherry Pick, dropping and rewording commits, and AI Commit Compose (Recompose with AI)
-+ Rebase of a pull request stack: one undo moves every rebased local branch back and leaves remote branches you already force pushed as they are. See [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
++ Rebase of a pull request stack
 
-If you have uncommitted changes when you undo or redo a reset (such as dropping the latest commit) or a rebase, GitKraken Desktop asks you to stash them first. Click **Yes, Stash Changes** for a reset or **Yes, Start Rebase** for a rebase to stash your changes and continue, or **Cancel** to leave everything as it is.
+When you undo a pull request stack rebase, GitKraken Desktop moves every rebased local branch back. Remote branches you already force pushed stay as they are. See [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
+
+If you have uncommitted changes when you undo or redo a reset (such as dropping the latest commit) or a rebase, GitKraken Desktop asks you to stash them first:
+
+- For a reset, click **Yes, Stash Changes** to stash your changes and continue.
+- For a rebase, click **Yes, Start Rebase** to stash your changes and continue.
+- To leave everything as it is, click **Cancel**.
 
 Undo lets you recover from common mistakes without using the command line. To reverse changes a coding agent made, see [Review and Undo AI Coding Agent Changes](/gitkraken-desktop/review-and-undo-agent-changes/).
 
@@ -2524,6 +2536,7 @@ Use this page to create, review, filter, comment on, and merge pull requests (PR
 - Supported providers on this page: GitHub, GitLab, Bitbucket, and Azure DevOps
 - Precondition: Push your branch to the remote before creating a pull request
 - GitHub-only features: GitHub Pull Request View, stacked pull requests on GitHub.com, code suggestions, and in-app merge options
+- Stack rebase: Git 2.38.2 or later; the Git bundled with GitKraken Desktop meets this requirement
 - Pull request review: **Review on GitKraken.dev** opens GitHub, GitLab, and Azure DevOps pull requests in GitKraken Code Review in your browser; it is not available in GitKraken On-Premise (Self-Hosted Server and Serverless)
 - Template support: Pull request templates are supported for GitHub, GitLab, and Azure DevOps
 - Azure DevOps note: If the PR form does not populate, check the remote URL and integration domain on the Azure DevOps integration page
@@ -2594,7 +2607,7 @@ Add a new pull request to an existing stack
 
 GitKraken Desktop shows a pull request's place in its stack in GitHub Pull Request View, the Commit Panel, the graph, and the Left Panel, so you can move between related pull requests.
 
-In GitHub Pull Request View, the header shows the pull request's position in the stack, such as **2/2**. Use the arrows next to it to move between the open pull requests in the stack. Above **Merge Pull Request**, GitKraken Desktop lists each pull request in the stack down to the base branch, with a status for each one: **Ready**, **Not ready**, **Draft**, **Merged**, **Closed**, or **Blocked downstack**.
+In GitHub Pull Request View, the header shows the pull request's position in the stack, such as **3/3**. Use the arrows next to it to move between the open pull requests in the stack. Above **Merge Pull Request**, GitKraken Desktop lists each pull request in the stack down to the base branch, with a status for each one: **Ready**, **Not ready**, **Draft**, **Merged**, **Closed**, or **Blocked downstack**.
 
 View and navigate a pull request stack in GitHub Pull Request View
 
@@ -2610,14 +2623,14 @@ See a pull request's stack position from the graph
 
 ### How to rebase a pull request stack
 
-When the stack's base branch gets new commits, rebase the whole stack in one action instead of rebasing each branch by hand. GitKraken Desktop rebases each branch in the stack onto the branch below it, and the bottom branch onto the stack's remote base branch, such as `origin/main`. Pull requests at the bottom of the stack that are already merged are left out. Rebasing a stack needs Git 2.38.2 or later. The Git bundled with GitKraken Desktop meets this; if you use an older Git, the options to rebase a stack do not appear.
+When the stack's base branch gets new commits, rebase the whole stack in one action instead of rebasing each branch by hand. GitKraken Desktop rebases each branch in the stack onto the branch below it, and rebases the bottom branch onto the stack's remote base branch, such as `origin/main`. GitKraken Desktop leaves out merged pull requests at the bottom of the stack. Rebasing a stack needs Git 2.38.2 or later. The Git bundled with GitKraken Desktop meets this requirement. If you use an older Git, the options to rebase a stack do not appear.
 
 1. Start the rebase in one of these ways:
    - In GitHub Pull Request View, click **Rebase stack** above the list of pull requests in the stack.
    - In the graph or the Left Panel, right-click a local branch in the stack and select **Rebase all branches in PR stack**. The menu item names the stack and the branch it rebases onto, such as **Rebase all branches in PR stack 11 onto origin/main**.
 2. Click **Yes, Start Rebase** to confirm. The confirmation also tells you if GitKraken Desktop must first stash your changes, check out the top branch of the stack, or create local branches for pull requests that have none yet.
-3. If a conflict stops the rebase, resolve it and continue the rebase as usual.
-4. When the rebase finishes, click **Force Push** to update the stack's remote branches, or **No** to keep them as they are.
+3. Resolve any conflicts that stop the rebase, and then continue the rebase as usual.
+4. Click **Force Push** to update the stack's remote branches when the rebase finishes, or click **No** to keep them as they are.
 
 Rebase the whole stack from GitHub Pull Request View
 
@@ -4617,9 +4630,18 @@ Possible submodule states and how to resolve them:
 - **Added but not initialized**: Right-click the submodule and select Initialize *[submodule]*.
 - **Added and initialized but not committed**: Commit the submodule folder and update `.gitmodules`.
 
-Before an action that can move or reset your submodules, such as a checkout, merge, pull, rebase, cherry-pick, revert, applying a Cloud Patch, reset, or undo, GitKraken Desktop checks them and asks first:
+Before an action that can move or reset your submodules, such as checking out, merging, pulling, rebasing, cherry-picking, reverting, applying a Cloud Patch, resetting, or undoing, GitKraken Desktop checks them and asks first:
 
-- **A submodule is checked out at a commit that is not staged**: The action can move the submodule back to the commit the repository records, which leaves a commit made only in the submodule on no branch. GitKraken Desktop asks only when no branch or tag in the submodule holds that commit. For any action other than a checkout, it also asks only when **Keep submodules up to date** is on. Click **Stage and Continue** to stage the submodule's commit first, **Continue** to go on without staging, or **Cancel**. If staging would not keep the submodule at that commit, for example during a merge or when other changes are stashed too, only **Continue** and **Cancel** appear.
+- **A submodule is checked out at a commit that is not staged**: The action can move the submodule back to the commit the repository records, which leaves a commit made only in the submodule on no branch. GitKraken Desktop asks only when both of these are true:
+  - No branch or tag in the submodule holds that commit.
+  - The action is a checkout, or **Keep submodules up to date** is on.
+
+  Choose one of these options:
+  - **Stage and Continue**: Stage the submodule's commit first.
+  - **Continue**: Go on without staging.
+  - **Cancel**: Stop the action.
+
+  If staging would not keep the submodule at that commit, for example during a merge or when other changes are stashed too, only **Continue** and **Cancel** appear.
 - **A submodule has changes that will be lost**: With **Keep submodules up to date** on, **Discard all changes**, a hard reset, and some undo and redo actions throw away edits inside a submodule. GitKraken Desktop names each affected submodule. Click **Continue** to go on or **Cancel** to keep the edits. Undo cannot bring them back.
 - **A submodule has a merge conflict**: GitKraken Desktop cannot stash your changes and stops the action with **Error Creating Stash**. Resolve the conflict, then try again.
 
@@ -5048,7 +5070,7 @@ Use this page to install, initialize, and manage Git LFS in GitKraken Desktop wh
 - GitKraken Desktop requirement: Version 7.0.0 or later
 - Setup limitation: Git must be installed for Git LFS workflows even though GitKraken Desktop does not usually require Git for basic use
 - Tracking limitation: New tracking patterns apply only to new files unless existing files are removed and re-added
-- Auto behavior: GitKraken Desktop runs an LFS pull automatically after clone or submodule initialization. After you finish a merge, cherry-pick, revert, or rebase, or abort a merge or rebase, it downloads only the LFS files that are still missing
+- Auto behavior: GitKraken Desktop runs an LFS pull automatically after clone or submodule initialization. GitKraken Desktop also downloads only the LFS files that are still missing after you finish a merge, cherry-pick, revert, or rebase, and after you abort a merge or rebase
 - Destructive action warning: `git lfs prune` removes unreferenced LFS objects and should be used carefully
 
 | Requirement | Needed? | Notes |
@@ -5199,7 +5221,7 @@ To track a file:
 
 LFS file tracking menu.
 
-Note: GitKraken Desktop runs an LFS pull automatically after clone or submodule init. After you finish a merge, cherry-pick, revert, or rebase, or abort a merge or rebase, it downloads only the LFS files that are still missing.
+Note: GitKraken Desktop runs an LFS pull automatically after clone or submodule initialization. GitKraken Desktop also downloads only the LFS files that are still missing after you finish a merge, cherry-pick, revert, or rebase, and after you abort a merge or rebase.
 
 Files tracked by LFS will show an LFS tag in the Commit Panel:
 
@@ -10295,7 +10317,7 @@ chmod +x pre-commit
 
 Making the pre-commit file executable using terminal
 
-Note 📝 - If your terminal isn't set up in GitKraken Desktop, refer to the How to open the GitKraken Desktop terminal.
+Note: If your terminal is not set up in GitKraken Desktop, see How to open the GitKraken Desktop terminal.
 
 **3. Write your bash script**
 Use a text editor to define your `pre-commit` script. Start with the correct shebang:
