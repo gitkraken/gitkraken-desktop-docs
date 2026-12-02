@@ -11,7 +11,7 @@ git_hosts: [GitHub Enterprise Server]
 integrations: [GitHub Enterprise Server]
 hosted_variant: self-hosted
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [github-enterprise-server, self-hosted, token, ssh, pull-requests]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     card_color: "blue"
     card_description: "Connect GitHub Enterprise Server with a personal access token"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 This page explains how to connect GitKraken Desktop to GitHub Enterprise Server so you can authenticate, browse repositories, manage remotes, upload SSH keys, and work with pull requests from one interface. Use it when setting up a self-hosted GitHub Enterprise Server connection or switching between enterprise accounts with profiles.
 
@@ -64,13 +64,13 @@ To configure SSH access after connecting:
 - In <kbd>Preferences > Integrations</kbd>, click **Generate SSH key and add to GitHub Enterprise Server** to generate and upload a new key automatically.
 - Or click **Add key to GitHub Enterprise Server** to upload your existing SSH default.
 
-Once connected, you can browse repositories when cloning, add remotes, and create and view pull requests from within GitKraken Desktop. GitKraken Desktop supports one GitHub Enterprise Server account per profile. Use multiple [profiles](/start-here/profiles) to work with more than one account.
+Once connected, you can browse repositories when cloning, add remotes, and create and view pull requests from within GitKraken Desktop. GitKraken Desktop supports one GitHub Enterprise Server account per profile. Use multiple [profiles](/gitkraken-desktop/profiles/) to work with more than one account.
 
 ### What you can do after connecting
 
 - Create new repositories on GitHub Enterprise Server with options to add a .gitignore and license file.
 - Automatically generate and upload an SSH key to GitHub Enterprise Server.
-- [Fork repositories](/working-with-repositories/fork/) directly from GitKraken.
+- [Fork repositories](/gitkraken-desktop/fork/) directly from GitKraken Desktop.
 - Save GitHub Enterprise Server authentication into [profiles](/gitkraken-desktop/profiles/).
 - Clone repositories using the integrated repo list.
 - Add remotes from GitHub Enterprise Server.
@@ -134,6 +134,6 @@ You can:
 
 ## How to use multiple GitHub Enterprise Server accounts
 
-GitKraken supports one GitHub Enterprise Server account per profile. Use [multiple profiles](/start-here/profiles) to switch between accounts.
+GitKraken supports one GitHub Enterprise Server account per profile. Use [multiple profiles](/gitkraken-desktop/profiles/) to switch between accounts.
 
 > **Note:** **Use multiple profiles when:** you need to switch between separate enterprise servers or distinct enterprise identities. <strong>Don't use multiple profiles when:</strong> one enterprise account already covers the repositories you work with.

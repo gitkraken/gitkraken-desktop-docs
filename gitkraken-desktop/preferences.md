@@ -11,7 +11,7 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [preferences, settings, ssh, integrations, profiles]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     card_color: "purple"
     card_description: "Where each setting lives in Preferences"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to find where a setting lives in GitKraken Desktop Preferences and what each Preferences section controls, before you change your workflow or environment.
 
@@ -104,7 +104,7 @@ On Windows, if your global `.gitconfig` has no `core.autocrlf` value, GitKraken 
 
 Each profile keeps its own settings, tabs, and integrations, so you can keep separate setups when you work with more than one account.
 
-See [how to create and switch profiles](/start-here/profiles).
+See [how to create and switch profiles](/gitkraken-desktop/profiles/).
 
 ***
 
@@ -139,8 +139,8 @@ When you reach your weekly credit limit, the card shows **You've reached your we
 
 Configure your preferred editors, terminals, coding agent commands, and diff/merge tools.
 
-- **External Merge Tool**: [View supported tools](/working-with-repositories/branching-and-merging/#external-merge-tools)
-- **External Diff Tool**: [View supported tools](/working-with-commits/diff/#external-diff-tools)
+- **External Merge Tool**: [View supported tools](/gitkraken-desktop/branching-and-merging/#how-to-use-an-external-merge-tool)
+- **External Diff Tool**: [View supported tools](/gitkraken-desktop/diff/#how-to-use-external-diff-tools)
 - **External Editor**: Choose from VS Code, Atom, Sublime, IntelliJ, or custom path
 - **External Terminal**: The terminal that opens from <kbd>File > Open External Terminal</kbd> or <kbd>Alt</kbd>/<kbd>Option</kbd> + <kbd>T</kbd>. For a custom terminal, set **Terminal Executable** and **Terminal Arguments**
 - **Coding Agent**: Configure custom commands or arguments used when GitKraken Desktop starts a coding agent session. GitKraken Desktop detects the supported coding agent CLIs installed on your machine, such as Claude Code, Codex CLI, Copilot CLI, Cursor CLI, Gemini CLI, and OpenCode. You choose the coding agent for a session in the **Start an Agent Session** modal. In on-premises environments, available options depend on what your organization allows and can reach. See [Coding Agents in GitKraken Desktop](/gitkraken-desktop/agents/).
@@ -163,7 +163,7 @@ Control product and marketing messages:
 ## How UI customization preferences work
 
 Change the theme and how the Commit Graph looks:
-- [Themes](/start-here/themes)
+- [Themes](/gitkraken-desktop/themes/)
 - Notification location
 - Date/time locale and formatting
 - Author initials or avatars
@@ -225,7 +225,7 @@ These settings apply only to the open repository, so you can configure each repo
 - [Gitflow](/gitkraken-desktop/git-flow/)
 - [Git Hooks](/gitkraken-desktop/githooks/)
 - [LFS](/gitkraken-desktop/git-lfs/)
-- [Commit settings](/working-with-commits/commits/)
+- [Commit settings](/gitkraken-desktop/commits/)
 - [Issues](/gitkraken-desktop/jira/)
 - [Team View](/gitkraken-desktop/team-view/)
 - [Submodules](/gitkraken-desktop/submodules/#keep-submodules-up-to-date)

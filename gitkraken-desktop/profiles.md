@@ -11,7 +11,7 @@ git_hosts: [GitHub, GitHub Enterprise Server, GitLab, GitLab Self-Managed, Bitbu
 integrations: [GitHub, GitHub Enterprise Server, GitLab, GitLab Self-Managed, Bitbucket, Azure DevOps]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [profiles, accounts, gitconfig, avatars, integrations]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     card_color: "purple"
     card_description: "Separate Git identities, integrations and settings per profile"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 <div class='embed-container embed-container--16-9'>
     <iframe width="560" height="315" src="https://www.youtube.com/embed/ZgYjeaJDbX8?rel=0&vq=hd1080" frameborder="0" allowfullscreen></iframe>
@@ -103,7 +103,7 @@ Each profile retains settings under:
 - <kbd>Preferences > Integrations</kbd>
 - <kbd>Preferences > UI Preferences</kbd>
 
-[Tabs](/start-here/interface/#tabs) are also profile-specific. When you create a new profile, GitKraken Desktop will duplicate the tabs open in your current one.
+[Tabs](/gitkraken-desktop/interface/#how-tabs-work) are also profile-specific. When you create a new profile, GitKraken Desktop will duplicate the tabs open in your current one.
 
 <figure>
   <img src='/wp-content/uploads/profile-tabs-2025.gif' class="help-center-img img-bordered" alt="User switching between GitKraken profiles, showing that each profile has its own independent set of tabs open." />

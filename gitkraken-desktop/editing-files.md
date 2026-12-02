@@ -11,7 +11,7 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [editing, files, save, discard, encoding]
 taxonomy:
@@ -27,7 +27,7 @@ custom_fields:
     card_description: "Edit, save and stage files in the built-in editor"
 ---
 
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to open, edit, save, discard, stage, and preview files in GitKraken Desktop’s built-in editor. It covers the different ways to enter edit mode, what the editor indicators mean, how save-and-stage behaves, and how to review or override file encoding when UTF-8 is not enough.
 
@@ -66,7 +66,7 @@ For `.md` files, click **Preview** in the editor toolbar to toggle a rendered Ma
 
 ## How edit mode starts automatically for new files
 
-If you [create a new file](/working-with-files/adding-and-removing#adding-a-file), GitKraken Desktop opens the file immediately in edit mode so you can begin editing right away.
+If you [create a new file](/gitkraken-desktop/adding-and-removing/#how-to-add-a-file-using-the-command-palette), GitKraken Desktop opens the file immediately in edit mode so you can begin editing right away.
 
 ***
 

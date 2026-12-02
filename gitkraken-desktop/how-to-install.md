@@ -11,7 +11,7 @@ git_hosts: [n/a]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-03
+last_verified: 2026-12
 llms_include: true
 tags: [install, setup, windows, macos, linux, wsl]
 taxonomy:
@@ -23,11 +23,12 @@ custom_fields:
     nav_parent: ""
     page_type: "content"
 ---
-<kbd>Last updated: April 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 This installation guide explains how to install GitKraken Desktop on Windows, macOS, and Linux, including platform-specific download methods, system requirements, and data locations. Use it when setting up GitKraken Desktop for the first time or when verifying the correct installer and OS support for your environment.
 
-**Requirements and platform support**
+## Requirements and platform support
+
 - Windows: Windows 10+
 - macOS: macOS 13+ on Intel and Apple Silicon
 - Linux `.deb`: Ubuntu 18.04+ LTS or Debian 10+
@@ -69,7 +70,7 @@ If you want to use advanced features such as the terminal, experimental tools, o
 
 Below are platform-specific installation instructions and system requirements.
 
-> **Note:** Looking for <em>GitKraken On-Premise Self-Hosted</em> installation instructions? Please begin with our <a href="/enterprise/system-requirements">On-Premise System Requirements</a> page.
+> **Note:** Looking for <em>GitKraken On-Premise Self-Hosted</em> installation instructions? Please begin with our <a href="/gitkraken-desktop/system-requirements/">On-Premise System Requirements</a> page.
 
 ---
 
@@ -206,4 +207,4 @@ Once installed, launch GitKraken Desktop as follows:
 gitkraken
 ```
 
-You’re now ready to start using GitKraken! For help getting started with repositories, branches, and remotes, check out the [Getting Started Guide](https://help.gitkraken.com/gitkraken-client/introduction-to-gitkraken-client/).
+You're now ready to start using GitKraken Desktop. For help getting started with repositories, branches, and remotes, see the [Getting Started Guide](/gitkraken-desktop/guide/).

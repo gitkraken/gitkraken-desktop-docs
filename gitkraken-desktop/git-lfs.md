@@ -11,7 +11,7 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [git-lfs, large-files, install, configure, troubleshooting]
 taxonomy:
@@ -27,7 +27,7 @@ custom_fields:
     card_description: "Track and manage large files with Git LFS"
 ---
 
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 ***
 
@@ -40,7 +40,7 @@ Use this page to install, initialize, and manage Git LFS in GitKraken Desktop wh
 - GitKraken Desktop requirement: Version 7.0.0 or later
 - Setup limitation: Git must be installed for Git LFS workflows even though GitKraken Desktop does not usually require Git for basic use
 - Tracking limitation: New tracking patterns apply only to new files unless existing files are removed and re-added
-- Auto behavior: GitKraken Desktop runs an LFS pull automatically after clone or submodule initialization
+- Auto behavior: GitKraken Desktop runs an LFS pull automatically after clone or submodule initialization. GitKraken Desktop also downloads only the LFS files that are still missing after you finish a merge, cherry-pick, revert, or rebase, and after you abort a merge or rebase
 - Destructive action warning: `git lfs prune` removes unreferenced LFS objects and should be used carefully
 
 | Requirement | Needed? | Notes |
@@ -226,7 +226,7 @@ To track a file:
   <figcaption style="text-align: center; color: #888">LFS file tracking menu.</figcaption>
 </figure>
 
-> **Note:** GitKraken Desktop runs an LFS pull automatically after clone or submodule init.
+> **Note:** GitKraken Desktop runs an LFS pull automatically after clone or submodule initialization. GitKraken Desktop also downloads only the LFS files that are still missing after you finish a merge, cherry-pick, revert, or rebase, and after you abort a merge or rebase.
 
 Files tracked by LFS will show an LFS tag in the Commit Panel:
 

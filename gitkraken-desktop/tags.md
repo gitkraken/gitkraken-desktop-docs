@@ -11,7 +11,7 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [tags, releases, annotate, git, versions]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     card_color: "amber"
     card_description: "Create, annotate, move and push tags"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to create, annotate, push, move, delete, and filter Git tags in GitKraken Desktop. Tags are useful when you want to mark releases, deployment points, or other important commits and then share or inspect those references from the commit graph or Left Panel.
 
@@ -107,7 +107,7 @@ While you can't check out a tag directly, you can branch from it:
   <figcaption style="text-align:center; color:#888">Create a branch from a tag</figcaption>
 </figure>
 
-Alternatively, use the [detached HEAD state](/working-with-commits/detached-head-state/) to inspect a tagged commit.
+Alternatively, use the [detached HEAD state](/gitkraken-desktop/detached-head-state/) to inspect a tagged commit.
 
 ***
 

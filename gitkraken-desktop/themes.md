@@ -11,7 +11,7 @@ git_hosts: [n/a]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [themes, dark-mode, light-mode, customization, jsonc]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     card_color: "purple"
     card_description: "Light and dark themes and system theme sync"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to change the GitKraken Desktop theme, sync the app with your system theme, and understand the current status of custom theme support. It explains where theme controls live, how built-in themes work, and why custom themes are currently disabled as of version 11.8.0.
 
@@ -72,7 +72,7 @@ Custom themes have been disabled as of version 11.8.0 while the UI is being mode
 
 To change your GitKraken Desktop theme:
 - Go to <i class="fas fa-cog"></i> <em class='context-menu'>Preferences <i class='fa fa-caret-right'></i> UI Customization</em>
-- Or open the <i class="fa fa-magic" style="transform: rotate(225deg)"></i> [Command Palette](/start-here/command-palette/) and type `switch theme`
+- Or open the <i class="fa fa-magic" style="transform: rotate(225deg)"></i> [Command Palette](/gitkraken-desktop/command-palette/) and type `switch theme`
 
 <figure>
   <img src="/wp-content/uploads/theme-switch.gif" class="help-center-img img-bordered" alt="Switching GitKraken Desktop themes using Command Palette">

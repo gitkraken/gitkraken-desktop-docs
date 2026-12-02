@@ -11,7 +11,7 @@ git_hosts: [GitHub, GitLab, Bitbucket, Azure DevOps, generic]
 integrations: [GitHub, GitLab, Bitbucket, Azure DevOps]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [open, clone, init, shallow-clone, sparse-checkout, command-line]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     card_color: "amber"
     card_description: "Open, clone or create a repository"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px 32px; margin-bottom:24px;">
   <p style="flex:1 1 300px; margin:0;">Use this page to open an existing local repository, clone a remote repository, or initialize a new repository in GitKraken Desktop. You can also use shallow clone, sparse checkout, and the Repository Management tab to set up a new or existing project.</p>
@@ -41,7 +41,7 @@ custom_fields:
 - Shallow clone: Supports branch, depth, since-date, and custom clone flags
 - Sparse checkout: Root-level files are always checked out even when path rules are applied
 - Initialize workflow: Creates a `.git` directory and can optionally add a `README.md`, `.gitignore`, and `LICENSE`
-- Command line: You can open a repository by passing its path as an argument (for example, `gitkraken .` or `gitkraken /path/to/repo`) without the `--path` flag
+- Command line: You can open a repository by passing its path as an argument (for example, `gitkraken .` or `gitkraken /path/to/repo`)
 
 ***
 
@@ -49,11 +49,11 @@ custom_fields:
 
 
 **To open an existing local repository:**
-1. Click the folder icon in the top-left corner or press <kbd>Alt + O</kbd> (Windows/Linux) or <kbd>Cmd + O</kbd> (Mac).
+1. Click the folder icon in the top-left corner or press <kbd>Ctrl/⌘ + Alt/⌥ + O</kbd>.
 2. Click **Browse** and select your repository folder.
 
 **To open a repository from the command line:**
-Pass the repository path directly as an argument, for example `gitkraken .` to open the current directory or `gitkraken /path/to/repo` to open a specific path. You do not need the `--path` flag.
+Pass the repository path directly as an argument, for example `gitkraken .` to open the current directory or `gitkraken /path/to/repo` to open a specific path.
 
 **To clone a remote repository:**
 1. Open the Repository Management tab and click **Clone**.
@@ -81,9 +81,7 @@ Complete these setup steps before managing repositories:
 ***
 ## How Repository Management works
 
-The **Repository Management** tab shows your active repositories, Workspaces, and favorites. Open this tab by clicking the folder icon in the top-left or using:
-- <kbd>Alt + O</kbd> (Windows/Linux)
-- <kbd>Cmd + O</kbd> (Mac)
+The **Repository Management** tab shows your active repositories, Workspaces, and favorites. Open this tab by clicking the folder icon in the top-left or by pressing <kbd>Ctrl/⌘ + Alt/⌥ + O</kbd>.
 
 <figure>
   <img src='/wp-content/uploads/repo-mgmt-2025@2x.png' class="help-center-img img-bordered"   alt="Repository Management tab showing buttons for Browse, Clone, and Init, with open, favorite, and recent repositories listed by group.">
@@ -129,9 +127,18 @@ gitkraken /path/to/repo
 
 The `--path` flag is not required.
 
+#### What happens when another user owns the repository
+
+If Git reports that another user account owns the repository folder, GitKraken Desktop asks whether you trust the repository before opening it. The prompt also appears when you open the repository from the command line. A repository's settings can run programs on your computer, so trust only repositories you know.
+
+- Click **Trust and Open** to add the folder to `safe.directory` in your global Git config and open it. GitKraken Desktop asks only once per repository.
+- Click **Cancel** to close the tab without opening the repository.
+
+If Git's message names a different folder, such as a parent folder of the one you opened, GitKraken Desktop does not offer to trust it. The **Open Failed** message shows Git's own explanation instead.
+
 #### How to open shallow-cloned repositories
 
-GitKraken Desktop opens shallow-cloned repositories with no special setup. Open the shallow clone’s folder as you would any other repository.
+GitKraken Desktop opens shallow-cloned repositories with no special setup. Open the shallow clone's folder as you would any other repository.
 
 ***
 ### How to clone a project
@@ -173,7 +180,7 @@ To perform a shallow clone:
 
 Selecting **Shallow Clone** shows these options:
 
-- **Branch to clone**: Specify the branch to clone. By default, GitKraken Desktop uses the repository’s default branch.
+- **Branch to clone**: Specify the branch to clone. By default, GitKraken Desktop uses the repository's default branch.
 - **Depth**: Set how many commits deep to clone from the selected branch.
 - **Since date**: Limit the clone to commits newer than a specific date.
 - **Custom flags**: Provide any additional flags you typically pass to the `git clone` command. Enter these exactly as you would in the command-line interface.

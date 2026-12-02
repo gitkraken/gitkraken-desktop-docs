@@ -11,7 +11,7 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [team-view, collaboration, conflicts, activity, teams]
 taxonomy:
@@ -26,11 +26,11 @@ custom_fields:
     card_color: "amber"
     card_description: "See what teammates are working on and spot conflicts"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to monitor what teammates are currently working on in GitKraken Desktop so you can spot overlapping edits and potential conflicts earlier. Team View shows each teammate’s checked-out branch, local file changes, and activity status, and it is available on Advanced subscription tiers or higher.
 
-> **Note:** Team View is only available for Advanced subscription tiers or higher. See the <a href="/start-here/teams/">Teams</a> page for more information on managing teams.
+> **Note:** Team View is only available for Advanced subscription tiers or higher. See the <a href="/gitkraken-desktop/teams/">Teams</a> page for more information on managing teams.
 
 ## Requirements and limits
 
@@ -84,7 +84,7 @@ Lines added by a teammate appear in <span style="color: green;">green</span>, an
   <figcaption style="text-align:center; color:#888">Potential conflict warning icon on a file</figcaption>
 </figure>
 
-Learn more about [how to create a team](/start-here/teams/).
+Learn more about [how to create a team](/gitkraken-desktop/teams/).
 
 ***
 
@@ -126,5 +126,5 @@ You can opt out of team sharing by disabling <em>Share work-in-progress status w
 Take advantage of these additional collaboration tools:
 
 - [Group users](/gitkraken-desktop/teams/) – Create and manage teams in your GitKraken organization.
-- [Share a Workspace](/workspaces/#create-a-cloud-workspace) – Manage and collaborate across repositories. <em>Pro plan and above</em>.
+- [Share a Workspace](/gitkraken-desktop/workspaces/#how-to-create-a-cloud-workspace) – Manage and collaborate across repositories. <em>Pro plan and above</em>.
 - [Share a Cloud Patch](experimental-features/#elementor-toc__heading-anchor-3) – Send a patch file to teammates securely.
