@@ -249,6 +249,8 @@ Use this page to find your way around the main areas of the GitKraken Desktop in
 
 Use this page to find your way around the main areas of the GitKraken Desktop interface: the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Each area links to a task guide when you need the full steps.
 
+Use this page to find your way around the main areas of the GitKraken Desktop interface: the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Each area links to a task guide when you need the full steps.
+
 ## Requirements and limits
 
 - Scope: Interface overview, not full task-specific workflows
@@ -1151,6 +1153,8 @@ Learn a basic GitKraken Desktop workflow: clone a repository, create a branch, m
 
 Learn a basic GitKraken Desktop workflow: clone a repository, create a branch, make and stage changes, commit them, push the branch, and merge the work back. These steps are for new Git users who want a practical first path through GitKraken Desktop.
 
+Learn a basic GitKraken Desktop workflow: clone a repository, create a branch, make and stage changes, commit them, push the branch, and merge the work back. These steps are for new Git users who want a practical first path through GitKraken Desktop.
+
 ## Requirements and limits
 
 - The steps cover a basic workflow, not every GitKraken Desktop option or edge case.
@@ -1491,6 +1495,8 @@ Audience: developer
 Plan required: all
 Status: GA
 Last verified: 2026-03
+
+Note: This page covers creating, deleting, and filtering files inside a repository. To add or remove a remote repository, see Remote Repositories and Pushing/Pulling.
 
 Note: This page covers creating, deleting, and filtering files inside a repository. To add or remove a remote repository, see Remote Repositories and Pushing/Pulling.
 
