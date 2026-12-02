@@ -241,6 +241,8 @@ sudo chmod +x /usr/local/bin/docker-compose
 
 ## How to install Docker CE on RHEL7
 
+Follow the steps for a server with internet access, or for one without it.
+
 ### How to install on RHEL7 with internet access
 
 1. Install required packages:

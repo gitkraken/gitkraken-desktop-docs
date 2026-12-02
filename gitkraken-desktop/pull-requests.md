@@ -148,7 +148,7 @@ When the stack's base branch gets new commits, rebase the whole stack in one act
 
 1. Start the rebase in one of these ways:
    - In GitHub Pull Request View, click **Rebase stack** above the list of pull requests in the stack.
-   - In the graph or the Left Panel, right-click a local branch in the stack and select **Rebase all branches in PR stack**.
+   - In the graph or the Left Panel, right-click a local branch in the stack and select **Rebase all branches in PR stack**. The menu item names the stack and the branch it rebases onto, such as **Rebase all branches in PR stack 11 onto origin/main**.
 2. Click **Yes, Start Rebase** to confirm. The confirmation also tells you if GitKraken Desktop must first stash your changes, check out the top branch of the stack, or create local branches for pull requests that have none yet.
 3. If a conflict stops the rebase, resolve it and continue the rebase as usual.
 4. When the rebase finishes, click **Force Push** to update the stack's remote branches, or **No** to keep them as they are.

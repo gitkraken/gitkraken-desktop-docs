@@ -347,7 +347,7 @@ To rebase:
 
 Rebasing rewrites history but results in a more linear and readable commit tree.
 
-To rebase every branch in a GitHub.com pull request stack at once, right-click a local branch in the stack and select **Rebase all branches in PR stack**. See [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
+To rebase every branch in a GitHub.com pull request stack at once, right-click a local branch in the stack and select **Rebase all branches in PR stack**, which names the stack and its base branch, such as **Rebase all branches in PR stack 11 onto origin/main**. See [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
 
 ### How to rebase a range of commits onto another branch
 
