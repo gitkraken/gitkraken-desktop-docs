@@ -11,7 +11,7 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [githooks, hooks, pre-push, validation, core-hookspath]
 taxonomy:
@@ -27,7 +27,7 @@ custom_fields:
     card_description: "Run Git hooks from GitKraken Desktop actions"
 ---
 
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to create, configure, and troubleshoot Git hooks in GitKraken Desktop for commit, push, merge, and rebase workflows. It explains where hooks live, how custom hook paths work, which hook types GitKraken triggers, and how to bypass hooks intentionally when a commit should skip automation.
 
@@ -244,7 +244,7 @@ chmod +x pre-commit
 <figcaption style="text-align: center; color: #888">Making the pre-commit file executable using terminal</figcaption>
 </figure>
 
-> **Warning:** Note 📝 - If your terminal isn't set up in GitKraken Desktop, refer to the <a href="/start-here/tips/#9-open-terminal">Start Here Tips</a>.
+> **Note:** If your terminal is not set up in GitKraken Desktop, see <a href="/gitkraken-desktop/tips/#how-to-open-the-gitkraken-desktop-terminal">How to open the GitKraken Desktop terminal</a>.
 
 **3. Write your bash script**  
 Use a text editor to define your `pre-commit` script. Start with the correct shebang:

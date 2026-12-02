@@ -11,7 +11,7 @@ git_hosts: [GitHub, GitLab, Bitbucket, Azure DevOps, generic]
 integrations: [GitHub, GitLab, Bitbucket, Azure DevOps]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [tips, productivity, shortcuts, integrations, advanced]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     card_color: "purple"
     card_description: "Shortcuts and power features worth knowing"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use these tips to speed up everyday Git work in GitKraken Desktop. You can set up Profiles, navigate with the Command Palette and keyboard shortcuts, run coding agents in parallel worktrees, connect integrations, and control what the Commit Graph shows.
 
@@ -41,7 +41,7 @@ Use these tips to speed up everyday Git work in GitKraken Desktop. You can set u
 
 ## How to set up profiles
 
-Use [Profiles](/start-here/profiles) to keep work and personal repositories separate, or to manage multiple accounts.
+Use [Profiles](/gitkraken-desktop/profiles/) to keep work and personal repositories separate, or to manage multiple accounts.
 
 <figure class='figure center'>
   <img src="/wp-content/uploads/profile-example-2025.png" class="help-center-img img-bordered" alt="GitKraken Desktop showing a different GitHub account linked to each profile.">
@@ -56,7 +56,7 @@ Each profile keeps its own Git config, preferences, and open tabs.
 
 ## How to use the Command Palette
 
-Use the [Command Palette](/start-here/command-palette) to find and run GitKraken Desktop actions from the keyboard.
+Use the [Command Palette](/gitkraken-desktop/command-palette/) to find and run GitKraken Desktop actions from the keyboard.
 
 <figure class='figure center'>
   <img src="/wp-content/uploads/command-palette-2025.gif" class="help-center-img img-bordered" alt="The GitKraken Desktop Command Palette filtering its commands as open and then create are typed, showing matches such as Open in VS Code, Open Repo, Create File, and Create Branch.">
@@ -73,7 +73,7 @@ Common Command Palette actions include:
 
 ## How to use keyboard shortcuts
 
-Use [keyboard shortcuts](/start-here/keyboard-shortcuts) to run common actions without the mouse. To see the full list in GitKraken Desktop, use this shortcut:
+Use [keyboard shortcuts](/gitkraken-desktop/keyboard-shortcuts/) to run common actions without the mouse. To see the full list in GitKraken Desktop, use this shortcut:
 
 <table class='table table--bordered table--shortcuts'>
   <thead>

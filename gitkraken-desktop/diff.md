@@ -11,7 +11,7 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [diff, blame, history, patches, external-tools]
 taxonomy:
@@ -26,11 +26,12 @@ custom_fields:
     card_color: "blue"
     card_description: "Diffs, file history, blame and external diff tools"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to compare uncommitted changes, inspect commit diffs, switch between diff views, review file history or blame, set up an external diff tool, and create or apply patches in GitKraken Desktop.
 
-**Key constraints**
+## Key constraints
+
 - Patch support: Patch creation and application are preliminary features
 - Binary files: GitKraken Desktop does not generate patches from binary files
 - External diff tools: Beyond Compare, FileMerge, Kaleidoscope, KDiff, Araxis, and P4Merge are supported directly
@@ -90,7 +91,7 @@ The built-in diff viewer in GitKraken Desktop includes:
 - Word wrap toggle
 - Arrows to navigate between change sets
 
-Use the <button class="button button--primary button--ui button--nolink"><span style="color:#141422;">Edit in Working Directory</span></button> button to edit the file directly. See [Editing Files](/working-with-files/editing-files).
+Use the <button class="button button--primary button--ui button--nolink"><span style="color:#141422;">Edit in Working Directory</span></button> button to edit the file directly. See [Editing Files](/gitkraken-desktop/editing-files/).
 
 ***
 

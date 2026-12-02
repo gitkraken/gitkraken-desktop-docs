@@ -11,7 +11,7 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [performance, troubleshooting, optimization, maintenance, large-repos]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     card_color: "red"
     card_description: "Speed up large repositories and the Commit Graph"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to diagnose slow or unresponsive behavior in GitKraken Desktop, especially in large or complex repositories. It focuses on practical fixes such as repository maintenance, graph-size limits, auto-fetch changes, branch cleanup, LFS cleanup, and build verification for macOS systems.
 
@@ -63,7 +63,7 @@ Performance issues are commonly linked to large repositories with many reference
 
 ### Repository-level actions
 
-- Use the <kbd>Perform Repo Maintenance</kbd> command from the [Command Palette](/start-here/command-palette). This runs `git maintenance run`, which may take several minutes on large repos.
+- Use the <kbd>Perform Repo Maintenance</kbd> command from the [Command Palette](/gitkraken-desktop/command-palette/). This runs `git maintenance run`, which may take several minutes on large repos.
 - Run [`git gc`](https://git-scm.com/docs/git-gc) in your local repository.
 - Clone a fresh copy of the repository to a new directory.
 

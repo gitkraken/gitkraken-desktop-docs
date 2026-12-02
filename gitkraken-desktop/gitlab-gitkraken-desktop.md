@@ -11,7 +11,7 @@ git_hosts: [GitLab]
 integrations: [GitLab]
 hosted_variant: cloud
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [gitlab, integration, oauth, ssh, pull-requests]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     card_color: "blue"
     card_description: "Clone repositories, manage SSH keys and create pull requests with GitLab.com"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to connect GitKraken Desktop to GitLab.com for repository access, SSH setup, clone and remote workflows, and pull request activity. On the Community plan, GitLab access is limited to public repositories, and you use profiles to work with more than 1 GitLab account.
 
@@ -59,7 +59,7 @@ To configure SSH access after connecting, do one of the following in <kbd>Prefer
 - Click **Generate SSH key and add to GitLab** to generate and upload a key automatically.
 - Click **Add key to GitLab** to upload your existing default SSH key.
 
-After you connect, GitKraken Desktop shows your GitLab repositories when you clone, shows forks when you add remotes, and lets you create and manage pull requests. To manage more than one GitLab account, use multiple [profiles](/start-here/profiles) with a GitKraken Pro plan.
+After you connect, GitKraken Desktop shows your GitLab repositories when you clone, shows forks when you add remotes, and lets you create and manage pull requests. To manage more than one GitLab account, use multiple [profiles](/gitkraken-desktop/profiles/) with a GitKraken Pro plan.
 
 ### What the GitLab integration lets you do
 
@@ -69,7 +69,7 @@ After you connect, GitKraken Desktop shows your GitLab repositories when you clo
 - Identify GitLab repositories by remote avatars on the Commit Graph.
 - Add remotes to GitLab repositories.
 - Create and manage pull requests in GitKraken Desktop.
-- Work with [GitLab Issues](/integrations/gitlab-issues/) alongside your code.
+- Work with [GitLab Issues](/gitkraken-desktop/gitlab-issues/) alongside your code.
 
 > **Note:** The <a href="https://www.gitkraken.com/pricing?source=help_center&product=gitkraken" target="_blank">GitKraken Community plan</a> only supports public repositories.
 
@@ -150,6 +150,6 @@ You can still enter repository URLs manually.
 
 ## How to connect multiple GitLab accounts
 
-GitKraken Desktop supports 1 GitLab account per profile. With [profiles](/start-here/profiles) in GitKraken Pro, you can switch between multiple GitLab accounts.
+GitKraken Desktop supports 1 GitLab account per profile. With [profiles](/gitkraken-desktop/profiles/) in GitKraken Pro, you can switch between multiple GitLab accounts.
 
 > **Note:** **Use multiple profiles when:** you need to switch between separate GitLab identities or organizations cleanly. <strong>Do not use multiple profiles when:</strong> one GitLab account already covers the repositories you need and profile switching would add unnecessary overhead.

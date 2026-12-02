@@ -11,7 +11,7 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [release-notes, changelog, upgrades, version-history]
 og_image: /img/GitKrakenClient-Hero.png
@@ -28,7 +28,7 @@ custom_fields:
     card_color: "green"
     card_description: "The latest release"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 <div style="display:flex; flex-direction:row-reverse; flex-wrap:wrap; align-items:center; gap:8px 32px; margin-bottom:24px;">
   <p style="flex:1 1 300px; margin:0;">This release notes page tracks what's new and changing in the current version of GitKraken Desktop, including new features, improvements, bug fixes, and deprecations. Use it to see what shipped in the most recent release, confirm when a capability became available, or review changes before upgrading.</p>
@@ -44,6 +44,37 @@ custom_fields:
 <a href="https://www.gitkraken.com/download?product=gitkraken&source=help_center" target="_blank" class="button button--basic ">Download Current Version Now</a>
 
 Check out our [GitKraken Roadmap](https://www.gitkraken.com/git-client/roadmap?product=gitkraken&source=help_center) to see what we’re working on.
+
+***
+<a id="v12-7-1"></a>
+## Version 12.7.1
+
+<kbd>Tuesday, December 1st, 2026</kbd>
+
+### New ✨
+ - GitHub pull request stacks can now be rebased in one action. *Rebase stack* in the pull request view, or *Rebase all branches in PR stack* on a branch's context menu, rebases every branch in the stack onto the one below it. Once the stack is rebased, GitKraken offers to force push every branch it moved. *Undo* moves all of the rebased local branches back in a single step; it does not change any branches already pushed to the remote.
+
+### Improvements 🙌
+ - A rebase started by an older version of GitKraken Desktop can no longer be continued; GitKraken Desktop now offers to abort it.
+ - On Windows, Git hooks that GitKraken Desktop runs itself, such as GitFlow's, now use the sh included with GitKraken Desktop. The *Path to sh.exe* setting is removed from *Preferences > General*, and you are no longer asked for sh.exe when opening a repository with hooks.
+ - In a repository that uses Git LFS, finishing a merge, cherry-pick, revert, or rebase whose conflicts you resolved is faster when LFS files were deleted or edited: GitKraken Desktop takes less time to work out which missing LFS files it needs to download.
+ - When Git reports that a repository is owned by another user, GitKraken Desktop now asks whether to trust it before opening it. Trusting it adds the folder to `safe.directory` in your global Git config, so you are asked only once per repository.
+ - Opening a repository no longer runs file system monitor programs set in that repository's own Git config. Git's built-in monitor still works, and so does a monitor program set in your global Git config (using either a full path, or a path starting with `~/`).
+
+### Bug Fixes 🐛
+ - Fixed an issue where Conflict Prevention could miss conflicts with teammates on a branch from a remote whose name contains a slash, such as `team/origin`.
+ - Fixed an issue where a remote branch could be assigned to the wrong remote when one remote's name starts with another's, such as `team` and `team/origin`, which could make *Push* fail.
+ - Fixed an issue where *Discard all changes* added an *Undo* entry named Discard "undefined" that restored nothing, when the only changes were edited files inside a submodule.
+ - Fixed an issue where merging, cherry-picking, reverting, or applying a cloud patch with a commit failed after choosing *Stage and Continue* for a submodule checked out at a commit that was not staged. These actions now offer only *Continue* and *Cancel*; a cherry-pick, revert, or cloud patch that does not commit still offers *Stage and Continue*.
+ - Fixed an issue on Windows and Linux where *Undo*, *Redo*, *Cut*, *Copy*, *Paste*, and *Select All* in the *Edit* menu did nothing, including while editing a file.
+ - Fixed an issue where checking out a branch moved a submodule away from a commit made in it that was not staged, without asking, which left that commit on no branch. GitKraken Desktop now asks first, and offers *Stage and Continue* when staging keeps the submodule at that commit.
+ - Fixed an issue where merging a GitHub pull request from the Launchpad pull request panel failed with a repository settings error and did not merge.
+ - Fixed an issue where an action that stashes your changes first, such as a merge or rebase, could move a submodule back from a commit you had checked out but not staged, without asking, when other changes were stashed too. GitKraken Desktop now asks before stashing, so you can cancel.
+ - Fixed an issue where deleting a remote branch whose remote is not set up in the repository failed with a "Cannot read properties of undefined" error. GitKraken Desktop now deletes the branch from your repository without trying to push to a remote.
+ - Fixed an issue where merging, pulling, cherry-picking, reverting, or applying a patch in a repository that uses Git LFS pulled every LFS file afterwards, which could take several seconds. Now only LFS files that are still missing are downloaded, for example after finishing a merge whose conflicts were resolved.
+ - Fixed an issue where *Revert Hunk* failed with a "patch does not apply" error when the hunk reached the end of the file, for example after adding lines at the end.
+ - Fixed an issue where the commit and changes panel could go blank for a repository tab after switching between tabs for a while, and selecting other commits did not bring it back until the tab was closed and reopened.
+ - Fixed an issue where the AI-generated pull request title and description could describe changes made only on the base branch, when the base branch had commits the pull request branch did not.
 
 ***
 <a id="v12-7-0"></a>

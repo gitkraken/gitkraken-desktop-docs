@@ -11,7 +11,7 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [branches, merge, rebase, conflicts, squash]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     card_color: "amber"
     card_description: "Create branches, merge, rebase and resolve conflicts"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to create, rename, delete, merge, and rebase branches in GitKraken Desktop, resolve merge conflicts, and set up an external merge tool. Compare merge-based and rebase-based workflows to choose the right history strategy for your branch.
 
@@ -70,7 +70,7 @@ Looking for a quick summary? See [how GitKraken solves merge conflicts](https://
 1. Drag the source branch onto the target branch and select **Rebase**.
 2. Resolve any conflicts if prompted, then confirm.
 
-To delete a branch, first check out a different branch, then right-click the target branch and select **Delete**. Use <kbd>Shift</kbd> or <kbd>Cmd</kbd>/<kbd>Ctrl</kbd> in the Left Panel to select and delete multiple branches at once.
+To delete a branch, first check out a different branch, then right-click the target branch and select **Delete**. Use <kbd>Shift</kbd> or <kbd>Ctrl/⌘</kbd> in the Left Panel to select and delete multiple branches at once.
 
 ***
 
@@ -85,7 +85,7 @@ Create a new branch when working on a feature or fix. Right-click any commit to 
   <figcaption style="text-align:center; color:#888">Create a branch by right-clicking on a commit</figcaption>
 </figure>
 
-A branch is a pointer to a specific commit. Use branches to isolate changes from the main codebase. Consider adopting [GitFlow](/git-workflows-and-extensions/git-flow) for structured branching strategies.
+A branch is a pointer to a specific commit. Use branches to isolate changes from the main codebase. Consider adopting [GitFlow](/gitkraken-desktop/git-flow/) for structured branching strategies.
 
 ### How to check out a branch
 
@@ -115,7 +115,7 @@ Right-click the branch label or use the Left Panel to rename the current branch.
   <figcaption style="text-align:center; color:#888">Rename a branch from the graph or Left Panel</figcaption>
 </figure>
 
-You can also rename a branch from the Command Palette (<kbd>Cmd</kbd>/<kbd>Ctrl</kbd> + <kbd>P</kbd>):
+You can also rename a branch from the Command Palette (<kbd>Ctrl/⌘ + P</kbd>):
 
 <figure>
   <img src="/wp-content/uploads/rename-branch-command-palette@2x.png" class="help-center-img img-bordered" alt="Command Palette in GitKraken Desktop showing filtered results for 'Rename Branch'">
@@ -133,7 +133,7 @@ If the branch is checked out in a [worktree](/gitkraken-desktop/worktrees/), its
 
 Use multi-select in the Left Panel to delete several branches at once:
 - <kbd>Shift</kbd> to select a range
-- <kbd>&#8984;</kbd> / <kbd>Ctrl</kbd> to select specific branches
+- <kbd>Ctrl/⌘</kbd> to select specific branches
 
 <figure>
   <img src="/wp-content/uploads/multi-delete-branches.gif" class="help-center-img img-bordered" alt="Confirmation prompt for deleting multiple local branches in GitKraken Desktop">
@@ -252,7 +252,7 @@ Use checkboxes or click <button class='button button--success button--ui button-
 
 After resolving, save and commit the output.
 
-> **Tip:** Use <kbd>Cmd</kbd>/<kbd>Ctrl</kbd> + <kbd>F</kbd> to search inside the Merge Tool.
+> **Tip:** Use <kbd>Ctrl/⌘ + F</kbd> to search inside the Merge Tool.
 
 <figure>
   <img src="/wp-content/uploads/merge-tool-gif.gif" class="help-center-img img-bordered" alt="Resolving a merge conflict in the GitKraken Desktop Merge Tool by selecting side B, saving, and clicking Commit and Merge.">
@@ -337,6 +337,8 @@ To rebase:
 </figure>
 
 Rebasing rewrites history but results in a more linear and readable commit tree.
+
+To rebase every branch in a GitHub.com pull request stack at once, right-click a local branch in the stack and select **Rebase all branches in PR stack**, which names the stack and its base branch, such as **Rebase all branches in PR stack 11 onto origin/main**. See [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
 
 ### How to rebase a range of commits onto another branch
 

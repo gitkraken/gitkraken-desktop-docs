@@ -11,7 +11,7 @@ git_hosts: [GitHub, GitLab, Bitbucket, Azure DevOps, generic]
 integrations: [GitHub, GitLab, Bitbucket, Azure DevOps]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [faq, troubleshooting, ssh, plans, os-support]
 
@@ -24,7 +24,7 @@ custom_fields:
     nav_parent: ""
     page_type: "content"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Find quick answers to common GitKraken Desktop questions about supported platforms, accounts and plans, authentication, remote access, and troubleshooting.
 
@@ -87,9 +87,9 @@ OpenCode and Gemini CLI can run in fully air-gapped environments when they are c
 Get answers about integrations, platforms, accounts, and everyday tasks.
 
 ### Does GitKraken support TFS, Visual Studio Team Services, or Azure DevOps?
-Yes. GitKraken Desktop integrates with [Azure DevOps](/integrations/azure-devops/). For TFS, clone the repository manually using <kbd>File > Clone Repo</kbd> and provide the HTTPS URL. On macOS or Linux, enable _Basic Authentication_ in IIS for TFS. If password authentication fails, use a personal access token (PAT).
+Yes. GitKraken Desktop integrates with [Azure DevOps](/gitkraken-desktop/azure-devops/). For TFS, clone the repository manually using <kbd>File > Clone Repo</kbd> and provide the HTTPS URL. On macOS or Linux, enable _Basic Authentication_ in IIS for TFS. If password authentication fails, use a personal access token (PAT).
 
-For more information, see [SSH and HTTPS authentication](/integrations/authentication).
+For more information, see [SSH and HTTPS authentication](/gitkraken-desktop/authentication/).
 
 ### What Linux distributions are supported?
 GitKraken Desktop supports:
@@ -100,7 +100,7 @@ GitKraken Desktop supports:
 Other distributions may work but are not officially supported.
 
 ### Can I use multiple GitHub/GitLab/Bitbucket/Azure DevOps accounts?
-Yes, with a paid license. Use [Profiles](/start-here/profiles) to configure separate integrations for each account.
+Yes, with a paid license. Use [Profiles](/gitkraken-desktop/profiles/) to configure separate integrations for each account.
 
 ### How do I change my commit avatar?
 GitKraken Desktop shows the [Gravatar](https://gravatar.com/) linked to the email address in your `.gitconfig`. To change your avatar, update your Gravatar.
@@ -112,10 +112,10 @@ Yes. Subscriptions are linked to your email address, not a specific machine.
 The drop-down shows only forks. Use the [URL option](/gitkraken-desktop/pushing-and-pulling/#how-to-add-a-remote) to add other remotes.
 
 ### How do I push a local project to GitHub or other remotes?
-1. [Initialize a new project](/working-with-repositories/open-clone-init/#initialize-a-new-project) remotely.
-2. [Open your local project](/working-with-repositories/open-clone-init/#opening-an-existing-project).
-3. Add the new project as a [remote](/working-with-repositories/pushing-and-pulling/).
-4. Set your branch's [upstream](/working-with-repositories/pushing-and-pulling/#setting-the-upstream-branch).
+1. [Initialize a new project](/gitkraken-desktop/open-clone-init/#how-to-initialize-a-new-project) remotely.
+2. [Open your local project](/gitkraken-desktop/open-clone-init/#how-to-open-an-existing-project).
+3. Add the new project as a [remote](/gitkraken-desktop/pushing-and-pulling/).
+4. Set your branch's [upstream](/gitkraken-desktop/pushing-and-pulling/#how-to-set-an-upstream-branch).
 5. Push and confirm the Force Push prompt.
 
 ### How do I sign in to GitKraken?
@@ -165,7 +165,7 @@ Make sure you are signed in with the email address associated with your subscrip
 
 ### Why can’t GitKraken connect to the internet (firewall or proxy)?
 - GitKraken Desktop works with most firewalls, but some proxy auto-config (PAC) files or proxy settings need manual configuration.
-- Use `http.proxy` or `remote.<name>.proxy` in Git config. See [Authentication](/integrations/authentication).
+- Use `http.proxy` or `remote.<name>.proxy` in Git config. See [Authentication](/gitkraken-desktop/authentication/).
 
 ### Why is the graph missing commits or showing errors?
 Run `git gc` in a terminal, or clone the repository into a new directory.

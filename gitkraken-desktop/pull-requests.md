@@ -11,7 +11,7 @@ git_hosts: [GitHub, GitLab, Bitbucket, Azure DevOps]
 integrations: [GitHub, GitLab, Bitbucket, Azure DevOps]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [pull-requests, review, templates, suggestions, merge]
 taxonomy:
@@ -26,7 +26,7 @@ custom_fields:
     card_color: "amber"
     card_description: "Create, review and merge pull requests"
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to create, review, filter, comment on, and merge pull requests (PRs) in GitKraken Desktop on GitHub, GitLab, Bitbucket, and Azure DevOps. On GitHub, you also get GitHub Pull Request View, stacked pull requests, code suggestions, and in-app merge options. To review a pull request, you open it in GitKraken Code Review on GitKraken.dev.
 
@@ -35,6 +35,7 @@ Use this page to create, review, filter, comment on, and merge pull requests (PR
 - Supported providers on this page: GitHub, GitLab, Bitbucket, and Azure DevOps
 - Precondition: Push your branch to the remote before creating a pull request
 - GitHub-only features: GitHub Pull Request View, stacked pull requests on GitHub.com, code suggestions, and in-app merge options
+- Stack rebase: Git 2.38.2 or later; the Git bundled with GitKraken Desktop meets this requirement
 - Pull request review: **Review on GitKraken.dev** opens GitHub, GitLab, and Azure DevOps pull requests in GitKraken Code Review in your browser; it is not available in GitKraken On-Premise (Self-Hosted Server and Serverless)
 - Template support: Pull request templates are supported for GitHub, GitLab, and Azure DevOps
 - Azure DevOps note: If the PR form does not populate, check the remote URL and integration domain on the Azure DevOps integration page
@@ -63,6 +64,8 @@ Use this page to create, review, filter, comment on, and merge pull requests (PR
 **To merge a pull request:** Click **Merge Pull Request** in GitHub Pull Request View and select a merge strategy (merge commit, squash, or rebase).
 
 **To create a stacked pull request on GitHub.com:** Create a pull request from a branch whose target already has an open pull request. In the Create Pull Request panel, select **Start a pull request stack** or **Add this pull request to an existing stack**. GitKraken Desktop shows which pull requests the new one will stack on.
+
+**To rebase a pull request stack on GitHub.com:** Click **Rebase stack** in GitHub Pull Request View. See [How to rebase a pull request stack](#how-to-rebase-a-pull-request-stack).
 
 **To filter pull requests:** Use a predefined filter such as **My Pull Requests**, or create custom filters in the Left Panel. PR icons show CI status and review state.
 
@@ -121,11 +124,11 @@ If you change the target branch, GitKraken Desktop clears the stacking option. I
 
 GitKraken Desktop shows a pull request's place in its stack in GitHub Pull Request View, the Commit Panel, the graph, and the Left Panel, so you can move between related pull requests.
 
-In GitHub Pull Request View, the header shows the pull request's position in the stack, such as **2/2**. Use the arrows next to it to move between the open pull requests in the stack. Above **Merge Pull Request**, GitKraken Desktop lists each pull request in the stack down to the base branch, with a status for each one: **Ready**, **Not ready**, **Draft**, **Merged**, **Closed**, or **Blocked downstack**.
+In GitHub Pull Request View, the header shows the pull request's position in the stack, such as **3/3**. Use the arrows next to it to move between the open pull requests in the stack. Above **Merge Pull Request**, GitKraken Desktop lists each pull request in the stack down to the base branch, with a status for each one: **Ready**, **Not ready**, **Draft**, **Merged**, **Closed**, or **Blocked downstack**.
 
 <figure>
-  <img src='/wp-content/uploads/gkd-12-6-stacked-pr-view.png' 
-       alt="GitHub Pull Request View in GitKraken Desktop for pull request #104, showing its stack position 2/2 with previous and next arrows in the header, and a list of the stacked pull requests #104 and #103 above the main base branch and the Merge Pull Request button." 
+  <img src='/wp-content/uploads/gkd-stacked-pr-view-01-v2@2x.png' 
+       alt="GitHub Pull Request View for pull request #10, third of three in its stack, with the Rebase stack button above the stacked pull requests #10, #9, and #8." 
        class="help-center-img img-bordered">
   <figcaption style="text-align:center; color:#888">View and navigate a pull request stack in GitHub Pull Request View</figcaption>
 </figure>
@@ -144,6 +147,26 @@ In the graph, hover over a pull request icon on a branch to see the pull request
        class="help-center-img img-bordered">
   <figcaption style="text-align:center; color:#888">See a pull request's stack position from the graph</figcaption>
 </figure>
+
+### How to rebase a pull request stack
+
+When the stack's base branch gets new commits, rebase the whole stack in one action instead of rebasing each branch by hand. GitKraken Desktop rebases each branch in the stack onto the branch below it, and rebases the bottom branch onto the stack's remote base branch, such as `origin/main`. GitKraken Desktop leaves out merged pull requests at the bottom of the stack. Rebasing a stack needs Git 2.38.2 or later. The Git bundled with GitKraken Desktop meets this requirement. If you use an older Git, the options to rebase a stack do not appear.
+
+1. Start the rebase in one of these ways:
+   - In GitHub Pull Request View, click **Rebase stack** above the list of pull requests in the stack.
+   - In the graph or the Left Panel, right-click a local branch in the stack and select **Rebase all branches in PR stack**. The menu item names the stack and the branch it rebases onto, such as **Rebase all branches in PR stack 11 onto origin/main**.
+2. Click **Yes, Start Rebase** to confirm. The confirmation also tells you if GitKraken Desktop must first stash your changes, check out the top branch of the stack, or create local branches for pull requests that have none yet.
+3. Resolve any conflicts that stop the rebase, and then continue the rebase as usual.
+4. Click **Force Push** to update the stack's remote branches when the rebase finishes, or click **No** to keep them as they are.
+
+<figure>
+  <img src="/wp-content/uploads/gkd-pr-stack-rebase-01@2x.png" style="max-width: 75%; height: auto; margin: 0 auto;" class="help-center-img img-bordered" alt="The stack panel in GitHub Pull Request View with the Rebase stack button highlighted above three stacked pull requests, from the viewed pull request down to the main branch they are built on.">
+  <figcaption style="color:#888; text-align:center">Rebase the whole stack from GitHub Pull Request View</figcaption>
+</figure>
+
+To reverse a stack rebase, click **Undo** in the toolbar. One undo moves every rebased local branch back but leaves remote branches you already force pushed as they are. See [How to Undo and Redo Git Actions](/gitkraken-desktop/undo-and-redo/).
+
+If **Rebase stack** is disabled, hover over it to see why. For example, the stack's remote base branch is missing until you fetch, or a rebase is still in progress.
 
 ***
 
@@ -373,7 +396,7 @@ Active PRs appear with this icon <em class='context-menu'><img alt="" style='hei
   <figcaption style="text-align:center; color:#888">Pull request panel and filters</figcaption>
 </figure>
 
-Use the predefined filters **My Pull Requests** or **All Pull Requests**, or [create custom filters](/working-with-repositories/pull-requests-filter-syntax/).
+Use the predefined filters **My Pull Requests** or **All Pull Requests**, or [create custom filters](/gitkraken-desktop/pull-requests-filter-syntax/).
 
 Tooltips show branch, author, status, and more:
 
