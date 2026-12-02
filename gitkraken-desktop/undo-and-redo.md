@@ -11,14 +11,14 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [undo, redo, history, shortcuts, command-palette]
 taxonomy:
     category: gitkraken-desktop
 ---
 
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to undo or redo Git actions in GitKraken Desktop, such as an accidental commit, a discarded change, or a deleted branch.
 
@@ -37,9 +37,9 @@ To undo a supported action, click the **Undo** button. If you undo something by 
 ## Quick Start
 
 
-**To undo an action:** Click the **Undo** button in the toolbar, or press <kbd>Cmd + Z</kbd> (Mac) or <kbd>Ctrl + Z</kbd> (Windows/Linux).
+**To undo an action:** Click the **Undo** button in the toolbar, or press <kbd>Ctrl/⌘ + Z</kbd>.
 
-**To redo an undone action:** Press <kbd>Cmd + Y</kbd> or <kbd>Cmd + Shift + Z</kbd> (Mac), or <kbd>Ctrl + Y</kbd> or <kbd>Ctrl + Shift + Z</kbd> (Windows/Linux).
+**To redo an undone action:** Press <kbd>Ctrl/⌘ + Y</kbd> or <kbd>Ctrl/⌘ + Shift + Z</kbd>.
 
 **Supported undo actions include:** Checkout, Commit, Discard, Delete branch, Remove remote, Reset branch to a commit, and rebase operations including Interactive Rebase, Multi-Commit Cherry Pick, dropping and rewording commits, and AI Commit Compose.
 
@@ -63,8 +63,15 @@ You can undo the following actions in GitKraken Desktop:
 + Remove remote
 + Reset branch to a commit
 + Rebase operations, including Interactive Rebase, Multi-Commit Cherry Pick, dropping and rewording commits, and AI Commit Compose (Recompose with AI)
++ Rebase of a pull request stack
 
-If you have uncommitted changes when you undo or redo a reset (such as dropping the latest commit) or a rebase, GitKraken Desktop asks you to stash them first. Click **Yes, Stash Changes** to stash your changes and continue, or **Cancel** to leave everything as it is.
+When you undo a pull request stack rebase, GitKraken Desktop moves every rebased local branch back. Remote branches you already force pushed stay as they are. See [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
+
+If you have uncommitted changes when you undo or redo a reset (such as dropping the latest commit) or a rebase, GitKraken Desktop asks you to stash them first:
+
+- For a reset, click **Yes, Stash Changes** to stash your changes and continue.
+- For a rebase, click **Yes, Start Rebase** to stash your changes and continue.
+- To leave everything as it is, click **Cancel**.
 
 Undo lets you recover from common mistakes without using the command line. To reverse changes a coding agent made, see [Review and Undo AI Coding Agent Changes](/gitkraken-desktop/review-and-undo-agent-changes/).
 

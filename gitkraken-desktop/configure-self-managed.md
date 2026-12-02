@@ -11,14 +11,14 @@ git_hosts: [n/a]
 integrations: []
 hosted_variant: self-hosted
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [self-hosted, ldap, smtp, super-user, configuration]
 taxonomy:
     category: gitkraken-desktop
 ---
 
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to complete the first-time configuration of GitKraken Self-Hosted Server after installation. It covers license upload, authentication mode selection, LDAP setup, SMTP settings, Super User creation, and initial user-management steps needed before the server is ready for administrators and users.
 
@@ -179,7 +179,7 @@ The Super User is the license owner of GitKraken Self-Hosted. This account:
 </figure>
 
 <div class='callout callout--neutral'>
-  <p>Note: To reset the Super User password, visit the <a href="/enterprise/upgrade-enterprise/#reset-the-super-user-password">upgrade guide</a>.</p>
+  <p>Note: To reset the Super User password, visit the <a href="/gitkraken-desktop/upgrade-enterprise/#how-to-reset-the-super-user-password">upgrade guide</a>.</p>
 </div>
 
 Configuration is now complete! You should see the 'Manage Users' screen, where you can begin adding users.

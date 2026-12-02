@@ -11,13 +11,13 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [activity-logs, logs, troubleshooting, git-actions, hooks]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to inspect Activity Logs in GitKraken Desktop when you need to see recent Git operations, application events, performance timing, or Git hook output. It explains the difference between the Application and Repository tabs, how extended logging changes the output, and how hook failures surface in the log UI.
 
@@ -109,7 +109,7 @@ Enabling extended logging adds more granularity, including details like Auto-fet
 
 ## How the Git hook log works
 
-If you use <a href="/working-with-repositories/githooks/">Git hooks</a>, the *Repository* tab will display hook activity such as:
+If you use <a href="/gitkraken-desktop/githooks/">Git hooks</a>, the *Repository* tab will display hook activity such as:
 - Success messages
 - Warnings and failures
 - Errors

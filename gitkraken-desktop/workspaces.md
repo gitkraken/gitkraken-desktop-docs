@@ -11,13 +11,13 @@ git_hosts: [GitHub, GitLab, Bitbucket, Azure DevOps]
 integrations: [GitHub, GitLab, Bitbucket, Azure DevOps]
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [workspaces, cloud-workspaces, local-workspaces, multi-repo, launchpad]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to create Local or Cloud Workspaces in GitKraken Desktop so you can organize repositories, run multi-repository actions, review pull requests across a group of repos, and share workspace context with a team. Cloud Workspaces require connected integrations, while Local Workspaces stay on your machine until you convert them.
 
@@ -92,7 +92,7 @@ To open the Repo Management tab, do one of the following:
 
 ## How Cloud Workspaces work
 
-Cloud Workspaces are available from any machine, and you can share them with selected [teams](/start-here/teams/) in your organization. Use them to run [multi-repository actions](#how-to-run-multi-repository-actions-in-a-cloud-workspace) and manage pull requests for all their repositories in one place.
+Cloud Workspaces are available from any machine, and you can share them with selected [teams](/gitkraken-desktop/teams/) in your organization. Use them to run [multi-repository actions](#how-to-run-multi-repository-actions-in-a-cloud-workspace) and manage pull requests for all their repositories in one place.
 
 <div class='callout callout--warning'>
   <p><strong>Note:</strong> Cloud Workspaces are not available in GitKraken On-Premise Serverless or Self-Hosted Server deployments. See <a href="#how-local-workspaces-work">How Local Workspaces work</a> for the supported alternative in those environments.</p>

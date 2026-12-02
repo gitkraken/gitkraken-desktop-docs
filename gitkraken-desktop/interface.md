@@ -11,13 +11,13 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [interface, toolbar, left-panel, commit-graph, commit-panel, status-bar]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to find your way around the main areas of the GitKraken Desktop interface: the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Each area links to a task guide when you need the full steps.
 
@@ -139,14 +139,14 @@ For in-app terminal behavior, worktree-specific terminal sessions, and manual co
 
 | Icon | Section | What it does |
 | --- | --- | --- |
-| <img alt="" src='/wp-content/uploads/gk-new-local-icon.svg' class='img-responsive' style='width: 36px; height: 36px; object-fit: contain;'> | **Local** | <p>References to local branches that point to specific commits.</p><p>For help with branches, see <a href="/working-with-repositories/branching-and-merging">Branching and Merging</a>.</p> |
-| <img alt="" src='/wp-content/uploads/gk-new-remote-icon.svg' class='img-responsive' style='width: 36px; height: 36px; object-fit: contain;'> | **Remote** | <p>References to remote branches.</p><p>For more information, see <a href="/working-with-repositories/pushing-and-pulling">Pushing and Pulling</a>.</p> |
-| <img alt="" src='/wp-content/uploads/gk-new-pull-requests-icon.svg' class='img-responsive' style='width: 36px; height: 36px; object-fit: contain;'> | **Pull Requests** | <p>Shows active pull requests for merging one branch into another.</p><p>With a supported integration, you can create pull requests directly from GitKraken Desktop. For more information, see <a href="/working-with-repositories/pull-requests">Pull Requests</a>.</p> |
-| <i class="fa fa-list-ul" aria-hidden="true" style="display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; font-size: 36px;"></i> | **Issues** | <p>Shows issues connected to your repository integrations.</p><p>For more information, see <a href="/integrations/jira/">Jira</a>, <a href="/integrations/github-issues/">GitHub Issues</a>, <a href="/integrations/gitlab-issues/">GitLab Issues</a>, or <a href="/integrations/trello/">Trello</a>.</p> |
-| <i class="fa fa-users" aria-hidden="true" style="display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; font-size: 36px;"></i> | **Teams** | <p>See what your <a href="/working-with-repositories/team-view/">Team</a> members are working on.</p> |
-| <img alt="" src='/wp-content/uploads/gk-new-tags-icon.svg' class='img-responsive' style='width: 36px; height: 36px; object-fit: contain;'> | **Tags** | <p>References that point to specific commits and do not move.</p><p>For more information, see <a href="/working-with-repositories/tags">Tags</a>.</p> |
-| <img alt="" src='/wp-content/uploads/gk-new-stash-icon.svg' class='img-responsive' style='width: 36px; height: 36px; object-fit: contain;'> | **Stashes** | <p>Stored file changes from the working copy.</p><p>For more information, see <a href="/working-with-commits/stashing">Stashing</a>.</p> |
-| <img alt="" src='/wp-content/uploads//gk-new-submodules-icon.svg' class='img-responsive' style='width: 36px; height: 36px; object-fit: contain;'> | **Submodules** | <p>A Git repository in a subdirectory of the current repository.</p><p>For more information, see <a href="/working-with-repositories/submodules">Submodules</a>.</p> |
+| <img alt="" src='/wp-content/uploads/gk-new-local-icon.svg' class='img-responsive' style='width: 36px; height: 36px; object-fit: contain;'> | **Local** | <p>References to local branches that point to specific commits.</p><p>For help with branches, see <a href="/gitkraken-desktop/branching-and-merging/">Branching and Merging</a>.</p> |
+| <img alt="" src='/wp-content/uploads/gk-new-remote-icon.svg' class='img-responsive' style='width: 36px; height: 36px; object-fit: contain;'> | **Remote** | <p>References to remote branches.</p><p>For more information, see <a href="/gitkraken-desktop/pushing-and-pulling/">Pushing and Pulling</a>.</p> |
+| <img alt="" src='/wp-content/uploads/gk-new-pull-requests-icon.svg' class='img-responsive' style='width: 36px; height: 36px; object-fit: contain;'> | **Pull Requests** | <p>Shows active pull requests for merging one branch into another.</p><p>With a supported integration, you can create pull requests directly from GitKraken Desktop. For more information, see <a href="/gitkraken-desktop/pull-requests/">Pull Requests</a>.</p> |
+| <i class="fa fa-list-ul" aria-hidden="true" style="display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; font-size: 36px;"></i> | **Issues** | <p>Shows issues connected to your repository integrations.</p><p>For more information, see <a href="/gitkraken-desktop/jira/">Jira</a>, <a href="/gitkraken-desktop/github-issues/">GitHub Issues</a>, <a href="/gitkraken-desktop/gitlab-issues/">GitLab Issues</a>, or <a href="/gitkraken-desktop/trello/">Trello</a>.</p> |
+| <i class="fa fa-users" aria-hidden="true" style="display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; font-size: 36px;"></i> | **Teams** | <p>See what your <a href="/gitkraken-desktop/team-view/">Team</a> members are working on.</p> |
+| <img alt="" src='/wp-content/uploads/gk-new-tags-icon.svg' class='img-responsive' style='width: 36px; height: 36px; object-fit: contain;'> | **Tags** | <p>References that point to specific commits and do not move.</p><p>For more information, see <a href="/gitkraken-desktop/tags/">Tags</a>.</p> |
+| <img alt="" src='/wp-content/uploads/gk-new-stash-icon.svg' class='img-responsive' style='width: 36px; height: 36px; object-fit: contain;'> | **Stashes** | <p>Stored file changes from the working copy.</p><p>For more information, see <a href="/gitkraken-desktop/stashing/">Stashing</a>.</p> |
+| <img alt="" src='/wp-content/uploads//gk-new-submodules-icon.svg' class='img-responsive' style='width: 36px; height: 36px; object-fit: contain;'> | **Submodules** | <p>A Git repository in a subdirectory of the current repository.</p><p>For more information, see <a href="/gitkraken-desktop/submodules/">Submodules</a>.</p> |
 
 ### How to filter the Left Panel
 
@@ -182,7 +182,7 @@ The Commit Panel has 3 sections, in the order you use them:
     <figcaption style="text-align: center; color: #888;">Color indicators help distinguish file changes (e.g., renamed, deleted).</figcaption>
 </figure>
 
-For more about staging and committing, see [committing work](/working-with-commits/commits).
+For more about staging and committing, see [committing work](/gitkraken-desktop/commits/).
 
 ***
 
@@ -247,7 +247,7 @@ Switch between multiple repositories using tabs.
 
 To switch tabs, press <kbd>Cmd</kbd>/<kbd>Ctrl</kbd> + <kbd>1</kbd> to <kbd>9</kbd>. To open a new tab, click <kbd>+</kbd> or press <kbd>Cmd</kbd>/<kbd>Ctrl</kbd> + <kbd>T</kbd>. To close a tab, middle-click it or press <kbd>Cmd</kbd>/<kbd>Ctrl</kbd> + <kbd>W</kbd>.
 
-Each [profile](/start-here/profiles/) keeps its own set of tabs.
+Each [profile](/gitkraken-desktop/profiles/) keeps its own set of tabs.
 
 <figure class='figure center'>
     <img src='/wp-content/uploads/profile-tabs-2025.gif' class="help-center-img img-bordered" alt="GitKraken Desktop interface showing repository tabs changing automatically when switching between user profiles">
@@ -321,4 +321,4 @@ Filter commits by author via the <i class='fa fa-filter'></i> in the AUTHOR colu
 
 GitKraken Desktop saves column selections, widths, and order for each repository. You can also configure columns from <kbd><strong>Preferences > UI Customization</strong></kbd>.
 
-For more advanced views, see [Hiding and Soloing](/working-with-repositories/hiding-and-soloing).
+For more advanced views, see [Hiding and Soloing](/gitkraken-desktop/hiding-and-soloing/).

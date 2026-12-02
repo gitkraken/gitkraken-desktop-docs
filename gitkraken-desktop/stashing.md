@@ -11,20 +11,20 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [stash, pop, apply, work-in-progress, partial-stash]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to stash, apply, pop, rename, and partially restore uncommitted changes in GitKraken Desktop when you need to switch context without creating a commit. You can stash all your changes or only selected files, and manage your stashes from the Commit Graph or the Left Panel.
 
 ## Requirements and limits
 
 - Workflow scope: Uncommitted local changes only
-- Submodule limitation: Changes inside a submodule, a submodule checked out at another commit, and folders that hold their own Git repository are not stashed. Commit or stash those changes from the submodule itself
+- Submodule limitation: GitKraken Desktop does not stash changes inside a submodule or in folders that hold their own Git repository. GitKraken Desktop stashes a submodule checked out at another commit only together with other changes. If the submodule is your only change, GitKraken Desktop shows **Nothing to stash**. Commit or stash changes inside a submodule from the submodule itself
 - Apply vs. pop: **Apply Stash** keeps the stash; **Pop Stash** applies it and removes it
 - Partial stash behavior: Applying a single file from a partial stash does not remove the stash
 - Naming option: Name the stash before creating it in the WIP node's `// WIP` field or the **Stash title** field in the Commit Panel

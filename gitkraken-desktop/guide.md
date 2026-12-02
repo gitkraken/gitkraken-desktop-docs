@@ -11,13 +11,13 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [git, beginner, guide, workflow]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px 32px; margin-bottom:24px;">
   <p style="flex:1 1 300px; margin:0;">Learn a basic GitKraken Desktop workflow: clone a repository, create a branch, make and stage changes, commit them, push the branch, and merge the work back. These steps are for new Git users who want a practical first path through GitKraken Desktop.</p>
@@ -29,7 +29,7 @@ taxonomy:
 - The steps cover a basic workflow, not every GitKraken Desktop option or edge case.
 - You need access to a Git repository you can clone, change, commit to, and push from GitKraken Desktop.
 - Whether you can push and merge depends on your remote permissions and repository policy.
-- Resolving merge conflicts is outside these steps. See [Branching and Merging](/working-with-repositories/branching-and-merging).
+- Resolving merge conflicts is outside these steps. See [Branching and Merging](/gitkraken-desktop/branching-and-merging/).
 
 ***
 
@@ -127,7 +127,7 @@ After editing, select the <kbd>//WIP</kbd> node to view unstaged changes. To sta
 
 Then enter a commit message and click <button class='button button--success button--ui button--nolink'>Commit Changes to 1 File</button>.
 
-Learn more about [staging](/working-with-commits/staging) and [committing](/working-with-commits/commits).
+Learn more about [staging](/gitkraken-desktop/staging/) and [committing](/gitkraken-desktop/commits/).
 
 ### How to merge back to main
 
@@ -145,13 +145,13 @@ To merge, drag `develop` onto `main` in the Commit Graph and select <kbd>Merge d
   <figcaption style="text-align:center; color:#888">Drag develop onto main to merge branches.</figcaption>
 </figure>
 
-Learn more in [Branching and Merging](/working-with-repositories/branching-and-merging).
+Learn more in [Branching and Merging](/gitkraken-desktop/branching-and-merging/).
 
 ***
 
 ## Getting started summary
 
-This basic workflow sets the foundation for more advanced topics like [pushing and pulling](/working-with-repositories/pushing-and-pulling) and [GitFlow](/git-workflows-and-extensions/git-flow).
+This basic workflow sets the foundation for more advanced topics like [pushing and pulling](/gitkraken-desktop/pushing-and-pulling/) and [GitFlow](/gitkraken-desktop/git-flow/).
 
 When you are ready to go further, continue with:
 

@@ -245,6 +245,16 @@ Use this page to find your way around the main areas of the GitKraken Desktop in
 
 Use this page to find your way around the main areas of the GitKraken Desktop interface: the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Each area links to a task guide when you need the full steps.
 
+Use this page to find your way around the main areas of the GitKraken Desktop interface: the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Each area links to a task guide when you need the full steps.
+
+Use this page to find your way around the main areas of the GitKraken Desktop interface: the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Each area links to a task guide when you need the full steps.
+
+Use this page to find your way around the main areas of the GitKraken Desktop interface: the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Each area links to a task guide when you need the full steps.
+
+Use this page to find your way around the main areas of the GitKraken Desktop interface: the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Each area links to a task guide when you need the full steps.
+
+Use this page to find your way around the main areas of the GitKraken Desktop interface: the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Each area links to a task guide when you need the full steps.
+
 ## Requirements and limits
 
 - Scope: Interface overview, not full task-specific workflows
@@ -378,7 +388,7 @@ The Commit Panel has 3 sections, in the order you use them:
 
 Color indicators help distinguish file changes (e.g., renamed, deleted).
 
-For more about staging and committing, see [committing work](/working-with-commits/commits).
+For more about staging and committing, see [committing work](/gitkraken-desktop/commits/).
 
 ***
 
@@ -420,7 +430,7 @@ Rearrange tabs via drag-and-drop.
 
 To switch tabs, press Cmd/Ctrl + 1 to 9. To open a new tab, click + or press Cmd/Ctrl + T. To close a tab, middle-click it or press Cmd/Ctrl + W.
 
-Each [profile](/start-here/profiles/) keeps its own set of tabs.
+Each [profile](/gitkraken-desktop/profiles/) keeps its own set of tabs.
 
 Tabs adjust automatically when switching profiles.
 
@@ -467,7 +477,7 @@ Search and filter by commit author or team.
 
 GitKraken Desktop saves column selections, widths, and order for each repository. You can also configure columns from Preferences > UI Customization.
 
-For more advanced views, see [Hiding and Soloing](/working-with-repositories/hiding-and-soloing).
+For more advanced views, see [Hiding and Soloing](/gitkraken-desktop/hiding-and-soloing/).
 
 ---
 
@@ -663,7 +673,7 @@ On Windows, if your global `.gitconfig` has no `core.autocrlf` value, GitKraken 
 
 Each profile keeps its own settings, tabs, and integrations, so you can keep separate setups when you work with more than one account.
 
-See [how to create and switch profiles](/start-here/profiles).
+See [how to create and switch profiles](/gitkraken-desktop/profiles/).
 
 ***
 
@@ -698,8 +708,8 @@ See the GitKraken AI FAQ for common questions.
 
 Configure your preferred editors, terminals, coding agent commands, and diff/merge tools.
 
-- **External Merge Tool**: [View supported tools](/working-with-repositories/branching-and-merging/#external-merge-tools)
-- **External Diff Tool**: [View supported tools](/working-with-commits/diff/#external-diff-tools)
+- **External Merge Tool**: [View supported tools](/gitkraken-desktop/branching-and-merging/#how-to-use-an-external-merge-tool)
+- **External Diff Tool**: [View supported tools](/gitkraken-desktop/diff/#how-to-use-external-diff-tools)
 - **External Editor**: Choose from VS Code, Atom, Sublime, IntelliJ, or custom path
 - **External Terminal**: The terminal that opens from File > Open External Terminal or Alt/Option + T. For a custom terminal, set **Terminal Executable** and **Terminal Arguments**
 - **Coding Agent**: Configure custom commands or arguments used when GitKraken Desktop starts a coding agent session. GitKraken Desktop detects the supported coding agent CLIs installed on your machine, such as Claude Code, Codex CLI, Copilot CLI, Cursor CLI, Gemini CLI, and OpenCode. You choose the coding agent for a session in the **Start an Agent Session** modal. In on-premises environments, available options depend on what your organization allows and can reach. See [Coding Agents in GitKraken Desktop](/gitkraken-desktop/agents/).
@@ -722,7 +732,7 @@ Note: Only Pro, Advanced, Business, and Enterprise users can turn off marketing 
 ## How UI customization preferences work
 
 Change the theme and how the Commit Graph looks:
-- [Themes](/start-here/themes)
+- [Themes](/gitkraken-desktop/themes/)
 - Notification location
 - Date/time locale and formatting
 - Author initials or avatars
@@ -781,7 +791,7 @@ These settings apply only to the open repository, so you can configure each repo
 - [Gitflow](/gitkraken-desktop/git-flow/)
 - [Git Hooks](/gitkraken-desktop/githooks/)
 - [LFS](/gitkraken-desktop/git-lfs/)
-- [Commit settings](/working-with-commits/commits/)
+- [Commit settings](/gitkraken-desktop/commits/)
 - [Issues](/gitkraken-desktop/jira/)
 - [Team View](/gitkraken-desktop/team-view/)
 - [Submodules](/gitkraken-desktop/submodules/#keep-submodules-up-to-date)
@@ -815,7 +825,7 @@ Use these tips to speed up everyday Git work in GitKraken Desktop. You can set u
 
 ## How to set up profiles
 
-Use [Profiles](/start-here/profiles) to keep work and personal repositories separate, or to manage multiple accounts.
+Use [Profiles](/gitkraken-desktop/profiles/) to keep work and personal repositories separate, or to manage multiple accounts.
 
 Each profile can save a unique integration connection.
 
@@ -827,7 +837,7 @@ Note: Access to multiple profiles requires a GitKraken subscription.
 
 ## How to use the Command Palette
 
-Use the [Command Palette](/start-here/command-palette) to find and run GitKraken Desktop actions from the keyboard.
+Use the [Command Palette](/gitkraken-desktop/command-palette/) to find and run GitKraken Desktop actions from the keyboard.
 
 Use the Command Palette to launch repositories, open editors, and more.
 
@@ -841,7 +851,7 @@ Common Command Palette actions include:
 
 ## How to use keyboard shortcuts
 
-Use [keyboard shortcuts](/start-here/keyboard-shortcuts) to run common actions without the mouse. To see the full list in GitKraken Desktop, use this shortcut:
+Use [keyboard shortcuts](/gitkraken-desktop/keyboard-shortcuts/) to run common actions without the mouse. To see the full list in GitKraken Desktop, use this shortcut:
 
 | Action | Mac | Windows/Linux |
 | --- | --- | --- |
@@ -1105,7 +1115,7 @@ Once installed, launch GitKraken Desktop as follows:
 gitkraken
 ```
 
-You’re now ready to start using GitKraken! For help getting started with repositories, branches, and remotes, check out the [Getting Started Guide](https://help.gitkraken.com/gitkraken-client/introduction-to-gitkraken-client/).
+You're now ready to start using GitKraken Desktop. For help getting started with repositories, branches, and remotes, see the [Getting Started Guide](/gitkraken-desktop/guide/).
 
 <style>
 pre{position:relative;min-height:3em}
@@ -1143,12 +1153,22 @@ Learn a basic GitKraken Desktop workflow: clone a repository, create a branch, m
 
 Learn a basic GitKraken Desktop workflow: clone a repository, create a branch, make and stage changes, commit them, push the branch, and merge the work back. These steps are for new Git users who want a practical first path through GitKraken Desktop.
 
+Learn a basic GitKraken Desktop workflow: clone a repository, create a branch, make and stage changes, commit them, push the branch, and merge the work back. These steps are for new Git users who want a practical first path through GitKraken Desktop.
+
+Learn a basic GitKraken Desktop workflow: clone a repository, create a branch, make and stage changes, commit them, push the branch, and merge the work back. These steps are for new Git users who want a practical first path through GitKraken Desktop.
+
+Learn a basic GitKraken Desktop workflow: clone a repository, create a branch, make and stage changes, commit them, push the branch, and merge the work back. These steps are for new Git users who want a practical first path through GitKraken Desktop.
+
+Learn a basic GitKraken Desktop workflow: clone a repository, create a branch, make and stage changes, commit them, push the branch, and merge the work back. These steps are for new Git users who want a practical first path through GitKraken Desktop.
+
+Learn a basic GitKraken Desktop workflow: clone a repository, create a branch, make and stage changes, commit them, push the branch, and merge the work back. These steps are for new Git users who want a practical first path through GitKraken Desktop.
+
 ## Requirements and limits
 
 - The steps cover a basic workflow, not every GitKraken Desktop option or edge case.
 - You need access to a Git repository you can clone, change, commit to, and push from GitKraken Desktop.
 - Whether you can push and merge depends on your remote permissions and repository policy.
-- Resolving merge conflicts is outside these steps. See [Branching and Merging](/working-with-repositories/branching-and-merging).
+- Resolving merge conflicts is outside these steps. See [Branching and Merging](/gitkraken-desktop/branching-and-merging/).
 
 ***
 
@@ -1226,7 +1246,7 @@ Click the WIP node to view and stage changes.
 
 Then enter a commit message and click <button class='button button--success button--ui button--nolink'>Commit Changes to 1 File</button>.
 
-Learn more about [staging](/working-with-commits/staging) and [committing](/working-with-commits/commits).
+Learn more about [staging](/gitkraken-desktop/staging/) and [committing](/gitkraken-desktop/commits/).
 
 ### How to merge back to main
 
@@ -1238,13 +1258,13 @@ To merge, drag `develop` onto `main` in the Commit Graph and select Merge develo
 
 Drag develop onto main to merge branches.
 
-Learn more in [Branching and Merging](/working-with-repositories/branching-and-merging).
+Learn more in [Branching and Merging](/gitkraken-desktop/branching-and-merging/).
 
 ***
 
 ## Getting started summary
 
-This basic workflow sets the foundation for more advanced topics like [pushing and pulling](/working-with-repositories/pushing-and-pulling) and [GitFlow](/git-workflows-and-extensions/git-flow).
+This basic workflow sets the foundation for more advanced topics like [pushing and pulling](/gitkraken-desktop/pushing-and-pulling/) and [GitFlow](/gitkraken-desktop/git-flow/).
 
 When you are ready to go further, continue with:
 
@@ -1280,18 +1300,18 @@ Use this page to open an existing local repository, clone a remote repository, o
 - Shallow clone: Supports branch, depth, since-date, and custom clone flags
 - Sparse checkout: Root-level files are always checked out even when path rules are applied
 - Initialize workflow: Creates a `.git` directory and can optionally add a `README.md`, `.gitignore`, and `LICENSE`
-- Command line: You can open a repository by passing its path as an argument (for example, `gitkraken .` or `gitkraken /path/to/repo`) without the `--path` flag
+- Command line: You can open a repository by passing its path as an argument (for example, `gitkraken .` or `gitkraken /path/to/repo`)
 
 ***
 
 ## Quick Start
 
 **To open an existing local repository:**
-1. Click the folder icon in the top-left corner or press Alt + O (Windows/Linux) or Cmd + O (Mac).
+1. Click the folder icon in the top-left corner or press Ctrl/⌘ + Alt/⌥ + O.
 2. Click **Browse** and select your repository folder.
 
 **To open a repository from the command line:**
-Pass the repository path directly as an argument, for example `gitkraken .` to open the current directory or `gitkraken /path/to/repo` to open a specific path. You do not need the `--path` flag.
+Pass the repository path directly as an argument, for example `gitkraken .` to open the current directory or `gitkraken /path/to/repo` to open a specific path.
 
 **To clone a remote repository:**
 1. Open the Repository Management tab and click **Clone**.
@@ -1315,9 +1335,7 @@ Complete these setup steps before managing repositories:
 ***
 ## How Repository Management works
 
-The **Repository Management** tab shows your active repositories, Workspaces, and favorites. Open this tab by clicking the folder icon in the top-left or using:
-- Alt + O (Windows/Linux)
-- Cmd + O (Mac)
+The **Repository Management** tab shows your active repositories, Workspaces, and favorites. Open this tab by clicking the folder icon in the top-left or by pressing Ctrl/⌘ + Alt/⌥ + O.
 
 Repository Management tab in GitKraken Desktop
 
@@ -1357,9 +1375,18 @@ gitkraken /path/to/repo
 
 The `--path` flag is not required.
 
+#### What happens when another user owns the repository
+
+If Git reports that another user account owns the repository folder, GitKraken Desktop asks whether you trust the repository before opening it. The prompt also appears when you open the repository from the command line. A repository's settings can run programs on your computer, so trust only repositories you know.
+
+- Click **Trust and Open** to add the folder to `safe.directory` in your global Git config and open it. GitKraken Desktop asks only once per repository.
+- Click **Cancel** to close the tab without opening the repository.
+
+If Git's message names a different folder, such as a parent folder of the one you opened, GitKraken Desktop does not offer to trust it. The **Open Failed** message shows Git's own explanation instead.
+
 #### How to open shallow-cloned repositories
 
-GitKraken Desktop opens shallow-cloned repositories with no special setup. Open the shallow clone’s folder as you would any other repository.
+GitKraken Desktop opens shallow-cloned repositories with no special setup. Open the shallow clone's folder as you would any other repository.
 
 ***
 ### How to clone a project
@@ -1388,7 +1415,7 @@ Shallow Clone option in the Clone dialog
 
 Selecting **Shallow Clone** shows these options:
 
-- **Branch to clone**: Specify the branch to clone. By default, GitKraken Desktop uses the repository’s default branch.
+- **Branch to clone**: Specify the branch to clone. By default, GitKraken Desktop uses the repository's default branch.
 - **Depth**: Set how many commits deep to clone from the selected branch.
 - **Since date**: Limit the clone to commits newer than a specific date.
 - **Custom flags**: Provide any additional flags you typically pass to the `git clone` command. Enter these exactly as you would in the command-line interface.
@@ -1412,7 +1439,7 @@ Enable Sparse Checkout in the Clone dialog and specify which paths to include.
 
 5. Click <button class='button button--success button--ui button--nolink'>Clone the repo!</button> to complete the clone.
 
-Note: Files at the root of the repository are always checked out regardless of the paths you specify.
+> **Note:** Files at the root of the repository are always checked out regardless of the paths you specify.
 
 #### How to configure sparse checkout on an existing repository
 
@@ -1452,7 +1479,7 @@ After initialization:
 - The repository opens in GitKraken Desktop.
 - The repository includes `README.md`, and optionally `.gitignore` and `LICENSE`.
 
-You can also initialize a repository directly to GitHub, Bitbucket, or other remote providers.
+> **Tip:** You can also initialize a repository directly to GitHub, Bitbucket, or other remote providers.
 
 ***
 ### How to customize Repository Management
@@ -1476,6 +1503,14 @@ Audience: developer
 Plan required: all
 Status: GA
 Last verified: 2026-03
+
+Note: This page covers creating, deleting, and filtering files inside a repository. To add or remove a remote repository, see Remote Repositories and Pushing/Pulling.
+
+Note: This page covers creating, deleting, and filtering files inside a repository. To add or remove a remote repository, see Remote Repositories and Pushing/Pulling.
+
+Note: This page covers creating, deleting, and filtering files inside a repository. To add or remove a remote repository, see Remote Repositories and Pushing/Pulling.
+
+Note: This page covers creating, deleting, and filtering files inside a repository. To add or remove a remote repository, see Remote Repositories and Pushing/Pulling.
 
 Note: This page covers creating, deleting, and filtering files inside a repository. To add or remove a remote repository, see Remote Repositories and Pushing/Pulling.
 
@@ -1580,7 +1615,7 @@ Last verified: 2026-03
 
 Use this page to create, rename, delete, merge, and rebase branches in GitKraken Desktop, resolve merge conflicts, and set up an external merge tool. Compare merge-based and rebase-based workflows to choose the right history strategy for your branch.
 
-**Key constraints**
+**Key constraints:**
 - Merge strategy: Use merge to preserve branch history; use rebase to move commits onto a new base and keep history more linear
 - Merge conflict editor: The in-app merge conflict output editor requires a paid GitKraken license
 - Squash merge behavior: With **Squash** enabled, GitKraken Desktop stages the merge result but does not create the final commit automatically
@@ -1614,7 +1649,7 @@ Looking for a quick summary? See [how GitKraken solves merge conflicts](https://
 1. Drag the source branch onto the target branch and select **Rebase**.
 2. Resolve any conflicts if prompted, then confirm.
 
-To delete a branch, first check out a different branch, then right-click the target branch and select **Delete**. Use Shift or Cmd/Ctrl in the Left Panel to select and delete multiple branches at once.
+To delete a branch, first check out a different branch, then right-click the target branch and select **Delete**. Use Shift or Ctrl/⌘ in the Left Panel to select and delete multiple branches at once.
 
 ***
 
@@ -1626,7 +1661,7 @@ Use branches when: you want to isolate a feature, fix, or experiment from the ma
 
 Create a branch by right-clicking on a commit
 
-A branch is a pointer to a specific commit. Use branches to isolate changes from the main codebase. Consider adopting [GitFlow](/git-workflows-and-extensions/git-flow) for structured branching strategies.
+A branch is a pointer to a specific commit. Use branches to isolate changes from the main codebase. Consider adopting [GitFlow](/gitkraken-desktop/git-flow/) for structured branching strategies.
 
 ### How to check out a branch
 
@@ -1650,7 +1685,7 @@ Right-click the branch label or use the Left Panel to rename the current branch.
 
 Rename a branch from the graph or Left Panel
 
-You can also rename a branch from the Command Palette (Cmd/Ctrl + P):
+You can also rename a branch from the Command Palette (Ctrl/⌘ + P):
 
 Search for "Rename Branch" in Command Palette
 
@@ -1665,7 +1700,7 @@ If the branch is checked out in a [worktree](/gitkraken-desktop/worktrees/), its
 
 Use multi-select in the Left Panel to delete several branches at once:
 - Shift to select a range
-- &#8984; / Ctrl to select specific branches
+- Ctrl/⌘ to select specific branches
 
 Select and delete multiple branches
 
@@ -1756,7 +1791,7 @@ Select changes from either side to build the output.
 
 After resolving, save and commit the output.
 
-Tip: Use Cmd/Ctrl + F to search inside the Merge Tool.
+Tip: Use Ctrl/⌘ + F to search inside the Merge Tool.
 
 Animated merge resolution process
 
@@ -1820,20 +1855,22 @@ Sidebar shows rebase confirmation
 
 Rebasing rewrites history but results in a more linear and readable commit tree.
 
+To rebase every branch in a GitHub.com pull request stack at once, right-click a local branch in the stack and select **Rebase all branches in PR stack**, which names the stack and its base branch, such as **Rebase all branches in PR stack 11 onto origin/main**. See [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
+
 ### How to rebase a range of commits onto another branch
 
 You can rebase a specific range of commits onto another branch without performing a full interactive rebase. Use this to move only a subset of commits from your current branch onto a target branch.
 
 GitKraken Desktop provides 2 ways to do this:
 
-**Option 1: Multi-select a range of commits**
+**Option 1:** Multi-select a range of commits:
 1. Check out the target branch.
 2. In the Commit Graph, hold Shift and click to select a range of commits on the source branch.
 3. Right-click the base branch and select **Rebase N commits onto [branch]**.
 
 Right-click the target branch after selecting a commit range to rebase
 
-**Option 2: Select a single pivot commit**
+**Option 2:** Select a single pivot commit:
 1. Select one commit in the middle of your current branch. The commits between the selected commit and the head of the branch must not include a merge commit.
 2. Right-click the target branch.
 3. Select **Rebase N commits onto [branch]**.
@@ -2132,7 +2169,7 @@ For `.md` files, click **Preview** in the editor toolbar to toggle a rendered Ma
 
 ## How edit mode starts automatically for new files
 
-If you [create a new file](/working-with-files/adding-and-removing#adding-a-file), GitKraken Desktop opens the file immediately in edit mode so you can begin editing right away.
+If you [create a new file](/gitkraken-desktop/adding-and-removing/#how-to-add-a-file-using-the-command-palette), GitKraken Desktop opens the file immediately in edit mode so you can begin editing right away.
 
 ***
 
@@ -2294,7 +2331,7 @@ Use this page to stash, apply, pop, rename, and partially restore uncommitted ch
 ## Requirements and limits
 
 - Workflow scope: Uncommitted local changes only
-- Submodule limitation: Changes inside a submodule, a submodule checked out at another commit, and folders that hold their own Git repository are not stashed. Commit or stash those changes from the submodule itself
+- Submodule limitation: GitKraken Desktop does not stash changes inside a submodule or in folders that hold their own Git repository. GitKraken Desktop stashes a submodule checked out at another commit only together with other changes. If the submodule is your only change, GitKraken Desktop shows **Nothing to stash**. Commit or stash changes inside a submodule from the submodule itself
 - Apply vs. pop: **Apply Stash** keeps the stash; **Pop Stash** applies it and removes it
 - Partial stash behavior: Applying a single file from a partial stash does not remove the stash
 - Naming option: Name the stash before creating it in the WIP node's `// WIP` field or the **Stash title** field in the Commit Panel
@@ -2435,9 +2472,9 @@ To undo a supported action, click the **Undo** button. If you undo something by 
 
 ## Quick Start
 
-**To undo an action:** Click the **Undo** button in the toolbar, or press Cmd + Z (Mac) or Ctrl + Z (Windows/Linux).
+**To undo an action:** Click the **Undo** button in the toolbar, or press Ctrl/⌘ + Z.
 
-**To redo an undone action:** Press Cmd + Y or Cmd + Shift + Z (Mac), or Ctrl + Y or Ctrl + Shift + Z (Windows/Linux).
+**To redo an undone action:** Press Ctrl/⌘ + Y or Ctrl/⌘ + Shift + Z.
 
 **Supported undo actions include:** Checkout, Commit, Discard, Delete branch, Remove remote, Reset branch to a commit, and rebase operations including Interactive Rebase, Multi-Commit Cherry Pick, dropping and rewording commits, and AI Commit Compose.
 
@@ -2456,8 +2493,15 @@ You can undo the following actions in GitKraken Desktop:
 + Remove remote
 + Reset branch to a commit
 + Rebase operations, including Interactive Rebase, Multi-Commit Cherry Pick, dropping and rewording commits, and AI Commit Compose (Recompose with AI)
++ Rebase of a pull request stack
 
-If you have uncommitted changes when you undo or redo a reset (such as dropping the latest commit) or a rebase, GitKraken Desktop asks you to stash them first. Click **Yes, Stash Changes** to stash your changes and continue, or **Cancel** to leave everything as it is.
+When you undo a pull request stack rebase, GitKraken Desktop moves every rebased local branch back. Remote branches you already force pushed stay as they are. See [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
+
+If you have uncommitted changes when you undo or redo a reset (such as dropping the latest commit) or a rebase, GitKraken Desktop asks you to stash them first:
+
+- For a reset, click **Yes, Stash Changes** to stash your changes and continue.
+- For a rebase, click **Yes, Start Rebase** to stash your changes and continue.
+- To leave everything as it is, click **Cancel**.
 
 Undo lets you recover from common mistakes without using the command line. To reverse changes a coding agent made, see [Review and Undo AI Coding Agent Changes](/gitkraken-desktop/review-and-undo-agent-changes/).
 
@@ -2492,6 +2536,7 @@ Use this page to create, review, filter, comment on, and merge pull requests (PR
 - Supported providers on this page: GitHub, GitLab, Bitbucket, and Azure DevOps
 - Precondition: Push your branch to the remote before creating a pull request
 - GitHub-only features: GitHub Pull Request View, stacked pull requests on GitHub.com, code suggestions, and in-app merge options
+- Stack rebase: Git 2.38.2 or later; the Git bundled with GitKraken Desktop meets this requirement
 - Pull request review: **Review on GitKraken.dev** opens GitHub, GitLab, and Azure DevOps pull requests in GitKraken Code Review in your browser; it is not available in GitKraken On-Premise (Self-Hosted Server and Serverless)
 - Template support: Pull request templates are supported for GitHub, GitLab, and Azure DevOps
 - Azure DevOps note: If the PR form does not populate, check the remote URL and integration domain on the Azure DevOps integration page
@@ -2519,6 +2564,8 @@ Use this page to create, review, filter, comment on, and merge pull requests (PR
 **To merge a pull request:** Click **Merge Pull Request** in GitHub Pull Request View and select a merge strategy (merge commit, squash, or rebase).
 
 **To create a stacked pull request on GitHub.com:** Create a pull request from a branch whose target already has an open pull request. In the Create Pull Request panel, select **Start a pull request stack** or **Add this pull request to an existing stack**. GitKraken Desktop shows which pull requests the new one will stack on.
+
+**To rebase a pull request stack on GitHub.com:** Click **Rebase stack** in GitHub Pull Request View. See [How to rebase a pull request stack](#how-to-rebase-a-pull-request-stack).
 
 **To filter pull requests:** Use a predefined filter such as **My Pull Requests**, or create custom filters in the Left Panel. PR icons show CI status and review state.
 
@@ -2560,7 +2607,7 @@ Add a new pull request to an existing stack
 
 GitKraken Desktop shows a pull request's place in its stack in GitHub Pull Request View, the Commit Panel, the graph, and the Left Panel, so you can move between related pull requests.
 
-In GitHub Pull Request View, the header shows the pull request's position in the stack, such as **2/2**. Use the arrows next to it to move between the open pull requests in the stack. Above **Merge Pull Request**, GitKraken Desktop lists each pull request in the stack down to the base branch, with a status for each one: **Ready**, **Not ready**, **Draft**, **Merged**, **Closed**, or **Blocked downstack**.
+In GitHub Pull Request View, the header shows the pull request's position in the stack, such as **3/3**. Use the arrows next to it to move between the open pull requests in the stack. Above **Merge Pull Request**, GitKraken Desktop lists each pull request in the stack down to the base branch, with a status for each one: **Ready**, **Not ready**, **Draft**, **Merged**, **Closed**, or **Blocked downstack**.
 
 View and navigate a pull request stack in GitHub Pull Request View
 
@@ -2573,6 +2620,23 @@ When you select a commit that has a stacked pull request, the Commit Panel shows
 In the graph, hover over a pull request icon on a branch to see the pull request's position in its stack. The pull request tooltip in the Left Panel also shows the position.
 
 See a pull request's stack position from the graph
+
+### How to rebase a pull request stack
+
+When the stack's base branch gets new commits, rebase the whole stack in one action instead of rebasing each branch by hand. GitKraken Desktop rebases each branch in the stack onto the branch below it, and rebases the bottom branch onto the stack's remote base branch, such as `origin/main`. GitKraken Desktop leaves out merged pull requests at the bottom of the stack. Rebasing a stack needs Git 2.38.2 or later. The Git bundled with GitKraken Desktop meets this requirement. If you use an older Git, the options to rebase a stack do not appear.
+
+1. Start the rebase in one of these ways:
+   - In GitHub Pull Request View, click **Rebase stack** above the list of pull requests in the stack.
+   - In the graph or the Left Panel, right-click a local branch in the stack and select **Rebase all branches in PR stack**. The menu item names the stack and the branch it rebases onto, such as **Rebase all branches in PR stack 11 onto origin/main**.
+2. Click **Yes, Start Rebase** to confirm. The confirmation also tells you if GitKraken Desktop must first stash your changes, check out the top branch of the stack, or create local branches for pull requests that have none yet.
+3. Resolve any conflicts that stop the rebase, and then continue the rebase as usual.
+4. Click **Force Push** to update the stack's remote branches when the rebase finishes, or click **No** to keep them as they are.
+
+Rebase the whole stack from GitHub Pull Request View
+
+To reverse a stack rebase, click **Undo** in the toolbar. One undo moves every rebased local branch back but leaves remote branches you already force pushed as they are. See [How to Undo and Redo Git Actions](/gitkraken-desktop/undo-and-redo/).
+
+If **Rebase stack** is disabled, hover over it to see why. For example, the stack's remote base branch is missing until you fetch, or a rebase is still in progress.
 
 ***
 
@@ -2722,7 +2786,7 @@ Active PRs appear with this icon <img alt="" style='height:1.5em;' src='/wp-cont
 
 Pull request panel and filters
 
-Use the predefined filters **My Pull Requests** or **All Pull Requests**, or [create custom filters](/working-with-repositories/pull-requests-filter-syntax/).
+Use the predefined filters **My Pull Requests** or **All Pull Requests**, or [create custom filters](/gitkraken-desktop/pull-requests-filter-syntax/).
 
 Tooltips show branch, author, status, and more:
 
@@ -3108,7 +3172,7 @@ The built-in diff viewer in GitKraken Desktop includes:
 - Word wrap toggle
 - Arrows to navigate between change sets
 
-Use the <button class="button button--primary button--ui button--nolink">Edit in Working Directory</button> button to edit the file directly. See [Editing Files](/working-with-files/editing-files).
+Use the <button class="button button--primary button--ui button--nolink">Edit in Working Directory</button> button to edit the file directly. See [Editing Files](/gitkraken-desktop/editing-files/).
 
 ***
 
@@ -3928,7 +3992,7 @@ Last verified: 2026-03
 
 Use this page to fork GitHub or GitHub Enterprise Server repositories from GitKraken Desktop and add the fork as a remote without leaving the app. Forking is useful when you need your own copy of a repository to contribute changes, open pull requests, or maintain a separate version of a project.
 
-With the [GitHub integration](/gitkraken-desktop/github-gitkraken-desktop/) or [GitHub Enterprise Server integration](/integrations/github-enterprise/), you can fork repositories directly from GitKraken Desktop.
+With the [GitHub integration](/gitkraken-desktop/github-gitkraken-desktop/) or [GitHub Enterprise Server integration](/gitkraken-desktop/github-enterprise/), you can fork repositories directly from GitKraken Desktop.
 
 ## Requirements and limits
 
@@ -3959,7 +4023,7 @@ The fork appears in the Left Panel under **Remote** and is ready to use for push
 
 ## How to fork a repository
 
-1. [Open the repository](/working-with/open-clone-init/#opening-an-existing-project) you want to fork.
+1. [Open the repository](/gitkraken-desktop/open-clone-init/#how-to-open-an-existing-project) you want to fork.
 2. In the Left Panel, hover over <img alt="" src='/wp-content/uploads/gk-remote-icon.svg' style='height:1em;'> Remote and click the <button class='button button--success button--ui button--nolink'>+</button> icon.
 3. Select the GitHub.com or GitHub Enterprise Server tab.
 
@@ -3988,7 +4052,7 @@ Add an existing fork as a remote
 
 Click <button class='button button--success button--ui button--nolink'>Add this Remote</button> to link your fork.
 
-You can also [add any remote](/working-with/pushing-and-pulling/#adding-remotes) manually using an HTTPS or SSH URL.
+You can also [add any remote](/gitkraken-desktop/pushing-and-pulling/#how-to-add-a-remote) manually using an HTTPS or SSH URL.
 
 ---
 
@@ -4208,7 +4272,7 @@ Each profile retains settings under:
 - Preferences > Integrations
 - Preferences > UI Preferences
 
-[Tabs](/start-here/interface/#tabs) are also profile-specific. When you create a new profile, GitKraken Desktop will duplicate the tabs open in your current one.
+[Tabs](/gitkraken-desktop/interface/#how-tabs-work) are also profile-specific. When you create a new profile, GitKraken Desktop will duplicate the tabs open in your current one.
 
 Each profile maintains its own set of tabs.
 
@@ -4562,13 +4626,22 @@ Update the pointer commit for a submodule
 
 Possible submodule states and how to resolve them:
 
-- **Out of sync**: The pointer commit changed. Commit or discard the change. A stash does not save a submodule's pointer or the changes inside it.
+- **Out of sync**: The pointer commit changed. Commit or discard the change. A stash saves the new pointer only when you stash other changes with it. It never saves changes inside the submodule.
 - **Added but not initialized**: Right-click the submodule and select Initialize *[submodule]*.
 - **Added and initialized but not committed**: Commit the submodule folder and update `.gitmodules`.
 
-Before an action that can move or reset your submodules, such as a checkout, rebase, reset, or undo, GitKraken Desktop checks them and asks first:
+Before an action that can move or reset your submodules, such as checking out, merging, pulling, rebasing, cherry-picking, reverting, applying a Cloud Patch, resetting, or undoing, GitKraken Desktop checks them and asks first:
 
-- **A submodule is checked out at a commit that is not staged**: The action can move the submodule back to the commit the repository records, which leaves a commit made only in the submodule on no branch. Click **Stage and Continue** to stage the submodule's commit first, **Continue** to go on without staging, or **Cancel**. If the action would move the submodule back even after staging, only **Continue** and **Cancel** appear.
+- **A submodule is checked out at a commit that is not staged**: The action can move the submodule back to the commit the repository records, which leaves a commit made only in the submodule on no branch. GitKraken Desktop asks only when both of these are true:
+  - No branch or tag in the submodule holds that commit.
+  - The action is a checkout, or **Keep submodules up to date** is on.
+
+  Choose one of these options:
+  - **Stage and Continue**: Stage the submodule's commit first.
+  - **Continue**: Go on without staging.
+  - **Cancel**: Stop the action.
+
+  If staging would not keep the submodule at that commit, for example during a merge or when other changes are stashed too, only **Continue** and **Cancel** appear.
 - **A submodule has changes that will be lost**: With **Keep submodules up to date** on, **Discard all changes**, a hard reset, and some undo and redo actions throw away edits inside a submodule. GitKraken Desktop names each affected submodule. Click **Continue** to go on or **Cancel** to keep the edits. Undo cannot bring them back.
 - **A submodule has a merge conflict**: GitKraken Desktop cannot stash your changes and stops the action with **Error Creating Stash**. Resolve the conflict, then try again.
 
@@ -4657,7 +4730,7 @@ While you can't check out a tag directly, you can branch from it:
 
 Create a branch from a tag
 
-Alternatively, use the [detached HEAD state](/working-with-commits/detached-head-state/) to inspect a tagged commit.
+Alternatively, use the [detached HEAD state](/gitkraken-desktop/detached-head-state/) to inspect a tagged commit.
 
 ***
 
@@ -4997,7 +5070,7 @@ Use this page to install, initialize, and manage Git LFS in GitKraken Desktop wh
 - GitKraken Desktop requirement: Version 7.0.0 or later
 - Setup limitation: Git must be installed for Git LFS workflows even though GitKraken Desktop does not usually require Git for basic use
 - Tracking limitation: New tracking patterns apply only to new files unless existing files are removed and re-added
-- Auto behavior: GitKraken Desktop runs an LFS pull automatically after clone or submodule initialization
+- Auto behavior: GitKraken Desktop runs an LFS pull automatically after clone or submodule initialization. GitKraken Desktop also downloads only the LFS files that are still missing after you finish a merge, cherry-pick, revert, or rebase, and after you abort a merge or rebase
 - Destructive action warning: `git lfs prune` removes unreferenced LFS objects and should be used carefully
 
 | Requirement | Needed? | Notes |
@@ -5148,7 +5221,7 @@ To track a file:
 
 LFS file tracking menu.
 
-Note: GitKraken Desktop runs an LFS pull automatically after clone or submodule init.
+Note: GitKraken Desktop runs an LFS pull automatically after clone or submodule initialization. GitKraken Desktop also downloads only the LFS files that are still missing after you finish a merge, cherry-pick, revert, or rebase, and after you abort a merge or rebase.
 
 Files tracked by LFS will show an LFS tag in the Commit Panel:
 
@@ -5348,7 +5421,7 @@ You can still enter a remote URL manually.
 
 ## How to connect multiple Azure DevOps accounts
 
-GitKraken Desktop supports 1 Azure DevOps account per profile. With a paid Pro, Teams, or Enterprise plan, use multiple [profiles](/start-here/profiles) to switch between accounts.
+GitKraken Desktop supports 1 Azure DevOps account per profile. With a paid Pro, Teams, or Enterprise plan, use multiple [profiles](/gitkraken-desktop/profiles/) to switch between accounts.
 
 Use multiple profiles when: you need to switch cleanly between separate Azure DevOps identities or organizations. Do not use multiple profiles when: one account already covers the repos you need and profile switching would only add overhead.
 
@@ -5502,7 +5575,7 @@ Manual entry of repository URLs is also supported.
 
 ## How to connect multiple Bitbucket Data Center accounts
 
-GitKraken supports one Bitbucket Data Center account per profile. Use multiple [profiles](/start-here/profiles) with GitKraken Pro to switch between accounts.
+GitKraken supports one Bitbucket Data Center account per profile. Use multiple [profiles](/gitkraken-desktop/profiles/) with GitKraken Pro to switch between accounts.
 
 Use multiple profiles when: you need to switch between separate Data Center accounts or host domains. Don't use multiple profiles when: one profile already covers the single self-hosted account you use.
 
@@ -5635,7 +5708,7 @@ You can still enter repository URLs manually.
 
 ## How to connect multiple Bitbucket accounts
 
-GitKraken Desktop supports 1 Bitbucket account per profile. With GitKraken Pro, use multiple [profiles](/start-here/profiles) to manage several Bitbucket identities.
+GitKraken Desktop supports 1 Bitbucket account per profile. With GitKraken Pro, use multiple [profiles](/gitkraken-desktop/profiles/) to manage several Bitbucket identities.
 
 Use multiple profiles when: you need separate Bitbucket identities or workspaces in the same GitKraken Desktop install. Do not use multiple profiles when: one Bitbucket account already covers the repositories you work with.
 
@@ -5763,13 +5836,13 @@ To configure SSH access after connecting:
 - In Preferences > Integrations, click **Generate SSH key and add to GitHub Enterprise Server** to generate and upload a new key automatically.
 - Or click **Add key to GitHub Enterprise Server** to upload your existing SSH default.
 
-Once connected, you can browse repositories when cloning, add remotes, and create and view pull requests from within GitKraken Desktop. GitKraken Desktop supports one GitHub Enterprise Server account per profile. Use multiple [profiles](/start-here/profiles) to work with more than one account.
+Once connected, you can browse repositories when cloning, add remotes, and create and view pull requests from within GitKraken Desktop. GitKraken Desktop supports one GitHub Enterprise Server account per profile. Use multiple [profiles](/gitkraken-desktop/profiles/) to work with more than one account.
 
 ### What you can do after connecting
 
 - Create new repositories on GitHub Enterprise Server with options to add a .gitignore and license file.
 - Automatically generate and upload an SSH key to GitHub Enterprise Server.
-- [Fork repositories](/working-with-repositories/fork/) directly from GitKraken.
+- [Fork repositories](/gitkraken-desktop/fork/) directly from GitKraken Desktop.
 - Save GitHub Enterprise Server authentication into [profiles](/gitkraken-desktop/profiles/).
 - Clone repositories using the integrated repo list.
 - Add remotes from GitHub Enterprise Server.
@@ -5817,7 +5890,7 @@ You can:
 
 ## How to use multiple GitHub Enterprise Server accounts
 
-GitKraken supports one GitHub Enterprise Server account per profile. Use [multiple profiles](/start-here/profiles) to switch between accounts.
+GitKraken supports one GitHub Enterprise Server account per profile. Use [multiple profiles](/gitkraken-desktop/profiles/) to switch between accounts.
 
 Use multiple profiles when: you need to switch between separate enterprise servers or distinct enterprise identities. Don't use multiple profiles when: one enterprise account already covers the repositories you work with.
 
@@ -5873,18 +5946,18 @@ Use this page to connect GitKraken Desktop to GitHub for sign-in, repository acc
 
 **To review a pull request:** Right-click the pull request in the Left Panel and select **Review on GitKraken.dev**. The pull request opens in GitKraken Code Review in your browser.
 
-To use multiple GitHub accounts, [connect another GitHub account](#how-to-connect-multiple-github-accounts) and switch between them, or create separate [profiles](/start-here/profiles) in GitKraken Desktop (Pro plan required).
+To use multiple GitHub accounts, [connect another GitHub account](#how-to-connect-multiple-github-accounts) and switch between them, or create separate [profiles](/gitkraken-desktop/profiles/) in GitKraken Desktop (Pro plan required).
 
 With the GitHub integration, you can:
 
 * Sign in to GitKraken Desktop with your GitHub account
 * Create repositories on GitHub with `.gitignore` and license options
 * Generate an SSH key pair and add it to GitHub
-* [Fork repositories](/working-with-repositories/fork/) from GitKraken Desktop
+* [Fork repositories](/gitkraken-desktop/fork/) from GitKraken Desktop
 * Save authentication into profiles
 * Clone from your list of GitHub repositories
 * Add remotes for GitHub repositories
-* Create and work with [pull requests](/working-with-repositories/pull-requests/#how-assignees-labels-and-reviewers-work)
+* Create and work with [pull requests](/gitkraken-desktop/pull-requests/#how-assignees-labels-and-reviewers-work)
 
 Note: The GitKraken Community plan only supports public repositories.
 
@@ -5964,7 +6037,7 @@ Fork list when adding a GitHub remote
 
 ### How to create pull requests from GitKraken Desktop
 
-Create and manage [pull requests](/working-with-repositories/pull-requests/#how-assignees-labels-and-reviewers-work) in GitKraken Desktop. When you create one, you can:
+Create and manage [pull requests](/gitkraken-desktop/pull-requests/#how-assignees-labels-and-reviewers-work) in GitKraken Desktop. When you create one, you can:
 
 - Add reviewers
 - Assign teammates
@@ -6001,9 +6074,9 @@ In Pull Request View, you can edit:
 - Milestones
 - Labels
 
-To review the files affected by a pull request, click Review on GitKraken.dev below the number of changed files. The pull request opens in GitKraken Code Review in your browser. For other ways to start a review, see [How to review pull requests with GitKraken Code Review](/working-with-repositories/pull-requests/#how-to-review-pull-requests-with-gitkraken-code-review).
+To review the files affected by a pull request, click Review on GitKraken.dev below the number of changed files. The pull request opens in GitKraken Code Review in your browser. For other ways to start a review, see [How to review pull requests with GitKraken Code Review](/gitkraken-desktop/pull-requests/#how-to-review-pull-requests-with-gitkraken-code-review).
 
-If the pull request is part of a stack, the Pull Request View header shows its position in the stack, with arrows to move between the pull requests in the stack. For details, see [stacked pull requests](/working-with-repositories/pull-requests/).
+If the pull request is part of a stack, the Pull Request View header shows its position in the stack, with arrows to move between the pull requests in the stack. Click **Rebase stack** above the list of stacked pull requests to rebase every branch in the stack. For details, see [stacked pull requests](/gitkraken-desktop/pull-requests/) and [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
 
 ### How to accept or reject code suggestions
 
@@ -6044,7 +6117,7 @@ If remotes or repositories are missing in the Add Remote or Clone menus:
 
 1. Check that GitKraken has access in your [GitHub Applications](https://github.com/settings/connections/applications/a7557949433b7d282a76).
 2. Ask your organization to allow [Organization Approval](https://help.github.com/articles/requesting-organization-approval-for-your-authorized-applications/).
-3. If the repo is owned by another individual, they must also [install GitKraken](/gitkraken-client/how-to-install/) and authorize it.
+3. If the repo is owned by another individual, they must also [install GitKraken Desktop](/gitkraken-desktop/how-to-install/) and authorize it.
 4. Read GitHub's guide to [third-party application restrictions](https://help.github.com/articles/about-third-party-application-restrictions/).
 
 ## How to connect multiple GitHub accounts
@@ -6494,14 +6567,14 @@ The Jira Data Center integration includes the same functionality as the Jira Clo
 
 Use the in-app Jira workflow when: you want issue preview, issue creation, and issue-based branching inside GitKraken Desktop. Don't rely on it alone when: you need Jira administration or broader project workflows outside the integration scope.
 
-- [Preview Jira Issues](/integrations/jira/#preview-jira-issues)
-- [View Jira Issue Details](/integrations/jira/#view-jira-issue-details)
-- [Create New Jira Issue](/integrations/jira/#create-new-jira-issue)
-- [Create Filters](/integrations/jira/#create-filters)
-- [Create Branch from Issue](/integrations/jira/#create-branches-from-issue)
-- [Copy Issue link or View in Jira](/integrations/jira/#copy-issue-link-or-view-in-jira)
+- [Preview Jira Issues](/gitkraken-desktop/jira/#how-to-preview-jira-issues)
+- [View Jira Issue Details](/gitkraken-desktop/jira/#how-to-view-jira-issue-details)
+- [Create New Jira Issue](/gitkraken-desktop/jira/#how-to-create-a-new-jira-issue)
+- [Create Filters](/gitkraken-desktop/jira/#how-to-create-jira-filters)
+- [Create Branch from Issue](/gitkraken-desktop/jira/#how-to-create-branches-from-jira-issues)
+- [Copy Issue link or View in Jira](/gitkraken-desktop/jira/#how-to-copy-an-issue-link-or-open-it-in-jira)
 
-For more information on each feature, refer to the [Jira Cloud integration guide](/integrations/jira).
+For more information on each feature, refer to the [Jira Cloud integration guide](/gitkraken-desktop/jira/).
 
 ---
 
@@ -6670,7 +6743,7 @@ This page explains how GitKraken Desktop works with the Git Integration for Jira
 
 Before using this integration, ensure the following:
 
-1. Connect the [Jira Cloud Integration](/integrations/jira) in GitKraken Desktop.
+1. Connect the [Jira Cloud Integration](/gitkraken-desktop/jira/) in GitKraken Desktop.
 2. Set Preferences > Issue Tracker to use Jira Cloud for the relevant repository.
 3. Select a Jira Project in the Left Panel.
 4. The Git Integration for Jira app must be installed on the same Jira Cloud instance.
@@ -6741,7 +6814,7 @@ Use GitHub Enterprise Server Issues in GitKraken Desktop when: you want enterpri
 
 You can set up the integration from the ISSUES section in the Left Panel or from Preferences > Integrations.
 
-Follow these [GitHub Enterprise authentication steps](/integrations/github-enterprise/#github-enterprise-authentication) to connect your instance.
+Follow these [GitHub Enterprise authentication steps](/gitkraken-desktop/github-enterprise/#how-to-connect-github-enterprise-server) to connect your instance.
 
 ---
 
@@ -6751,12 +6824,12 @@ Once connected, this integration offers the same features as the GitHub Issues i
 
 Use the in-app issue workflow when: you want preview, filtering, and issue-based actions inside GitKraken Desktop. Don't rely on it alone when: you need broader enterprise issue-management features outside the workflow covered here.
 
-- [Preview GitHub Issues](/integrations/github-issues/#preview-github-issues)
-- [View and Edit GitHub Issue Details](/integrations/github-issues/#view-and-edit-github-issue-details)
-- [Create GitHub Issues](/integrations/github-issues/#create-new-github-issue)
-- [Create GitHub Filters](/integrations/github-issues/#create-filters)
-- [Create Branch from Issue](/integrations/github-issues/#create-branches-from-issue)
-- [Shortcuts to view Issues in GitHub](/integrations/github-issues/#copy-issue-link-or-view-in-github)
+- [Preview GitHub Issues](/gitkraken-desktop/github-issues/#how-to-preview-github-issues)
+- [View and Edit GitHub Issue Details](/gitkraken-desktop/github-issues/#how-to-view-and-edit-github-issue-details)
+- [Create GitHub Issues](/gitkraken-desktop/github-issues/#how-to-create-a-new-github-issue)
+- [Create GitHub Filters](/gitkraken-desktop/github-issues/#how-to-create-github-issue-filters)
+- [Create Branch from Issue](/gitkraken-desktop/github-issues/#how-to-create-branches-from-github-issues)
+- [Shortcuts to view Issues in GitHub](/gitkraken-desktop/github-issues/#how-to-copy-an-issue-link-or-open-it-in-github)
 
 ---
 
@@ -7081,7 +7154,7 @@ This integration requires GitLab Self-Managed version 13.1 or newer.
 2. Open the **ISSUES** section in the Left Panel to load issues from the connected instance.
 3. Preview, filter, and open issue details directly in GitKraken Desktop.
 
-To edit issues, create issue-based branches, or open issues in GitLab Self-Managed, use the same workflows documented for [GitLab Issues](/integrations/gitlab-issues/).
+To edit issues, create issue-based branches, or open issues in GitLab Self-Managed, use the same workflows documented for [GitLab Issues](/gitkraken-desktop/gitlab-issues/).
 
 ---
 
@@ -7093,7 +7166,7 @@ Use GitLab Self-Managed Issues in GitKraken Desktop when: you already have the s
 
 Set up the integration from the ISSUES section in the Left Panel or from Preferences > Integrations.
 
-Follow these [GitLab Self-Managed authentication steps](/integrations/gitlab-self-hosted/#gitlab-self-managed-authentication) to connect your instance.
+Follow these [GitLab Self-Managed authentication steps](/gitkraken-desktop/gitlab-self-hosted/#how-to-authenticate-with-gitlab-self-managed) to connect your instance.
 
 ---
 
@@ -7103,12 +7176,12 @@ Once connected, the GitLab Self-Managed Issues integration provides the same fun
 
 Use the in-app issue workflow when: you want issue context, filtering, and branching without leaving GitKraken Desktop. Don't rely on it alone when: you need broader project-management features outside the issue workflows documented here.
 
-- [Preview GitLab Issues](/integrations/gitlab-issues/#preview-gitlab-issues)
-- [View and Edit GitLab Issue Details](/integrations/gitlab-issues/#view-and-edit-gitlab-issue-details)
-- [Create GitLab Issues](/integrations/gitlab-issues/#create-new-gitlab-issue)
-- [Create GitLab Filters](/integrations/gitlab-issues/#create-filters)
-- [Create Branch from Issue](/integrations/gitlab-issues/#create-branches-from-issue)
-- [Shortcuts to view Issues in GitLab](/integrations/gitlab-issues/#copy-issue-link-or-view-in-gitlab)
+- [Preview GitLab Issues](/gitkraken-desktop/gitlab-issues/#how-to-preview-gitlab-issues)
+- [View and Edit GitLab Issue Details](/gitkraken-desktop/gitlab-issues/#how-to-view-and-edit-gitlab-issue-details)
+- [Create GitLab Issues](/gitkraken-desktop/gitlab-issues/#how-to-create-a-new-gitlab-issue)
+- [Create GitLab Filters](/gitkraken-desktop/gitlab-issues/#how-to-create-gitlab-issue-filters)
+- [Create Branch from Issue](/gitkraken-desktop/gitlab-issues/#how-to-create-branches-from-gitlab-issues)
+- [Shortcuts to view Issues in GitLab](/gitkraken-desktop/gitlab-issues/#how-to-copy-an-issue-link-or-open-it-in-gitlab)
 
 ---
 
@@ -7391,7 +7464,7 @@ To configure SSH access after connecting, do one of the following in Preferences
 - Click **Generate SSH key and add to GitLab** to generate and upload a key automatically.
 - Click **Add key to GitLab** to upload your existing default SSH key.
 
-After you connect, GitKraken Desktop shows your GitLab repositories when you clone, shows forks when you add remotes, and lets you create and manage pull requests. To manage more than one GitLab account, use multiple [profiles](/start-here/profiles) with a GitKraken Pro plan.
+After you connect, GitKraken Desktop shows your GitLab repositories when you clone, shows forks when you add remotes, and lets you create and manage pull requests. To manage more than one GitLab account, use multiple [profiles](/gitkraken-desktop/profiles/) with a GitKraken Pro plan.
 
 ### What the GitLab integration lets you do
 
@@ -7401,7 +7474,7 @@ After you connect, GitKraken Desktop shows your GitLab repositories when you clo
 - Identify GitLab repositories by remote avatars on the Commit Graph.
 - Add remotes to GitLab repositories.
 - Create and manage pull requests in GitKraken Desktop.
-- Work with [GitLab Issues](/integrations/gitlab-issues/) alongside your code.
+- Work with [GitLab Issues](/gitkraken-desktop/gitlab-issues/) alongside your code.
 
 Note: The GitKraken Community plan only supports public repositories.
 
@@ -7461,7 +7534,7 @@ You can still enter repository URLs manually.
 
 ## How to connect multiple GitLab accounts
 
-GitKraken Desktop supports 1 GitLab account per profile. With [profiles](/start-here/profiles) in GitKraken Pro, you can switch between multiple GitLab accounts.
+GitKraken Desktop supports 1 GitLab account per profile. With [profiles](/gitkraken-desktop/profiles/) in GitKraken Pro, you can switch between multiple GitLab accounts.
 
 Use multiple profiles when: you need to switch between separate GitLab identities or organizations cleanly. Do not use multiple profiles when: one GitLab account already covers the repositories you need and profile switching would add unnecessary overhead.
 
@@ -7515,7 +7588,7 @@ To configure SSH access after connecting:
 - In Preferences > Integrations, click **Generate SSH key and add to GitLab** to generate and upload a key automatically.
 - Or click **Add key to GitLab** to upload your existing SSH default.
 
-Once connected, GitKraken Desktop lets you clone from your self-hosted repository list, add remotes, and create or view pull requests. To manage more than one GitLab Self-Managed account, use multiple [profiles](/start-here/profiles) with a GitKraken Pro plan.
+Once connected, GitKraken Desktop lets you clone from your self-hosted repository list, add remotes, and create or view pull requests. To manage more than one GitLab Self-Managed account, use multiple [profiles](/gitkraken-desktop/profiles/) with a GitKraken Pro plan.
 
 ### What the GitLab Self-Managed integration lets you do
 
@@ -7525,7 +7598,7 @@ Once connected, GitKraken Desktop lets you clone from your self-hosted repositor
 - Clone from your GitLab Self-Managed repository list.
 - Add and manage remotes for GitLab Self-Managed.
 - Create and view pull requests.
-- Manage [GitLab Self-Managed Issues](/integrations/gitlab-self-managed-issues/).
+- Manage [GitLab Self-Managed Issues](/gitkraken-desktop/gitlab-self-managed-issues/).
 
 ***
 
@@ -7573,7 +7646,7 @@ You can also:
 
 ## How to connect multiple GitLab Self-Managed accounts
 
-GitKraken supports one GitLab Self-Managed account per profile. Use multiple [profiles](/start-here/profiles) with GitKraken Pro to manage separate accounts.
+GitKraken supports one GitLab Self-Managed account per profile. Use multiple [profiles](/gitkraken-desktop/profiles/) with GitKraken Pro to manage separate accounts.
 
 Use multiple profiles when: you need to switch between separate GitLab Self-Managed servers or identities. Don't use multiple profiles when: one self-hosted account already covers the repositories you need to manage.
 
@@ -7710,7 +7783,7 @@ Use this page to manage organizations and teams in GitKraken Desktop so you can 
 - Inviting members requires available licenses, and administrators may be prompted to purchase more when seats are exhausted.
 
 Teams can be used for:
-- The [Team View](/gitkraken-desktop/working-with-repositories/team-view/): View branches and files others are working on and detect potential conflicts. Advanced plan and above
+- The [Team View](/gitkraken-desktop/team-view/): View branches and files others are working on and detect potential conflicts. Advanced plan and above
 - [Sharing a Workspace](/gitkraken-desktop/workspaces/#how-to-create-a-cloud-workspace): Manage and collaborate on a group of repositories. Pro plan and above
 - [Sharing a Cloud Patch](/gitkraken-desktop/experimental-features): Securely send a patch file to other team members.
 
@@ -8082,7 +8155,7 @@ Lines added by a teammate appear in green, and removed lines in red. If you and 
 
 Potential conflict warning icon on a file
 
-Learn more about [how to create a team](/start-here/teams/).
+Learn more about [how to create a team](/gitkraken-desktop/teams/).
 
 ***
 
@@ -8115,7 +8188,7 @@ Disable sharing work-in-progress status
 Take advantage of these additional collaboration tools:
 
 - [Group users](/gitkraken-desktop/teams/) – Create and manage teams in your GitKraken organization.
-- [Share a Workspace](/workspaces/#create-a-cloud-workspace) – Manage and collaborate across repositories. Pro plan and above.
+- [Share a Workspace](/gitkraken-desktop/workspaces/#how-to-create-a-cloud-workspace) – Manage and collaborate across repositories. Pro plan and above.
 - [Share a Cloud Patch](experimental-features/#elementor-toc__heading-anchor-3) – Send a patch file to teammates securely.
 
 ---
@@ -8187,7 +8260,7 @@ Opening Workspaces from the Repo Management tab
 
 ## How Cloud Workspaces work
 
-Cloud Workspaces are available from any machine, and you can share them with selected [teams](/start-here/teams/) in your organization. Use them to run [multi-repository actions](#how-to-run-multi-repository-actions-in-a-cloud-workspace) and manage pull requests for all their repositories in one place.
+Cloud Workspaces are available from any machine, and you can share them with selected [teams](/gitkraken-desktop/teams/) in your organization. Use them to run [multi-repository actions](#how-to-run-multi-repository-actions-in-a-cloud-workspace) and manage pull requests for all their repositories in one place.
 
 Note: Cloud Workspaces are not available in GitKraken On-Premise Serverless or Self-Hosted Server deployments. See How Local Workspaces work for the supported alternative in those environments.
 
@@ -8993,8 +9066,11 @@ sudo mv docker-compose-Linux-x86_64 /usr/local/bin/docker-compose
 6. Apply executable permissions:
 ```bash
 sudo chmod +x /usr/local/bin/docker-compose
+```
 
 ## How to install Docker CE on RHEL7
+
+Follow the steps for a server with internet access, or for one without it.
 
 ### How to install on RHEL7 with internet access
 
@@ -9092,7 +9168,7 @@ Edit or create the `/etc/docker/daemon.json` file:
 sudo systemctl start docker
 ```
 
-8. Proceed to the [installation section](#install_enterprise).
+8. Proceed to the [installation section](#install-gitkraken-self-hosted-server).
 
 ## Install GitKraken Self-Hosted Server
 
@@ -10241,7 +10317,7 @@ chmod +x pre-commit
 
 Making the pre-commit file executable using terminal
 
-Note 📝 - If your terminal isn't set up in GitKraken Desktop, refer to the Start Here Tips.
+Note: If your terminal is not set up in GitKraken Desktop, see How to open the GitKraken Desktop terminal.
 
 **3. Write your bash script**
 Use a text editor to define your `pre-commit` script. Start with the correct shebang:
@@ -10411,7 +10487,7 @@ Manage Cloud Patches via context menu.
 
 ### How to self-host Cloud Patches
 
-You can self-host Cloud Patch data on an AWS S3 instance instead of GitKraken servers. See [Security Controls](/gk-dev/gk-dev-security-controls/#self-hosted) for setup instructions.
+You can self-host Cloud Patch data on an AWS S3 instance instead of GitKraken servers. See [Security Controls](/gk-dev/gk-dev-security-controls/#self-host-cloud-patches-with-aws-s3) for setup instructions.
 
 ---
 
@@ -10484,9 +10560,9 @@ OpenCode and Gemini CLI can run in fully air-gapped environments when they are c
 Get answers about integrations, platforms, accounts, and everyday tasks.
 
 ### Does GitKraken support TFS, Visual Studio Team Services, or Azure DevOps?
-Yes. GitKraken Desktop integrates with [Azure DevOps](/integrations/azure-devops/). For TFS, clone the repository manually using File > Clone Repo and provide the HTTPS URL. On macOS or Linux, enable _Basic Authentication_ in IIS for TFS. If password authentication fails, use a personal access token (PAT).
+Yes. GitKraken Desktop integrates with [Azure DevOps](/gitkraken-desktop/azure-devops/). For TFS, clone the repository manually using File > Clone Repo and provide the HTTPS URL. On macOS or Linux, enable _Basic Authentication_ in IIS for TFS. If password authentication fails, use a personal access token (PAT).
 
-For more information, see [SSH and HTTPS authentication](/integrations/authentication).
+For more information, see [SSH and HTTPS authentication](/gitkraken-desktop/authentication/).
 
 ### What Linux distributions are supported?
 GitKraken Desktop supports:
@@ -10497,7 +10573,7 @@ GitKraken Desktop supports:
 Other distributions may work but are not officially supported.
 
 ### Can I use multiple GitHub/GitLab/Bitbucket/Azure DevOps accounts?
-Yes, with a paid license. Use [Profiles](/start-here/profiles) to configure separate integrations for each account.
+Yes, with a paid license. Use [Profiles](/gitkraken-desktop/profiles/) to configure separate integrations for each account.
 
 ### How do I change my commit avatar?
 GitKraken Desktop shows the [Gravatar](https://gravatar.com/) linked to the email address in your `.gitconfig`. To change your avatar, update your Gravatar.
@@ -10509,10 +10585,10 @@ Yes. Subscriptions are linked to your email address, not a specific machine.
 The drop-down shows only forks. Use the [URL option](/gitkraken-desktop/pushing-and-pulling/#how-to-add-a-remote) to add other remotes.
 
 ### How do I push a local project to GitHub or other remotes?
-1. [Initialize a new project](/working-with-repositories/open-clone-init/#initialize-a-new-project) remotely.
-2. [Open your local project](/working-with-repositories/open-clone-init/#opening-an-existing-project).
-3. Add the new project as a [remote](/working-with-repositories/pushing-and-pulling/).
-4. Set your branch's [upstream](/working-with-repositories/pushing-and-pulling/#setting-the-upstream-branch).
+1. [Initialize a new project](/gitkraken-desktop/open-clone-init/#how-to-initialize-a-new-project) remotely.
+2. [Open your local project](/gitkraken-desktop/open-clone-init/#how-to-open-an-existing-project).
+3. Add the new project as a [remote](/gitkraken-desktop/pushing-and-pulling/).
+4. Set your branch's [upstream](/gitkraken-desktop/pushing-and-pulling/#how-to-set-an-upstream-branch).
 5. Push and confirm the Force Push prompt.
 
 ### How do I sign in to GitKraken?
@@ -10559,7 +10635,7 @@ Check your account and sign out from the profile menu.
 
 ### Why can’t GitKraken connect to the internet (firewall or proxy)?
 - GitKraken Desktop works with most firewalls, but some proxy auto-config (PAC) files or proxy settings need manual configuration.
-- Use `http.proxy` or `remote.<name>.proxy` in Git config. See [Authentication](/integrations/authentication).
+- Use `http.proxy` or `remote.<name>.proxy` in Git config. See [Authentication](/gitkraken-desktop/authentication/).
 
 ### Why is the graph missing commits or showing errors?
 Run `git gc` in a terminal, or clone the repository into a new directory.
@@ -10646,7 +10722,7 @@ Note:Custom themes have been disabled in 11.8.0 as we modernize the UI for bette
 
 To change your GitKraken Desktop theme:
 - Go to  Preferences  UI Customization
-- Or open the  [Command Palette](/start-here/command-palette/) and type `switch theme`
+- Or open the  [Command Palette](/gitkraken-desktop/command-palette/) and type `switch theme`
 
 Switch themes from the Command Palette.
 
@@ -11203,7 +11279,7 @@ Performance issues are commonly linked to large repositories with many reference
 
 ### Repository-level actions
 
-- Use the Perform Repo Maintenance command from the [Command Palette](/start-here/command-palette). This runs `git maintenance run`, which may take several minutes on large repos.
+- Use the Perform Repo Maintenance command from the [Command Palette](/gitkraken-desktop/command-palette/). This runs `git maintenance run`, which may take several minutes on large repos.
 - Run [`git gc`](https://git-scm.com/docs/git-gc) in your local repository.
 - Clone a fresh copy of the repository to a new directory.
 

@@ -11,13 +11,13 @@ git_hosts: [GitHub]
 integrations: [GitHub]
 hosted_variant: cloud
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [github, integration, oauth, ssh, pull-requests]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to connect GitKraken Desktop to GitHub for sign-in, repository access, SSH setup, pull request work, and account management on GitHub.com. If repositories or remotes are missing after you connect, see [How to fix missing repositories or remotes](#how-to-fix-missing-repositories-or-remotes).
 
@@ -59,18 +59,18 @@ Use this page to connect GitKraken Desktop to GitHub for sign-in, repository acc
 
 **To review a pull request:** Right-click the pull request in the Left Panel and select **Review on GitKraken.dev**. The pull request opens in GitKraken Code Review in your browser.
 
-To use multiple GitHub accounts, [connect another GitHub account](#how-to-connect-multiple-github-accounts) and switch between them, or create separate [profiles](/start-here/profiles) in GitKraken Desktop (Pro plan required).
+To use multiple GitHub accounts, [connect another GitHub account](#how-to-connect-multiple-github-accounts) and switch between them, or create separate [profiles](/gitkraken-desktop/profiles/) in GitKraken Desktop (Pro plan required).
 
 With the GitHub integration, you can:
 
 * Sign in to GitKraken Desktop with your GitHub account
 * Create repositories on GitHub with `.gitignore` and license options
 * Generate an SSH key pair and add it to GitHub
-* [Fork repositories](/working-with-repositories/fork/) from GitKraken Desktop
+* [Fork repositories](/gitkraken-desktop/fork/) from GitKraken Desktop
 * Save authentication into profiles
 * Clone from your list of GitHub repositories
 * Add remotes for GitHub repositories
-* Create and work with [pull requests](/working-with-repositories/pull-requests/#how-assignees-labels-and-reviewers-work)
+* Create and work with [pull requests](/gitkraken-desktop/pull-requests/#how-assignees-labels-and-reviewers-work)
 
 <div class='callout callout--warning'>
     <p>Note: The <a href="https://www.gitkraken.com/pricing?source=help_center&product=gitkraken" target="_blank">GitKraken Community plan</a> only supports public repositories.</p>
@@ -180,7 +180,7 @@ With GitHub connected, you can:
 
 ### How to create pull requests from GitKraken Desktop
 
-Create and manage [pull requests](/working-with-repositories/pull-requests/#how-assignees-labels-and-reviewers-work) in GitKraken Desktop. When you create one, you can:
+Create and manage [pull requests](/gitkraken-desktop/pull-requests/#how-assignees-labels-and-reviewers-work) in GitKraken Desktop. When you create one, you can:
 
 - Add reviewers
 - Assign teammates
@@ -232,9 +232,9 @@ In Pull Request View, you can edit:
 - Milestones
 - Labels
 
-To review the files affected by a pull request, click <kbd>Review on GitKraken.dev</kbd> below the number of changed files. The pull request opens in GitKraken Code Review in your browser. For other ways to start a review, see [How to review pull requests with GitKraken Code Review](/working-with-repositories/pull-requests/#how-to-review-pull-requests-with-gitkraken-code-review).
+To review the files affected by a pull request, click <kbd>Review on GitKraken.dev</kbd> below the number of changed files. The pull request opens in GitKraken Code Review in your browser. For other ways to start a review, see [How to review pull requests with GitKraken Code Review](/gitkraken-desktop/pull-requests/#how-to-review-pull-requests-with-gitkraken-code-review).
 
-If the pull request is part of a stack, the Pull Request View header shows its position in the stack, with arrows to move between the pull requests in the stack. For details, see [stacked pull requests](/working-with-repositories/pull-requests/).
+If the pull request is part of a stack, the Pull Request View header shows its position in the stack, with arrows to move between the pull requests in the stack. Click **Rebase stack** above the list of stacked pull requests to rebase every branch in the stack. For details, see [stacked pull requests](/gitkraken-desktop/pull-requests/) and [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
 
 ### How to accept or reject code suggestions
 
@@ -289,7 +289,7 @@ If remotes or repositories are missing in the Add Remote or Clone menus:
 
 1. Check that GitKraken has access in your [GitHub Applications](https://github.com/settings/connections/applications/a7557949433b7d282a76).
 2. Ask your organization to allow [Organization Approval](https://help.github.com/articles/requesting-organization-approval-for-your-authorized-applications/).
-3. If the repo is owned by another individual, they must also [install GitKraken](/gitkraken-client/how-to-install/) and authorize it.
+3. If the repo is owned by another individual, they must also [install GitKraken Desktop](/gitkraken-desktop/how-to-install/) and authorize it.
 4. Read GitHub's guide to [third-party application restrictions](https://help.github.com/articles/about-third-party-application-restrictions/).
 
 
@@ -301,4 +301,4 @@ Each GitKraken Desktop profile uses one GitHub account at a time. You can connec
 2. To add an account, click **Connect another GitHub account** and log in with that account in your browser.
 3. To switch accounts, click **Use a different GitHub account for this profile** and choose the account.
 
-With a Pro plan, you can also use <a href="/start-here/profiles">multiple profiles</a>. You can associate each profile with a different GitHub account, then switch accounts by switching profiles.
+With a Pro plan, you can also use <a href="/gitkraken-desktop/profiles/">multiple profiles</a>. You can associate each profile with a different GitHub account, then switch accounts by switching profiles.

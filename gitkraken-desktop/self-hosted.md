@@ -11,13 +11,13 @@ git_hosts: [n/a]
 integrations: []
 hosted_variant: self-hosted
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [self-hosted, on-premise, setup, enterprise, server]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to understand what GitKraken On-Premise Self-Hosted Server is, when to choose it, and what infrastructure it requires before installation.
 
@@ -188,5 +188,5 @@ To install Docker CE, the host system must meet Docker's requirements:
   - Trusty 14.04 (LTS)
 
 <div class='callout callout--neutral'>
-  <p>To skip server installation and maintenance, see the <a href="/gitkraken-desktop/stand-alone/">Serverless option</a>.</p>
+  <p>To skip server installation and maintenance, see the <a href="/gitkraken-desktop/serverless/">Serverless option</a>.</p>
 </div>

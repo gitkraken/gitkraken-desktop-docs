@@ -11,13 +11,13 @@ git_hosts: [Azure DevOps]
 integrations: [Azure DevOps]
 hosted_variant: cloud
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [azure-devops, integration, oauth, pat, ssh]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to connect GitKraken Desktop to Azure DevOps for repository access, pull request work, and SSH setup by using OAuth or a personal access token. The integration requires a Pro subscription or higher, and PAT authentication is the fallback when an Azure DevOps organization blocks third-party OAuth access.
 
@@ -176,7 +176,7 @@ You can still enter a remote URL manually.
 
 ## How to connect multiple Azure DevOps accounts
 
-GitKraken Desktop supports 1 Azure DevOps account per profile. With a paid Pro, Teams, or Enterprise plan, use multiple [profiles](/start-here/profiles) to switch between accounts.
+GitKraken Desktop supports 1 Azure DevOps account per profile. With a paid Pro, Teams, or Enterprise plan, use multiple [profiles](/gitkraken-desktop/profiles/) to switch between accounts.
 
 <div class='callout callout--basic'>
   <p><strong>Use multiple profiles when:</strong> you need to switch cleanly between separate Azure DevOps identities or organizations. <strong>Do not use multiple profiles when:</strong> one account already covers the repos you need and profile switching would only add overhead.</p>

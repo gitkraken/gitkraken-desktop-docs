@@ -11,13 +11,13 @@ git_hosts: [Bitbucket Data Center]
 integrations: [Bitbucket Data Center]
 hosted_variant: self-hosted
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [bitbucket-data-center, self-hosted, pat, ssh, pull-requests]
 taxonomy:
     category: gitkraken-desktop
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use this page to connect GitKraken Desktop to Bitbucket Data Center in a self-hosted environment so you can authenticate with a personal access token, configure SSH, clone repositories, and work with pull requests. This integration requires an Advanced subscription tier or higher.
 
@@ -159,7 +159,7 @@ Manual entry of repository URLs is also supported.
 
 ## How to connect multiple Bitbucket Data Center accounts
 
-GitKraken supports one Bitbucket Data Center account per profile. Use multiple [profiles](/start-here/profiles) with GitKraken Pro to switch between accounts.
+GitKraken supports one Bitbucket Data Center account per profile. Use multiple [profiles](/gitkraken-desktop/profiles/) with GitKraken Pro to switch between accounts.
 
 <div class='callout callout--basic'>
   <p><strong>Use multiple profiles when:</strong> you need to switch between separate Data Center accounts or host domains. <strong>Don't use multiple profiles when:</strong> one profile already covers the single self-hosted account you use.</p>

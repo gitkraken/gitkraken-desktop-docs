@@ -11,14 +11,14 @@ git_hosts: [Jira Cloud]
 integrations: [Jira Cloud, Git Integration for Jira]
 hosted_variant: cloud
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [jira, integration, commits, diffs, navigation]
 taxonomy:
     category: gitkraken-desktop
 ---
 
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 This page explains how GitKraken Desktop works with the <a href="https://marketplace.atlassian.com/apps/4984/git-integration-for-jira?product=gitkraken&source=help_center" target="_blank">Git Integration for Jira</a> app so you can jump between Jira issues, commits, and file diffs. Use it when your team works in Jira Cloud and you want direct navigation between issue context and Git history.
 
@@ -37,7 +37,7 @@ This page explains how GitKraken Desktop works with the <a href="https://marketp
 
 Before using this integration, ensure the following:
 
-1. Connect the [Jira Cloud Integration](/integrations/jira) in GitKraken Desktop.
+1. Connect the [Jira Cloud Integration](/gitkraken-desktop/jira/) in GitKraken Desktop.
 2. Set <kbd>Preferences > Issue Tracker</kbd> to use Jira Cloud for the relevant repository.
 3. Select a Jira Project in the Left Panel.
 4. The Git Integration for Jira app must be installed on the same Jira Cloud instance.

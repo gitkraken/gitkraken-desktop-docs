@@ -350,9 +350,9 @@ _GitKraken Desktop v7.4.0 release is the key to enjoying an even more productive
 ### New ✨
 _These are the key_ 🔑 _points of GitKraken Desktop v7.4.0_
 
-- Users may now authenticate their GitKraken account using [Google OAuth](/account/login/#sign-in-with-github-or-google). 
+- Users may now authenticate their GitKraken account using [Google OAuth](/gitkraken-desktop/faq/#how-do-i-sign-in-to-gitkraken). 
 - We have added a header to the commit graph, making resizing columns easier. 
-- We have added the option to display [additional columns](/start-here/interface/#columns) of information in the commit graph: 
+- We have added the option to display [additional columns](/gitkraken-desktop/interface/#columns) of information in the commit graph: 
     - Commit author
     - Commit date/time
     - Commit SHA
