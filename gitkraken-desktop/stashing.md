@@ -24,7 +24,7 @@ Use this page to stash, apply, pop, rename, and partially restore uncommitted ch
 ## Requirements and limits
 
 - Workflow scope: Uncommitted local changes only
-- Submodule limitation: Changes inside a submodule and folders that hold their own Git repository are not stashed. A submodule checked out at another commit is stashed only together with other changes. If it is your only change, GitKraken Desktop shows **Nothing to stash**. Commit or stash changes inside a submodule from the submodule itself
+- Submodule limitation: GitKraken Desktop does not stash changes inside a submodule or in folders that hold their own Git repository. GitKraken Desktop stashes a submodule checked out at another commit only together with other changes. If the submodule is your only change, GitKraken Desktop shows **Nothing to stash**. Commit or stash changes inside a submodule from the submodule itself
 - Apply vs. pop: **Apply Stash** keeps the stash; **Pop Stash** applies it and removes it
 - Partial stash behavior: Applying a single file from a partial stash does not remove the stash
 - Naming option: Name the stash before creating it in the WIP node's `// WIP` field or the **Stash title** field in the Commit Panel

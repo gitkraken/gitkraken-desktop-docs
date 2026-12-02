@@ -238,7 +238,7 @@ chmod +x pre-commit
 </figure>
 
 <div class='callout callout--warning'>
-    <p>Note 📝 - If your terminal isn't set up in GitKraken Desktop, refer to the <a href="/gitkraken-desktop/tips/#how-to-open-the-gitkraken-desktop-terminal">How to open the GitKraken Desktop terminal</a>.</p>
+    <p><strong>Note:</strong> If your terminal is not set up in GitKraken Desktop, see <a href="/gitkraken-desktop/tips/#how-to-open-the-gitkraken-desktop-terminal">How to open the GitKraken Desktop terminal</a>.</p>
 </div>
 
 **3. Write your bash script**  

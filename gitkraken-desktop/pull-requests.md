@@ -26,6 +26,7 @@ Use this page to create, review, filter, comment on, and merge pull requests (PR
 - Supported providers on this page: GitHub, GitLab, Bitbucket, and Azure DevOps
 - Precondition: Push your branch to the remote before creating a pull request
 - GitHub-only features: GitHub Pull Request View, stacked pull requests on GitHub.com, code suggestions, and in-app merge options
+- Stack rebase: Git 2.38.2 or later; the Git bundled with GitKraken Desktop meets this requirement
 - Pull request review: **Review on GitKraken.dev** opens GitHub, GitLab, and Azure DevOps pull requests in GitKraken Code Review in your browser; it is not available in GitKraken On-Premise (Self-Hosted Server and Serverless)
 - Template support: Pull request templates are supported for GitHub, GitLab, and Azure DevOps
 - Azure DevOps note: If the PR form does not populate, check the remote URL and integration domain on the Azure DevOps integration page
@@ -122,7 +123,7 @@ In GitHub Pull Request View, the header shows the pull request's position in the
 
 <figure>
   <img src='/wp-content/uploads/gkd-stacked-pr-view-01-v2@2x.png' 
-       alt="GitHub Pull Request View in GitKraken Desktop for pull request #10, showing its stack position 3/3 with previous and next arrows in the header, and the Rebase stack button above the stacked pull requests #10, #9 and #8, the main base branch and the Merge Pull Request button." 
+       alt="GitHub Pull Request View for pull request #10, third of three in its stack, with the Rebase stack button above the stacked pull requests #10, #9, and #8." 
        class="help-center-img img-bordered">
   <figcaption style="text-align:center; color:#888">View and navigate a pull request stack in GitHub Pull Request View</figcaption>
 </figure>
@@ -144,14 +145,14 @@ In the graph, hover over a pull request icon on a branch to see the pull request
 
 ### How to rebase a pull request stack
 
-When the stack's base branch gets new commits, rebase the whole stack in one action instead of rebasing each branch by hand. GitKraken Desktop rebases each branch in the stack onto the branch below it, and the bottom branch onto the stack's remote base branch, such as `origin/main`. Pull requests at the bottom of the stack that are already merged are left out. Rebasing a stack needs Git 2.38.2 or later. The Git bundled with GitKraken Desktop meets this; if you use an older Git, the options to rebase a stack do not appear.
+When the stack's base branch gets new commits, rebase the whole stack in one action instead of rebasing each branch by hand. GitKraken Desktop rebases each branch in the stack onto the branch below it, and rebases the bottom branch onto the stack's remote base branch, such as `origin/main`. GitKraken Desktop leaves out merged pull requests at the bottom of the stack. Rebasing a stack needs Git 2.38.2 or later. The Git bundled with GitKraken Desktop meets this requirement. If you use an older Git, the options to rebase a stack do not appear.
 
 1. Start the rebase in one of these ways:
    - In GitHub Pull Request View, click **Rebase stack** above the list of pull requests in the stack.
    - In the graph or the Left Panel, right-click a local branch in the stack and select **Rebase all branches in PR stack**. The menu item names the stack and the branch it rebases onto, such as **Rebase all branches in PR stack 11 onto origin/main**.
 2. Click **Yes, Start Rebase** to confirm. The confirmation also tells you if GitKraken Desktop must first stash your changes, check out the top branch of the stack, or create local branches for pull requests that have none yet.
-3. If a conflict stops the rebase, resolve it and continue the rebase as usual.
-4. When the rebase finishes, click **Force Push** to update the stack's remote branches, or **No** to keep them as they are.
+3. Resolve any conflicts that stop the rebase, and then continue the rebase as usual.
+4. Click **Force Push** to update the stack's remote branches when the rebase finishes, or click **No** to keep them as they are.
 
 <figure>
   <img src="/wp-content/uploads/gkd-pr-stack-rebase-01@2x.png" style="max-width: 75%; height: auto; margin: 0 auto;" class="help-center-img img-bordered" alt="The stack panel in GitHub Pull Request View with the Rebase stack button highlighted above three stacked pull requests, from the viewed pull request down to the main branch they are built on.">
