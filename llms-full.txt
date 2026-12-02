@@ -1287,7 +1287,7 @@ Use this page to open an existing local repository, clone a remote repository, o
 ## Quick Start
 
 **To open an existing local repository:**
-1. Click the folder icon in the top-left corner or press Alt + O (Windows/Linux) or Cmd + O (Mac).
+1. Click the folder icon in the top-left corner or press Ctrl/⌘ + Alt/⌥ + O.
 2. Click **Browse** and select your repository folder.
 
 **To open a repository from the command line:**
@@ -1315,9 +1315,7 @@ Complete these setup steps before managing repositories:
 ***
 ## How Repository Management works
 
-The **Repository Management** tab shows your active repositories, Workspaces, and favorites. Open this tab by clicking the folder icon in the top-left or using:
-- Alt + O (Windows/Linux)
-- Cmd + O (Mac)
+The **Repository Management** tab shows your active repositories, Workspaces, and favorites. Open this tab by clicking the folder icon in the top-left or by pressing Ctrl/⌘ + Alt/⌥ + O.
 
 Repository Management tab in GitKraken Desktop
 
@@ -1357,9 +1355,18 @@ gitkraken /path/to/repo
 
 The `--path` flag is not required.
 
+#### What happens when another user owns the repository
+
+If Git reports that another user account owns the repository folder, GitKraken Desktop asks whether you trust the repository before opening it. The prompt also appears when you open the repository from the command line. A repository's settings can run programs on your computer, so trust only repositories you know.
+
+- Click **Trust and Open** to add the folder to `safe.directory` in your global Git config and open it. GitKraken Desktop asks only once per repository.
+- Click **Cancel** to close the tab without opening the repository.
+
+If Git's message names a different folder, such as a parent folder of the one you opened, GitKraken Desktop does not offer to trust it. The **Open Failed** message shows Git's own explanation instead.
+
 #### How to open shallow-cloned repositories
 
-GitKraken Desktop opens shallow-cloned repositories with no special setup. Open the shallow clone’s folder as you would any other repository.
+GitKraken Desktop opens shallow-cloned repositories with no special setup. Open the shallow clone's folder as you would any other repository.
 
 ***
 ### How to clone a project
@@ -1388,7 +1395,7 @@ Shallow Clone option in the Clone dialog
 
 Selecting **Shallow Clone** shows these options:
 
-- **Branch to clone**: Specify the branch to clone. By default, GitKraken Desktop uses the repository’s default branch.
+- **Branch to clone**: Specify the branch to clone. By default, GitKraken Desktop uses the repository's default branch.
 - **Depth**: Set how many commits deep to clone from the selected branch.
 - **Since date**: Limit the clone to commits newer than a specific date.
 - **Custom flags**: Provide any additional flags you typically pass to the `git clone` command. Enter these exactly as you would in the command-line interface.
@@ -1412,7 +1419,7 @@ Enable Sparse Checkout in the Clone dialog and specify which paths to include.
 
 5. Click <button class='button button--success button--ui button--nolink'>Clone the repo!</button> to complete the clone.
 
-Note: Files at the root of the repository are always checked out regardless of the paths you specify.
+> **Note:** Files at the root of the repository are always checked out regardless of the paths you specify.
 
 #### How to configure sparse checkout on an existing repository
 
@@ -1452,7 +1459,7 @@ After initialization:
 - The repository opens in GitKraken Desktop.
 - The repository includes `README.md`, and optionally `.gitignore` and `LICENSE`.
 
-You can also initialize a repository directly to GitHub, Bitbucket, or other remote providers.
+> **Tip:** You can also initialize a repository directly to GitHub, Bitbucket, or other remote providers.
 
 ***
 ### How to customize Repository Management
@@ -1580,7 +1587,7 @@ Last verified: 2026-03
 
 Use this page to create, rename, delete, merge, and rebase branches in GitKraken Desktop, resolve merge conflicts, and set up an external merge tool. Compare merge-based and rebase-based workflows to choose the right history strategy for your branch.
 
-**Key constraints**
+**Key constraints:**
 - Merge strategy: Use merge to preserve branch history; use rebase to move commits onto a new base and keep history more linear
 - Merge conflict editor: The in-app merge conflict output editor requires a paid GitKraken license
 - Squash merge behavior: With **Squash** enabled, GitKraken Desktop stages the merge result but does not create the final commit automatically
@@ -1614,7 +1621,7 @@ Looking for a quick summary? See [how GitKraken solves merge conflicts](https://
 1. Drag the source branch onto the target branch and select **Rebase**.
 2. Resolve any conflicts if prompted, then confirm.
 
-To delete a branch, first check out a different branch, then right-click the target branch and select **Delete**. Use Shift or Cmd/Ctrl in the Left Panel to select and delete multiple branches at once.
+To delete a branch, first check out a different branch, then right-click the target branch and select **Delete**. Use Shift or Ctrl/⌘ in the Left Panel to select and delete multiple branches at once.
 
 ***
 
@@ -1650,7 +1657,7 @@ Right-click the branch label or use the Left Panel to rename the current branch.
 
 Rename a branch from the graph or Left Panel
 
-You can also rename a branch from the Command Palette (Cmd/Ctrl + P):
+You can also rename a branch from the Command Palette (Ctrl/⌘ + P):
 
 Search for "Rename Branch" in Command Palette
 
@@ -1665,7 +1672,7 @@ If the branch is checked out in a [worktree](/gitkraken-desktop/worktrees/), its
 
 Use multi-select in the Left Panel to delete several branches at once:
 - Shift to select a range
-- &#8984; / Ctrl to select specific branches
+- Ctrl/⌘ to select specific branches
 
 Select and delete multiple branches
 
@@ -1756,7 +1763,7 @@ Select changes from either side to build the output.
 
 After resolving, save and commit the output.
 
-Tip: Use Cmd/Ctrl + F to search inside the Merge Tool.
+Tip: Use Ctrl/⌘ + F to search inside the Merge Tool.
 
 Animated merge resolution process
 
@@ -1820,20 +1827,22 @@ Sidebar shows rebase confirmation
 
 Rebasing rewrites history but results in a more linear and readable commit tree.
 
+To rebase every branch in a GitHub.com pull request stack at once, right-click a local branch in the stack and select **Rebase all branches in PR stack**. See [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
+
 ### How to rebase a range of commits onto another branch
 
 You can rebase a specific range of commits onto another branch without performing a full interactive rebase. Use this to move only a subset of commits from your current branch onto a target branch.
 
 GitKraken Desktop provides 2 ways to do this:
 
-**Option 1: Multi-select a range of commits**
+**Option 1:** Multi-select a range of commits:
 1. Check out the target branch.
 2. In the Commit Graph, hold Shift and click to select a range of commits on the source branch.
 3. Right-click the base branch and select **Rebase N commits onto [branch]**.
 
 Right-click the target branch after selecting a commit range to rebase
 
-**Option 2: Select a single pivot commit**
+**Option 2:** Select a single pivot commit:
 1. Select one commit in the middle of your current branch. The commits between the selected commit and the head of the branch must not include a merge commit.
 2. Right-click the target branch.
 3. Select **Rebase N commits onto [branch]**.
@@ -2435,9 +2444,9 @@ To undo a supported action, click the **Undo** button. If you undo something by 
 
 ## Quick Start
 
-**To undo an action:** Click the **Undo** button in the toolbar, or press Cmd + Z (Mac) or Ctrl + Z (Windows/Linux).
+**To undo an action:** Click the **Undo** button in the toolbar, or press Ctrl/⌘ + Z.
 
-**To redo an undone action:** Press Cmd + Y or Cmd + Shift + Z (Mac), or Ctrl + Y or Ctrl + Shift + Z (Windows/Linux).
+**To redo an undone action:** Press Ctrl/⌘ + Y or Ctrl/⌘ + Shift + Z.
 
 **Supported undo actions include:** Checkout, Commit, Discard, Delete branch, Remove remote, Reset branch to a commit, and rebase operations including Interactive Rebase, Multi-Commit Cherry Pick, dropping and rewording commits, and AI Commit Compose.
 
@@ -2456,8 +2465,9 @@ You can undo the following actions in GitKraken Desktop:
 + Remove remote
 + Reset branch to a commit
 + Rebase operations, including Interactive Rebase, Multi-Commit Cherry Pick, dropping and rewording commits, and AI Commit Compose (Recompose with AI)
++ Rebase of a pull request stack: one undo moves every rebased local branch back and leaves remote branches you already force pushed as they are. See [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
 
-If you have uncommitted changes when you undo or redo a reset (such as dropping the latest commit) or a rebase, GitKraken Desktop asks you to stash them first. Click **Yes, Stash Changes** to stash your changes and continue, or **Cancel** to leave everything as it is.
+If you have uncommitted changes when you undo or redo a reset (such as dropping the latest commit) or a rebase, GitKraken Desktop asks you to stash them first. Click **Yes, Stash Changes** for a reset or **Yes, Start Rebase** for a rebase to stash your changes and continue, or **Cancel** to leave everything as it is.
 
 Undo lets you recover from common mistakes without using the command line. To reverse changes a coding agent made, see [Review and Undo AI Coding Agent Changes](/gitkraken-desktop/review-and-undo-agent-changes/).
 
@@ -2520,6 +2530,8 @@ Use this page to create, review, filter, comment on, and merge pull requests (PR
 
 **To create a stacked pull request on GitHub.com:** Create a pull request from a branch whose target already has an open pull request. In the Create Pull Request panel, select **Start a pull request stack** or **Add this pull request to an existing stack**. GitKraken Desktop shows which pull requests the new one will stack on.
 
+**To rebase a pull request stack on GitHub.com:** Click **Rebase stack** in GitHub Pull Request View. See [How to rebase a pull request stack](#how-to-rebase-a-pull-request-stack).
+
 **To filter pull requests:** Use a predefined filter such as **My Pull Requests**, or create custom filters in the Left Panel. PR icons show CI status and review state.
 
 ***
@@ -2573,6 +2585,21 @@ When you select a commit that has a stacked pull request, the Commit Panel shows
 In the graph, hover over a pull request icon on a branch to see the pull request's position in its stack. The pull request tooltip in the Left Panel also shows the position.
 
 See a pull request's stack position from the graph
+
+### How to rebase a pull request stack
+
+When the stack's base branch gets new commits, rebase the whole stack in one action instead of rebasing each branch by hand. GitKraken Desktop rebases each branch in the stack onto the branch below it, and the bottom branch onto the stack's remote base branch, such as `origin/main`. Pull requests at the bottom of the stack that are already merged are left out. Rebasing a stack needs Git 2.38.2 or later. The Git bundled with GitKraken Desktop meets this; if you use an older Git, the options to rebase a stack do not appear.
+
+1. Start the rebase in one of these ways:
+   - In GitHub Pull Request View, click **Rebase stack** above the list of pull requests in the stack.
+   - In the graph or the Left Panel, right-click a local branch in the stack and select **Rebase all branches in PR stack**.
+2. Click **Yes, Start Rebase** to confirm. The confirmation also tells you if GitKraken Desktop must first stash your changes, check out the top branch of the stack, or create local branches for pull requests that have none yet.
+3. If a conflict stops the rebase, resolve it and continue the rebase as usual.
+4. When the rebase finishes, click **Force Push** to update the stack's remote branches, or **No** to keep them as they are.
+
+To reverse a stack rebase, click **Undo** in the toolbar. One undo moves every rebased local branch back but leaves remote branches you already force pushed as they are. See [How to Undo and Redo Git Actions](/gitkraken-desktop/undo-and-redo/).
+
+If **Rebase stack** is disabled, hover over it to see why. For example, the stack's remote base branch is missing until you fetch, or a rebase is still in progress.
 
 ***
 
@@ -4566,9 +4593,9 @@ Possible submodule states and how to resolve them:
 - **Added but not initialized**: Right-click the submodule and select Initialize *[submodule]*.
 - **Added and initialized but not committed**: Commit the submodule folder and update `.gitmodules`.
 
-Before an action that can move or reset your submodules, such as a checkout, rebase, reset, or undo, GitKraken Desktop checks them and asks first:
+Before an action that can move or reset your submodules, such as a checkout, merge, pull, rebase, cherry-pick, revert, applying a Cloud Patch, reset, or undo, GitKraken Desktop checks them and asks first:
 
-- **A submodule is checked out at a commit that is not staged**: The action can move the submodule back to the commit the repository records, which leaves a commit made only in the submodule on no branch. Click **Stage and Continue** to stage the submodule's commit first, **Continue** to go on without staging, or **Cancel**. If the action would move the submodule back even after staging, only **Continue** and **Cancel** appear.
+- **A submodule is checked out at a commit that is not staged**: The action can move the submodule back to the commit the repository records, which leaves a commit made only in the submodule on no branch. GitKraken Desktop asks only when no branch or tag in the submodule holds that commit. For any action other than a checkout, it also asks only when **Keep submodules up to date** is on. Click **Stage and Continue** to stage the submodule's commit first, **Continue** to go on without staging, or **Cancel**. If staging would not keep the submodule at that commit, for example during a merge or when other changes are stashed too, only **Continue** and **Cancel** appear.
 - **A submodule has changes that will be lost**: With **Keep submodules up to date** on, **Discard all changes**, a hard reset, and some undo and redo actions throw away edits inside a submodule. GitKraken Desktop names each affected submodule. Click **Continue** to go on or **Cancel** to keep the edits. Undo cannot bring them back.
 - **A submodule has a merge conflict**: GitKraken Desktop cannot stash your changes and stops the action with **Error Creating Stash**. Resolve the conflict, then try again.
 
@@ -6003,7 +6030,7 @@ In Pull Request View, you can edit:
 
 To review the files affected by a pull request, click Review on GitKraken.dev below the number of changed files. The pull request opens in GitKraken Code Review in your browser. For other ways to start a review, see [How to review pull requests with GitKraken Code Review](/working-with-repositories/pull-requests/#how-to-review-pull-requests-with-gitkraken-code-review).
 
-If the pull request is part of a stack, the Pull Request View header shows its position in the stack, with arrows to move between the pull requests in the stack. For details, see [stacked pull requests](/working-with-repositories/pull-requests/).
+If the pull request is part of a stack, the Pull Request View header shows its position in the stack, with arrows to move between the pull requests in the stack. Click **Rebase stack** above the list of stacked pull requests to rebase every branch in the stack. For details, see [stacked pull requests](/gitkraken-desktop/pull-requests/) and [How to rebase a pull request stack](/gitkraken-desktop/pull-requests/#how-to-rebase-a-pull-request-stack).
 
 ### How to accept or reject code suggestions
 
