@@ -1,6 +1,8 @@
 ---
 title: GitKraken SOC 2 Request
 description: Request a copy of GitKraken's SOC 2 report.
+post_date: "2025-06-03 20:20:11"
+post_excerpt: "Request a copy of GitKraken's SOC 2 report."
 product: GitKraken Desktop
 feature: SOC 2 Report Request
 content_type: form
@@ -16,6 +18,8 @@ llms_include: false
 tags: [security, compliance, soc2, trust-center]
 taxonomy:
     category: general
+custom_fields:
+    rank_math_description: "Request a copy of GitKraken's SOC 2 report."
 ---
 <kbd>Last updated: March 2026</kbd>
 

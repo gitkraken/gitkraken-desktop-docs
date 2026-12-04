@@ -1,6 +1,8 @@
 ---
 title: How to Stash Changes in GitKraken Desktop
-description: Save and manage your uncommitted changes with stashing in GitKraken Desktop. Learn to stash, pop, name, edit, and apply partial stashes using the GUI.
+description: "Stashing in GitKraken Desktop sets uncommitted changes aside without a commit, and you can stash only selected files or apply a stash one file at a time."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Stashing in GitKraken Desktop sets uncommitted changes aside without a commit, and you can stash only selected files or apply a stash one file at a time."
 product: GitKraken Desktop
 feature: Stashing
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "archive"
     card_color: "green"
     card_description: "Stash, pop, name and apply changes"
+    rank_math_description: "Stashing in GitKraken Desktop sets uncommitted changes aside without a commit, and you can stash only selected files or apply a stash one file at a time."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to stash, apply, pop, rename, and partially restore uncommitted changes in GitKraken Desktop when you need to switch context without creating a commit. You can stash all your changes or only selected files, and manage your stashes from the Commit Graph or the Left Panel.
+Stash your uncommitted changes in GitKraken Desktop when you need to switch context without creating a commit, then apply or pop them later or restore them one file at a time. You can stash all your changes or only selected files, and manage your stashes from the Commit Graph or the Left Panel.
 
 ## Requirements and limits
 

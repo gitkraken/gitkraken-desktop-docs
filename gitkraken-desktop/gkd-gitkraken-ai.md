@@ -1,6 +1,8 @@
 ---
-title: GitKraken AI Features Overview
-description: Use GitKraken AI to generate commit messages, PR descriptions, and explanations of code changes. Customize your AI provider and prompts to fit your workflow.
+title: GitKraken AI in GitKraken Desktop
+description: "GitKraken AI in GitKraken Desktop writes commit messages and pull request descriptions, explains commits and branches, and suggests merge conflict resolutions."
+post_date: "2025-03-28 15:02:19"
+post_excerpt: "GitKraken AI in GitKraken Desktop writes commit messages and pull request descriptions, explains commits and branches, and suggests merge conflict resolutions."
 product: GitKraken AI
 feature: GitKraken AI
 content_type: overview
@@ -22,12 +24,13 @@ custom_fields:
     nav_order: 100
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "GitKraken AI in GitKraken Desktop writes commit messages and pull request descriptions, explains commits and branches, and suggests merge conflict resolutions."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px 32px; margin-bottom:24px;">
-  <p style="flex:1 1 300px; margin:0;">GitKraken AI in GitKraken Desktop helps developers generate commit messages, explain commits and branches, draft pull request text, resolve merge conflicts, and customize AI providers and prompts. Use this page to understand which AI workflows are available, when to use them, and which features require a paid GitKraken subscription.</p>
+  <p style="flex:1 1 300px; margin:0;">GitKraken AI in GitKraken Desktop helps developers generate commit messages, explain commits and branches, draft pull request text, resolve merge conflicts, and customize AI providers and prompts.</p>
   <img src="/wp-content/uploads/GitKraken_Keif_ai-robot.png" alt="" width="748" height="750" loading="lazy" style="flex:0 0 auto; max-height:200px; width:auto; height:auto; max-width:100%; margin:0 auto;">
 </div>
 

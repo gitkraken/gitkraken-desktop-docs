@@ -1,6 +1,8 @@
 ---
 title: How to Search Git Commits in GitKraken Desktop
-description: Discover how to find commits by message, SHA, or author in GitKraken Desktop. Learn how to configure graph limits and use the search bar or Command Palette.
+description: "Commit search in GitKraken Desktop finds commits by message, SHA, or author, and you can load more Commit Graph history when results look incomplete."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Commit search in GitKraken Desktop finds commits by message, SHA, or author, and you can load more Commit Graph history when results look incomplete."
 product: GitKraken Desktop
 feature: Commit Search
 content_type: reference
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "search"
     card_color: "green"
     card_description: "Find commits by message, SHA or author"
+    rank_math_description: "Commit search in GitKraken Desktop finds commits by message, SHA, or author, and you can load more Commit Graph history when results look incomplete."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to search commit history in GitKraken Desktop by message, SHA, or author and to control how much history is loaded into the Commit Graph. It is useful when search results seem incomplete because the graph depth is limited or when you want to jump into commit search from anywhere in the app.
+Search commit history in GitKraken Desktop by message, SHA, or author from the search bar or the Command Palette. If the Commit Graph has not loaded enough history, results can look incomplete, so you can set how many commits the graph loads in Preferences.
 
 ## Requirements and limits
 

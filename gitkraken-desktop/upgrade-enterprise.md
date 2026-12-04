@@ -1,6 +1,8 @@
 ---
 title: Upgrade GitKraken Self-Hosted Server (Docker & Client Instructions)
-description: Step-by-step guide to upgrading GitKraken Self-Hosted Server, Docker images, client installers, and license file—including how to reset the Super User password.
+description: "Upgrade GitKraken Self-Hosted Server with Docker, update client installers and the license file, and reset the Super User password."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Upgrade GitKraken Self-Hosted Server with Docker, update client installers and the license file, and reset the Super User password."
 product: GitKraken Self-Hosted
 feature: Self-Hosted Upgrade
 content_type: how-to
@@ -26,10 +28,11 @@ custom_fields:
     card_icon: "refresh"
     card_color: "purple"
     card_description: "Upgrade the server, client installers and license"
+    rank_math_description: "Upgrade GitKraken Self-Hosted Server with Docker, update client installers and the license file, and reset the Super User password."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Use this page to upgrade GitKraken Self-Hosted Server, client installers, and license files when your deployment runs on Docker. It also covers the Super User password reset flow, so administrators can handle both standard upgrades and recovery tasks from the same procedure.
+Upgrading GitKraken Self-Hosted Server on Docker means replacing the server images, the client installers, and the license file. You can also reset the Super User password with the `SUPER_USER_RESET` environment variable in `docker-compose.yml`.
 
 > **Note:** GitKraken Desktop Self-Hosted and On-Premise Serverless versions are sold separately from standard subscriptions. To purchase, see our <a href='https://www.gitkraken.com/git-client/on-premise-pricing?source=help_center&product=gitkraken'>On-Premise Pricing</a> page.
 

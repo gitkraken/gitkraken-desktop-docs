@@ -1,6 +1,8 @@
 ---
 title: How to Undo and Redo Git Actions in GitKraken Desktop
 description: Undo or redo Git actions like commits, discards, and checkouts in GitKraken Desktop, including cleanup after a coding agent, with buttons or shortcuts.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Undo or redo Git actions like commits, discards, and checkouts in GitKraken Desktop, including cleanup after a coding agent, with buttons or shortcuts."
 product: GitKraken Desktop
 feature: Undo and Redo
 content_type: how-to
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "arrow-back-up"
     card_color: "green"
     card_description: "Undo or redo commits, discards and checkouts"
+    rank_math_description: "Undo or redo Git actions like commits, discards, and checkouts in GitKraken Desktop, including cleanup after a coding agent, with buttons or shortcuts."
 ---
 
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to undo or redo Git actions in GitKraken Desktop, such as an accidental commit, a discarded change, or a deleted branch.
+Undo in GitKraken Desktop reverses your most recent supported Git action, such as an accidental commit, a discarded change, or a deleted branch.
 
 To undo a supported action, click the **Undo** button. If you undo something by mistake, you can **redo** it.
 

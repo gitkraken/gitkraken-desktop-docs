@@ -1,6 +1,8 @@
 ---
-title: Install GitKraken Desktop on Windows, macOS & Linux | Setup Guide
-description: Step-by-step installation guide for GitKraken Desktop on Windows, macOS, and Linux. Includes system requirements, video tutorials, and tips for WSL users.
+title: Install GitKraken Desktop on Windows, macOS & Linux
+description: "Install GitKraken Desktop on Windows 10+, macOS 13+, or Linux from a .deb, .rpm, .tar.gz, or Snap package, and find where the app stores its data."
+post_date: "2022-05-05 22:11:43"
+post_excerpt: "Install GitKraken Desktop on Windows 10+, macOS 13+, or Linux from a .deb, .rpm, .tar.gz, or Snap package, and find where the app stores its data."
 product: GitKraken Desktop
 feature: Installation
 content_type: how-to
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 20
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Install GitKraken Desktop on Windows 10+, macOS 13+, or Linux from a .deb, .rpm, .tar.gz, or Snap package, and find where the app stores its data."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-This installation guide explains how to install GitKraken Desktop on Windows, macOS, and Linux, including platform-specific download methods, system requirements, and data locations. Use it when setting up GitKraken Desktop for the first time or when verifying the correct installer and OS support for your environment.
+Download GitKraken Desktop for Windows 10+, macOS 13+ on Intel or Apple Silicon, or Linux, then run the installer for your platform and launch the app. Git command-line tools are optional for basic use and recommended for the terminal, Git LFS, and experimental tools.
 
 ## Requirements and platform support
 

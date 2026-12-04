@@ -1,6 +1,8 @@
 ---
 title: "GitKraken Desktop On-Premise"
-description: "Pages for installing, configuring, and upgrading GitKraken Self-Hosted Server, and for running GitKraken On-Premise Serverless."
+description: "Install, configure, and upgrade GitKraken Self-Hosted Server for GitKraken Desktop, or run the stand-alone GitKraken On-Premise Serverless edition instead."
+post_date: "2026-11-11 04:13:05"
+post_excerpt: "Install, configure, and upgrade GitKraken Self-Hosted Server for GitKraken Desktop, or run the stand-alone GitKraken On-Premise Serverless edition instead."
 product: GitKraken Desktop
 feature: On-Premise
 content_type: overview
@@ -29,6 +31,7 @@ custom_fields:
     card_icon: "server"
     card_color: "purple"
     card_description: "Self-Hosted Server and Serverless: install, configure and upgrade"
+    rank_math_description: "Install, configure, and upgrade GitKraken Self-Hosted Server for GitKraken Desktop, or run the stand-alone GitKraken On-Premise Serverless edition instead."
 ---
 
 <kbd>Last updated: November 2026</kbd>

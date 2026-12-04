@@ -1,6 +1,8 @@
 ---
 title: Clean Up AI Coding Agent Commits Before Review in GitKraken Desktop
-description: Turn a Claude Code or Codex agent's one giant commit, or a run of "fix stuff" commits, into a history a reviewer can follow in GitKraken Desktop. Use Commit Composer to regroup the changes with AI, or interactive rebase to squash, reorder and reword the commits by hand on every plan.
+description: "Regroup an AI coding agent's commits into a history a reviewer can follow in GitKraken Desktop, with Commit Composer or by hand with interactive rebase."
+post_date: "2026-11-02 14:52:18"
+post_excerpt: "Regroup an AI coding agent's commits into a history a reviewer can follow in GitKraken Desktop, with Commit Composer or by hand with interactive rebase."
 product: GitKraken Desktop
 feature: Clean Up Agent Commits
 content_type: how-to
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "git-commit"
     card_color: "purple"
     card_description: "Turn an agent's commits into a reviewable history"
+    rank_math_description: "Regroup an AI coding agent's commits into a history a reviewer can follow in GitKraken Desktop, with Commit Composer or by hand with interactive rebase."
 ---
 <kbd>Last updated: November 2026</kbd>
 

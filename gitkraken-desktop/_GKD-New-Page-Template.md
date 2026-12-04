@@ -1,7 +1,9 @@
 ---
 
 title: New Page Title
-description: New Page Description
+description: "[One plain sentence, at most 160 characters: what the page helps the reader do, with GitKraken Desktop named. No Learn/Discover opener, no date.]"
+# post_date: "YYYY-MM-DD HH:MM:SS"  (uncomment: the day you add the page; never change it afterwards)
+# post_excerpt: "[the description, word for word]"
 product: GitKraken Desktop
 feature: New Feature Name
 content_type: how-to
@@ -17,11 +19,13 @@ llms_include: false
 tags: [keyword-one, keyword-two]
 taxonomy:
     category: gitkraken-desktop
+# custom_fields:
+#     rank_math_description: "[the description, word for word]"  (plus the nav fields; see the gkhc-docs-authoring skill)
 
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to [describe the task, decision, or reference topic in one sentence]. Keep the opening focused on what the reader can do after reading the page.
+[One or two sentences in the page's own words: what the feature is or what the reader gets or can do, with GitKraken Desktop named, then how or the main condition. Not "Use this page to…" and not "Yes, …" (WRITING-STANDARDS.md HOUSE-9).]
 
 ## Requirements and limits
 

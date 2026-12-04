@@ -1,6 +1,8 @@
 ---
 title: Using Git LFS in GitKraken Desktop
-description: Learn how to manage large files with Git LFS in GitKraken Desktop. Covers installation, initialization, configuration, and common troubleshooting.
+description: "Set up Git LFS in GitKraken Desktop to track large binary files, from installing Git and Git LFS to adding tracking patterns and fixing common problems."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Set up Git LFS in GitKraken Desktop to track large binary files, from installing Git and Git LFS to adding tracking patterns and fixing common problems."
 product: GitKraken Desktop
 feature: Git LFS
 content_type: how-to
@@ -25,13 +27,14 @@ custom_fields:
     card_icon: "file-database"
     card_color: "amber"
     card_description: "Track and manage large files with Git LFS"
+    rank_math_description: "Set up Git LFS in GitKraken Desktop to track large binary files, from installing Git and Git LFS to adding tracking patterns and fixing common problems."
 ---
 
 <kbd>Last updated: December 2026</kbd>
 
 ***
 
-Use this page to install, initialize, and manage Git LFS in GitKraken Desktop when your repository includes large binary files. It explains the Git, Git LFS, and GitKraken version requirements, how tracking patterns work, where LFS actions live in the UI, and common troubleshooting steps when LFS is missing or misconfigured.
+With Git and Git LFS installed, GitKraken Desktop can initialize Git LFS in a repository, track large binary files by pattern, and run LFS commands such as pull and prune from the toolbar. Tracking patterns live in the repository's `.gitattributes` file and apply only to new files unless you remove and re-add existing ones.
 
 ## Requirements and limits
 

@@ -1,6 +1,8 @@
 ---
 title: GitKraken On-Premise Serverless (Stand-Alone) Setup
-description: Learn how to install, license, and run GitKraken On-Premise Serverless on Windows, macOS, and Linux in offline or secure environments.
+description: "Install GitKraken On-Premise Serverless on Windows, macOS, or Linux and activate it with a .dat license file in offline or tightly controlled environments."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Install GitKraken On-Premise Serverless on Windows, macOS, or Linux and activate it with a .dat license file in offline or tightly controlled environments."
 product: GitKraken Serverless
 feature: Serverless Setup
 content_type: overview
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "cloud-off"
     card_color: "purple"
     card_description: "Install and license the stand-alone edition"
+    rank_math_description: "Install GitKraken On-Premise Serverless on Windows, macOS, or Linux and activate it with a .dat license file in offline or tightly controlled environments."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to install and license GitKraken On-Premise Serverless, also called GitKraken Stand-Alone, when your team works in offline or tightly controlled environments.
+GitKraken On-Premise Serverless, also called GitKraken Stand-Alone, is the edition of GitKraken Desktop for teams that work in offline or tightly controlled environments. You install it without a server or an account, and you activate it by loading a `.dat` license file at first launch.
 
 ## Requirements and limits
 

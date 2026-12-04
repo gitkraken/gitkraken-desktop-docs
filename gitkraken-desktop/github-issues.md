@@ -1,6 +1,8 @@
 ---
 title: GitKraken Desktop + GitHub Issues Integration
-description: Learn how to connect GitKraken Desktop with GitHub Issues to manage, filter, preview, and create issues directly from your Git workflow.
+description: "GitHub Issues in GitKraken Desktop uses your GitHub connection to preview, create, edit, and filter GitHub.com issues and to create branches from them."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "GitHub Issues in GitKraken Desktop uses your GitHub connection to preview, create, edit, and filter GitHub.com issues and to create branches from them."
 product: GitKraken Desktop
 feature: GitHub Issues Integration
 content_type: how-to
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "brand-github"
     card_color: "green"
     card_description: "Preview, filter and create GitHub issues"
+    rank_math_description: "GitHub Issues in GitKraken Desktop uses your GitHub connection to preview, create, edit, and filter GitHub.com issues and to create branches from them."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to connect GitKraken Desktop to GitHub Issues so you can preview, create, edit, filter, and branch from issues alongside your repository work. GitHub Issues uses the same GitHub integration connection, and Community users are limited to public repositories.
+Your GitHub.com issues appear in the GitKraken Desktop Left Panel, where you can preview, create, edit, and filter them and create a branch from any issue. GitHub Issues uses the same GitHub integration connection, and Community users are limited to public repositories.
 
 > **Note:** The GitHub Issues integration is limited to public repositories for Community users. To use all features, upgrade to a <a href="https://gitkraken.com/pricing?source=help_center&product=gitkraken">paid GitKraken license</a>.
 

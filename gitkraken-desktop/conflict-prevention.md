@@ -1,6 +1,8 @@
 ---
 title: Conflict Prevention in GitKraken Desktop
-description: Discover how GitKraken Desktop prevents merge conflicts by alerting users to overlapping changes, target branch issues, and Org Member edits.
+description: "Conflict Prevention in GitKraken Desktop warns you when your changes overlap with an Org Member's work or your target branch, before you merge."
+post_date: "2025-03-07 20:55:08"
+post_excerpt: "Conflict Prevention in GitKraken Desktop warns you when your changes overlap with an Org Member's work or your target branch, before you merge."
 product: GitKraken Desktop
 feature: Conflict Prevention
 content_type: overview
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "shield-check"
     card_color: "amber"
     card_description: "Spot overlapping changes before they conflict"
+    rank_math_description: "Conflict Prevention in GitKraken Desktop warns you when your changes overlap with an Org Member's work or your target branch, before you merge."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to detect likely merge conflicts in GitKraken Desktop before they reach the merge step. Conflict Prevention alerts you when your work overlaps with Org Members or a target branch, shows what changed, and provides early actions such as pushing, rebasing, merging, or sharing a Cloud Patch.
+Conflict Prevention in GitKraken Desktop detects likely merge conflicts before they reach the merge step. It alerts you when your work overlaps with Org Members or a target branch, shows what changed, and provides early actions such as pushing, rebasing, merging, or sharing a Cloud Patch.
 
 ## Requirements and limits
 

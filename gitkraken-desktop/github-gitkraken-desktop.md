@@ -1,6 +1,8 @@
 ---
 title: GitHub Integration with GitKraken Desktop
-description: Learn how to connect GitKraken Desktop with GitHub to sign in, clone repos, create pull requests, manage SSH keys, and use OAuth features.
+description: "The GitHub integration in GitKraken Desktop covers sign-in, cloning, SSH keys, and pull requests on GitHub.com, plus Pull Request View and multiple accounts."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "The GitHub integration in GitKraken Desktop covers sign-in, cloning, SSH keys, and pull requests on GitHub.com, plus Pull Request View and multiple accounts."
 product: GitKraken Desktop
 feature: GitHub Integration
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "brand-github"
     card_color: "blue"
     card_description: "Sign in, clone and create pull requests with GitHub.com"
+    rank_math_description: "The GitHub integration in GitKraken Desktop covers sign-in, cloning, SSH keys, and pull requests on GitHub.com, plus Pull Request View and multiple accounts."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to connect GitKraken Desktop to GitHub for sign-in, repository access, SSH setup, pull request work, and account management on GitHub.com. If repositories or remotes are missing after you connect, see [How to fix missing repositories or remotes](#how-to-fix-missing-repositories-or-remotes).
+Sign in to GitKraken Desktop with your GitHub account, then use the GitHub.com connection to clone your repositories, add SSH keys to GitHub, and create and merge pull requests. If repositories or remotes are missing after you connect, see [How to fix missing repositories or remotes](#how-to-fix-missing-repositories-or-remotes).
 
 ## Requirements and limits
 

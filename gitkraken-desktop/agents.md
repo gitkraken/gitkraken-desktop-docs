@@ -1,6 +1,8 @@
 ---
 title: Coding Agents in GitKraken Desktop
 description: Run Claude Code, Codex CLI, and other coding agents in parallel worktrees with GitKraken Desktop's Agents view, and approve their permission requests.
+post_date: "2026-04-10 20:05:17"
+post_excerpt: "Run Claude Code, Codex CLI, and other coding agents in parallel worktrees with GitKraken Desktop's Agents view, and approve their permission requests."
 product: GitKraken Desktop
 feature: Agents
 content_type: how-to
@@ -25,13 +27,14 @@ custom_fields:
     card_icon: "robot"
     card_color: "purple"
     card_description: "Run Claude Code, Codex CLI and other agents in the Agents view"
+    rank_math_description: "Run Claude Code, Codex CLI, and other coding agents in parallel worktrees with GitKraken Desktop's Agents view, and approve their permission requests."
 ---
 <kbd>Last updated: November 2026</kbd>
 
 In GitKraken Desktop, each coding agent session runs on its own branch in its own Git worktree. The agent's changes stay separate from yours and show up in the Commit Graph like any other branch, where you can review them and undo them.
 
 <div style="display:flex; flex-direction:row-reverse; flex-wrap:wrap; align-items:center; gap:8px 32px; margin-bottom:24px;">
-  <p style="flex:1 1 300px; margin:0;">Use this page to run external coding agent CLIs, such as Claude Code, Codex CLI, Copilot CLI, Cursor CLI, Gemini CLI, or OpenCode, from inside GitKraken Desktop, and to create, monitor, and manage their sessions in the <strong>Agents view</strong>.</p>
+  <p style="flex:1 1 300px; margin:0;">Run external coding agent CLIs, such as Claude Code, Codex CLI, Copilot CLI, Cursor CLI, Gemini CLI, or OpenCode, from inside GitKraken Desktop, and create, monitor, and manage their sessions in the <strong>Agents view</strong>.</p>
   <img src="/wp-content/uploads/GitKraken_Keif_agents.png" alt="" width="794" height="803" loading="lazy" style="flex:0 0 auto; max-height:200px; width:auto; height:auto; max-width:100%; margin:0 auto;">
 </div>
 
@@ -42,7 +45,7 @@ In GitKraken Desktop, each coding agent session runs on its own branch in its ow
   <figcaption style="text-align: center; color: #888">GitKraken Desktop with the Agents view open in the Left Panel, showing worktree cards next to the Commit Graph and a terminal running Claude Code.</figcaption>
 </figure>
 
-A **coding agent** is an external CLI that can work on code in a terminal session. In GitKraken Desktop, each **agent session** runs that CLI in its own [**worktree**](/gitkraken-desktop/worktrees/). The **Agents view** shows those worktrees as agent-focused cards so you can start parallel work, monitor progress, and switch back when an agent needs attention.
+A **coding agent** is an external CLI that can work on code in a terminal session. In GitKraken Desktop, each **agent session** runs that CLI in its own [**worktree**](/gitkraken-desktop/worktrees/). The **Agents view** (called Agent Sessions View in earlier versions) shows those worktrees as agent-focused cards so you can start parallel work, monitor progress, and switch back when an agent needs attention.
 
 GitKraken Desktop explicitly integrates with a set of supported coding agent CLIs. You can also run other coding agents manually in the embedded terminal, even if they do not appear in the coding agent configuration.
 

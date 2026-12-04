@@ -1,6 +1,8 @@
 ---
 title: Git Hooks in GitKraken Desktop
-description: Learn how to create, configure, and manage Git hooks in GitKraken Desktop. Supports custom hook paths, error handling, and pre-push validations.
+description: "GitKraken Desktop runs your Git hooks on commit, push, merge, and rebase, with a custom hooks path per repository and an option to skip hooks for one commit."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "GitKraken Desktop runs your Git hooks on commit, push, merge, and rebase, with a custom hooks path per repository and an option to skip hooks for one commit."
 product: GitKraken Desktop
 feature: Git Hooks
 content_type: how-to
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "code"
     card_color: "amber"
     card_description: "Run Git hooks from GitKraken Desktop actions"
+    rank_math_description: "GitKraken Desktop runs your Git hooks on commit, push, merge, and rebase, with a custom hooks path per repository and an option to skip hooks for one commit."
 ---
 
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to create, configure, and troubleshoot Git hooks in GitKraken Desktop for commit, push, merge, and rebase workflows. It explains where hooks live, how custom hook paths work, which hook types GitKraken triggers, and how to bypass hooks intentionally when a commit should skip automation.
+Git hooks in your repository run when you commit, push, merge, or rebase in GitKraken Desktop, and any hook that exits with a non-zero code blocks the action. Hooks live in `.git/hooks` by default, and you can set a custom hooks folder per repository in <kbd>Preferences > Git Hooks</kbd>.
 
 ## Requirements and limits
 

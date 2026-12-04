@@ -1,6 +1,8 @@
 ---
 title: Push, Pull, and Fetch in GitKraken Desktop
-description: Learn how to push, pull, and fetch changes with GitKraken Desktop. Understand upstream branches, default pull behavior, and drag-and-drop actions.
+description: "Sync branches with a remote in GitKraken Desktop by pushing, pulling, and fetching, and set upstream branches and a default pull behavior."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Sync branches with a remote in GitKraken Desktop by pushing, pulling, and fetching, and set upstream branches and a default pull behavior."
 product: GitKraken Desktop
 feature: Push Pull Fetch
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "arrows-up-down"
     card_color: "amber"
     card_description: "Push, pull and fetch, with upstream branches"
+    rank_math_description: "Sync branches with a remote in GitKraken Desktop by pushing, pulling, and fetching, and set upstream branches and a default pull behavior."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to push, pull, fetch, add remotes, and set upstream branches in GitKraken Desktop when you need to synchronize local branches with a remote. It also explains the available pull behaviors, drag-and-drop shortcuts, and when GitKraken prompts you for remote creation or force-push decisions.
+Push, pull, and fetch in GitKraken Desktop sync your local branches with a remote. You can also add remotes, set upstream branches, choose a default pull behavior, and push by dragging a branch onto a remote branch.
 
 ## Requirements and limits
 
@@ -133,7 +136,7 @@ Fetching retrieves updates from remotes but doesn’t change your working direct
 </figure>
 
 ### What Fetch All does
-Shows how far ahead/behind your branches are compared to the remote.
+Fetch All shows how far ahead/behind your branches are compared to the remote.
 
 <figure>
   <img src="/wp-content/uploads/branch-behind-2025@2x.png" 
@@ -151,7 +154,7 @@ Fetching runs automatically every minute. Adjust the interval in <kbd>Preference
 Pulling performs a fetch and then updates your local branch.
 
 ### How pull with fast-forward if possible works
-Fast-forwards your branch if there are no conflicting commits; otherwise, merges.
+**Pull (fast-forward if possible)** fast-forwards your branch if there are no conflicting commits; otherwise, it merges.
 
 <figure>
   <img src='/wp-content/uploads/pull-ff-ex-2025@2x.png' 
@@ -161,10 +164,10 @@ Fast-forwards your branch if there are no conflicting commits; otherwise, merges
 </figure>
 
 ### How pull with fast-forward only works
-Attempts to fast-forward. If not possible, no action is taken.
+**Pull (fast-forward only)** attempts to fast-forward. If not possible, no action is taken.
 
 ### How pull with rebase works
-Temporarily stashes your commits, pulls from remote, and replays your changes on top.
+**Pull (rebase)** temporarily stashes your commits, pulls from remote, and replays your changes on top.
 
 <figure>
   <img src='/wp-content/uploads/pull-rebase-2025@2x.png' 

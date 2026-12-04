@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop Preferences | Customize Settings & Workflow
+title: GitKraken Desktop Preferences
 description: Find where each GitKraken Desktop setting lives in Preferences, including themes, integrations, profiles, commit signing, notifications, and terminal settings.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Find where each GitKraken Desktop setting lives in Preferences, including themes, integrations, profiles, commit signing, notifications, and terminal settings."
 product: GitKraken Desktop
 feature: Preferences
 content_type: reference
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "settings"
     card_color: "purple"
     card_description: "Where each setting lives in Preferences"
+    rank_math_description: "Find where each GitKraken Desktop setting lives in Preferences, including themes, integrations, profiles, commit signing, notifications, and terminal settings."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to find where a setting lives in GitKraken Desktop Preferences and what each Preferences section controls, before you change your workflow or environment.
+Preferences in GitKraken Desktop hold app-wide, profile-specific, and repository-specific settings, grouped into sections such as General and UI Customization. Open them from the gear icon in the top-right corner.
 
 ## Requirements and limits
 
@@ -219,7 +222,7 @@ The self-hosted and standalone versions of GitKraken Desktop do not show the Exp
 
 ## How repo-specific preferences work
 
-These settings apply only to the open repository, so you can configure each repository differently:
+Repo-specific preferences apply only to the open repository, so you can configure each repository differently:
 
 - [Encoding](/gitkraken-desktop/editing-files/#how-file-encoding-works)
 - [Gitflow](/gitkraken-desktop/git-flow/)

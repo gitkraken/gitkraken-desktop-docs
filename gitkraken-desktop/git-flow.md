@@ -1,6 +1,8 @@
 ---
 title: Gitflow in GitKraken Desktop
-description: Learn how to use Gitflow in GitKraken Desktop to manage features, releases, and hotfixes with organized branching workflows.
+description: "Initialize Gitflow in GitKraken Desktop, then start and finish feature, release, and hotfix branches, with tags created for releases and hotfixes."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Initialize Gitflow in GitKraken Desktop, then start and finish feature, release, and hotfix branches, with tags created for releases and hotfixes."
 product: GitKraken Desktop
 feature: Gitflow
 content_type: how-to
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "git-merge"
     card_color: "amber"
     card_description: "Feature, release and hotfix branches with Gitflow"
+    rank_math_description: "Initialize Gitflow in GitKraken Desktop, then start and finish feature, release, and hotfix branches, with tags created for releases and hotfixes."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to configure and run Gitflow in GitKraken Desktop when your team organizes work into feature, release, and hotfix branches.
+Gitflow in GitKraken Desktop organizes work into feature, release, and hotfix branches. Initialize it in <kbd>Preferences > Gitflow</kbd>, then start and finish Gitflow branches from the **GITFLOW** section of the Left Panel.
 
 ## Requirements and limits
 

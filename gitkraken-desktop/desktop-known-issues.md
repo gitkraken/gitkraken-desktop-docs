@@ -1,6 +1,8 @@
 ---
 title: "Known Issues in GitKraken Desktop"
-description: "Pages for troubleshooting GitKraken Desktop: error logs, performance fixes, and common issues."
+description: "When something breaks in GitKraken Desktop, check the error logs, try the performance fixes, or look up the fix for a common issue."
+post_date: "2026-11-11 04:13:05"
+post_excerpt: "When something breaks in GitKraken Desktop, check the error logs, try the performance fixes, or look up the fix for a common issue."
 product: GitKraken Desktop
 feature: Known Issues
 content_type: overview
@@ -29,6 +31,7 @@ custom_fields:
     card_icon: "alert-triangle"
     card_color: "red"
     card_description: "Error logs, performance fixes and common issues"
+    rank_math_description: "When something breaks in GitKraken Desktop, check the error logs, try the performance fixes, or look up the fix for a common issue."
 ---
 
 <kbd>Last updated: November 2026</kbd>

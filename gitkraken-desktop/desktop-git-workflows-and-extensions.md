@@ -1,6 +1,8 @@
 ---
 title: "Git Workflows and Extensions in GitKraken Desktop"
-description: "Pages for using Gitflow, Git LFS, commit signing, and GitHub Actions workflows with GitKraken Desktop."
+description: "GitKraken Desktop works with Gitflow, Git LFS, commit signing, and GitHub Actions workflows in your repositories."
+post_date: "2026-11-11 04:13:05"
+post_excerpt: "GitKraken Desktop works with Gitflow, Git LFS, commit signing, and GitHub Actions workflows in your repositories."
 product: GitKraken Desktop
 feature: Git Workflows and Extensions
 content_type: overview
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "git-merge"
     card_color: "amber"
     card_description: "Gitflow, Git LFS, commit signing and GitHub Actions"
+    rank_math_description: "GitKraken Desktop works with Gitflow, Git LFS, commit signing, and GitHub Actions workflows in your repositories."
 ---
 
 <kbd>Last updated: November 2026</kbd>

@@ -1,6 +1,8 @@
 ---
 title: Set Up GitKraken Self-Hosted Server (On-Premise)
-description: Learn how to install and configure GitKraken On-Premise Self-Hosted Server, including system requirements, supported OS versions, and benefits for secure environments.
+description: "Check which GitKraken Desktop features, integrations, and AI options work in GitKraken On-Premise Self-Hosted Server, and the Linux server it needs."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Check which GitKraken Desktop features, integrations, and AI options work in GitKraken On-Premise Self-Hosted Server, and the Linux server it needs."
 product: GitKraken Self-Hosted
 feature: Self-Hosted Server Setup
 content_type: overview
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "server"
     card_color: "purple"
     card_description: "What Self-Hosted Server is and what it supports"
+    rank_math_description: "Check which GitKraken Desktop features, integrations, and AI options work in GitKraken On-Premise Self-Hosted Server, and the Linux server it needs."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to understand what GitKraken On-Premise Self-Hosted Server is, when to choose it, and what infrastructure it requires before installation.
+GitKraken On-Premise Self-Hosted Server is a version of GitKraken Desktop that operates entirely within your internal network, with a central server that handles authentication and license management. The server runs in Docker containers on a lightweight Linux server or virtual machine.
 
 ## Requirements and limits
 

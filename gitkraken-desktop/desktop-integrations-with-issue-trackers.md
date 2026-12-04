@@ -1,6 +1,8 @@
 ---
 title: "Issue Tracker Integrations in GitKraken Desktop"
-description: "Pages for working with Jira, GitHub, GitLab, and Trello issues in GitKraken Desktop."
+description: "Preview, filter, create, and branch from Jira, GitHub, GitLab, and Trello issues in GitKraken Desktop."
+post_date: "2026-11-11 04:13:05"
+post_excerpt: "Preview, filter, create, and branch from Jira, GitHub, GitLab, and Trello issues in GitKraken Desktop."
 product: GitKraken Desktop
 feature: Integrations with Issue Trackers
 content_type: overview
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "ticket"
     card_color: "green"
     card_description: "Jira, GitHub, GitLab and Trello issues in GitKraken Desktop"
+    rank_math_description: "Preview, filter, create, and branch from Jira, GitHub, GitLab, and Trello issues in GitKraken Desktop."
 ---
 
 <kbd>Last updated: November 2026</kbd>

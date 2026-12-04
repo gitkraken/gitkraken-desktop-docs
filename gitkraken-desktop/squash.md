@@ -1,6 +1,8 @@
 ---
 title: Squash Git Commits in GitKraken Desktop
-description: Learn how to squash commits to combine multiple changes into one using GitKraken Desktop. Clean up Git history before pushing or finalizing branches.
+description: "Squash two or more consecutive commits into one in GitKraken Desktop, edit the combined message, and force push if the original commits were already pushed."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Squash two or more consecutive commits into one in GitKraken Desktop, edit the combined message, and force push if the original commits were already pushed."
 product: GitKraken Desktop
 feature: Squash Commits
 content_type: how-to
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "stack-2"
     card_color: "green"
     card_description: "Combine several commits into one"
+    rank_math_description: "Squash two or more consecutive commits into one in GitKraken Desktop, edit the combined message, and force push if the original commits were already pushed."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to squash multiple commits into one in GitKraken Desktop when you want a cleaner branch history before sharing or merging work. It covers the selection requirements for squash, what happens to the resulting commit message, and why force push may be required if the original commits were already pushed.
+Squash in GitKraken Desktop combines two or more consecutive commits into one, for a cleaner branch history before you share or merge your work. You then edit the combined commit message in the Commit Panel, and if the original commits were already pushed, updating the remote usually requires a force push.
 
 ## Requirements and limits
 
