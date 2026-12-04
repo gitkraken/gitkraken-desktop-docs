@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop Tips | Productivity Shortcuts & Power Features
+title: GitKraken Desktop Tips
 description: GitKraken Desktop tips for Profiles, the Command Palette, keyboard shortcuts, coding agents, cherry pick, integrations, and the Commit Graph.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "GitKraken Desktop tips for Profiles, the Command Palette, keyboard shortcuts, coding agents, cherry pick, integrations, and the Commit Graph."
 product: GitKraken Desktop
 feature: Tips and Power Features
 content_type: overview
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "bulb"
     card_color: "purple"
     card_description: "Shortcuts and power features worth knowing"
+    rank_math_description: "GitKraken Desktop tips for Profiles, the Command Palette, keyboard shortcuts, coding agents, cherry pick, integrations, and the Commit Graph."
 ---
 <kbd>Last updated: December 2026</kbd>
 

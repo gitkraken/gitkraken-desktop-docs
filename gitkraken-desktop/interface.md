@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop Interface Guide | Toolbar, Panels, and Graph
-description: Learn the GitKraken Desktop interface, including the toolbar, Left Panel, Commit Panel, and Commit Graph, where your work and coding agent work appear together.
+title: GitKraken Desktop Interface Guide
+description: "Find your way around the GitKraken Desktop toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and repository tabs."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Find your way around the GitKraken Desktop toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and repository tabs."
 product: GitKraken Desktop
 feature: Interface
 content_type: overview
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "layout-dashboard"
     card_color: "purple"
     card_description: "Toolbar, Left Panel, Commit Graph and Commit Panel"
+    rank_math_description: "Find your way around the GitKraken Desktop toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and repository tabs."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to find your way around the main areas of the GitKraken Desktop interface: the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Each area links to a task guide when you need the full steps.
+The main areas of the GitKraken Desktop interface are the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Most of these controls appear only when a repository is open.
 
 ## Requirements and limits
 
@@ -130,7 +133,7 @@ The Left Panel shows repository references, such as local branches, remotes, and
 
 To switch the Left Panel mode, use the `List | Agents` segmented control at the top of the panel:
 
-* Click **List** for the traditional reference-based view described below.
+* Click **List** for the traditional reference-based view.
 * Click **Agents** to open the **Agents view**, which organizes the same worktrees around coding agent sessions, status, and quick actions. See [Coding Agents in GitKraken Desktop](/gitkraken-desktop/agents/) for agent session setup and workflows.
 
 To hide the segmented control, go to <kbd>Preferences > UI Customization</kbd>. For general worktree management, see [Manage Git Worktrees in GitKraken Desktop](/gitkraken-desktop/worktrees/).

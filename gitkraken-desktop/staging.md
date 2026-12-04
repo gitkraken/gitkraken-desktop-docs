@@ -1,6 +1,8 @@
 ---
 title: Stage, Unstage, and Ignore Files in GitKraken Desktop
-description: Learn how to stage, unstage, discard changes, and manage .gitignore rules when committing in GitKraken Desktop. Includes line-by-line diff staging.
+description: "In GitKraken Desktop, stage or unstage whole files or single lines, discard changes, and add ignore rules to the root-level .gitignore file."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "In GitKraken Desktop, stage or unstage whole files or single lines, discard changes, and add ignore rules to the root-level .gitignore file."
 product: GitKraken Desktop
 feature: Staging
 content_type: how-to
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "list-check"
     card_color: "green"
     card_description: "Stage, unstage, discard and ignore changes"
+    rank_math_description: "In GitKraken Desktop, stage or unstage whole files or single lines, discard changes, and add ignore rules to the root-level .gitignore file."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to stage, unstage, discard, and ignore files in GitKraken Desktop from the Commit Panel and diff view.
+Stage, unstage, discard, and ignore files in GitKraken Desktop from the Commit Panel, and work with single lines or hunks in the diff view. Select the `//WIP` node in the Commit Graph to open the Commit Panel with your uncommitted changes.
 
 ## Requirements and limits
 

@@ -1,6 +1,8 @@
 ---
 title: Install GitKraken Self-Hosted Server with Docker
-description: Step-by-step guide to installing GitKraken Self-Hosted Server on CentOS, Ubuntu, or RHEL7 using Docker and Docker Compose.
+description: "Install GitKraken Self-Hosted Server with Docker and Docker Compose on CentOS, Ubuntu, or RHEL7, including servers without internet access."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Install GitKraken Self-Hosted Server with Docker and Docker Compose on CentOS, Ubuntu, or RHEL7, including servers without internet access."
 product: GitKraken Self-Hosted
 feature: Self-Hosted Installation
 content_type: how-to
@@ -26,10 +28,11 @@ custom_fields:
     card_icon: "download"
     card_color: "purple"
     card_description: "Install Self-Hosted Server with Docker"
+    rank_math_description: "Install GitKraken Self-Hosted Server with Docker and Docker Compose on CentOS, Ubuntu, or RHEL7, including servers without internet access."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to install GitKraken Self-Hosted Server on a Linux host with Docker and Docker Compose. It covers the initial server setup flow, offline installation notes, and platform-specific Docker installation steps for CentOS, Ubuntu, and RHEL7 before you bring the GitKraken services online.
+GitKraken Self-Hosted Server runs on a Linux host with Docker and Docker Compose. You install Docker CE on CentOS, Ubuntu, or RHEL7, with or without internet access, then load the GitKraken Self-Hosted images and start the server.
 
 ## Requirements and limits
 

@@ -1,6 +1,8 @@
 ---
 title: "Working With Files in GitKraken Desktop"
 description: "Pages for adding, editing, and deleting files, viewing diffs, history, and blame, and committing or cherry picking changes in GitKraken Desktop."
+post_date: "2026-11-11 04:13:05"
+post_excerpt: "Pages for adding, editing, and deleting files, viewing diffs, history, and blame, and committing or cherry picking changes in GitKraken Desktop."
 product: GitKraken Desktop
 feature: Working With Files
 content_type: overview
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "files"
     card_color: "blue"
     card_description: "Add, edit and delete files, view diffs and blame, commit and cherry pick"
+    rank_math_description: "Pages for adding, editing, and deleting files, viewing diffs, history, and blame, and committing or cherry picking changes in GitKraken Desktop."
 ---
 
 <kbd>Last updated: November 2026</kbd>

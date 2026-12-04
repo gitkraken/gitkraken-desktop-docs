@@ -1,6 +1,8 @@
 ---
 title: Clean Up AI Coding Agent Worktrees and Branches in GitKraken Desktop
 description: See every worktree your coding agents left behind in one place in GitKraken Desktop, check which ones are merged, and remove or prune them safely.
+post_date: "2026-11-02 14:52:18"
+post_excerpt: "See every worktree your coding agents left behind in one place in GitKraken Desktop, check which ones are merged, and remove or prune them safely."
 product: GitKraken Desktop
 feature: Clean Up Agent Worktrees
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "trash"
     card_color: "purple"
     card_description: "Find, check and remove worktrees agents left behind"
+    rank_math_description: "See every worktree your coding agents left behind in one place in GitKraken Desktop, check which ones are merged, and remove or prune them safely."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-GitKraken Desktop shows all of a repository's worktrees in one place, including the ones your coding agents created, and lets you remove them with or without their branches. Use this page to find stale agent worktrees and orphaned branches, check whether their work was merged, and clean them up without losing work you meant to keep.
+GitKraken Desktop shows all of a repository's worktrees in one place, including the ones your coding agents created, and lets you remove them with or without their branches. Before you remove a stale agent worktree or an orphaned branch, check whether its work was merged so you do not lose work you meant to keep.
 
 ## Requirements and limits
 

@@ -1,6 +1,8 @@
 ---
-title: GitKraken Launchpad Overview
-description: Learn how to track pull requests, issues, and WIPs using GitKraken Launchpad, including Personal and Team Views, integrations, filters, and saved views.
+title: GitKraken Launchpad in GitKraken Desktop
+description: "GitKraken Launchpad in GitKraken Desktop tracks your pull requests, issues, and WIPs, with Personal and Team Views, pinned and snoozed items, and saved views."
+post_date: "2024-02-13 17:55:04"
+post_excerpt: "GitKraken Launchpad in GitKraken Desktop tracks your pull requests, issues, and WIPs, with Personal and Team Views, pinned and snoozed items, and saved views."
 product: GitKraken Launchpad
 feature: Launchpad
 content_type: overview
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 90
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "GitKraken Launchpad in GitKraken Desktop tracks your pull requests, issues, and WIPs, with Personal and Team Views, pinned and snoozed items, and saved views."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use GitKraken Launchpad to monitor pull requests, issues, and works in progress (WIPs) across a selected Workspace or team. Use this page to open Launchpad, connect integrations, switch between Personal and Team Views, save filtered views, and check which features differ between Cloud and On-Premise environments.
+Use GitKraken Launchpad to monitor pull requests, issues, and works in progress (WIPs) across a selected Workspace or team. Launchpad opens from the **Launchpad** tab in the top-left corner of GitKraken Desktop and shows items from the integrations you connect in <kbd>Preferences > Integrations</kbd>.
 
 <figure>
   <img src="/wp-content/uploads/launchpad-highlight-2025@2x.png"

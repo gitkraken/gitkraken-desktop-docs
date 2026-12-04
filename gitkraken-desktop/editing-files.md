@@ -1,6 +1,8 @@
 ---
 title: Edit and Save Files in GitKraken Desktop
-description: Learn how to open, edit, save, discard, and stage file changes using GitKraken Desktop’s built-in code editor. Includes shortcuts and encoding options.
+description: "The built-in editor in GitKraken Desktop is where you edit, save, discard, and stage file changes, preview Markdown, and choose a file's encoding."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "The built-in editor in GitKraken Desktop is where you edit, save, discard, and stage file changes, preview Markdown, and choose a file's encoding."
 product: GitKraken Desktop
 feature: File Editing
 content_type: how-to
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "edit"
     card_color: "blue"
     card_description: "Edit, save and stage files in the built-in editor"
+    rank_math_description: "The built-in editor in GitKraken Desktop is where you edit, save, discard, and stage file changes, preview Markdown, and choose a file's encoding."
 ---
 
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to open, edit, save, discard, stage, and preview files in GitKraken Desktop’s built-in editor. It covers the different ways to enter edit mode, what the editor indicators mean, how save-and-stage behaves, and how to review or override file encoding when UTF-8 is not enough.
+GitKraken Desktop has a built-in editor where you open, edit, save, discard, and stage files, and preview Markdown files as you edit them. The editor expects UTF-8 encoding, and you can pick another encoding from the editor dropdown or <kbd>Preferences > Encoding</kbd>, though GitKraken Desktop does not convert a file's encoding when you save.
 
 ## Requirements and limits
 

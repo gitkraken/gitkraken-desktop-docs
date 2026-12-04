@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop Integrations | Connect Git & Issue Trackers
-description: Learn how to integrate GitKraken Desktop with GitHub, GitLab, Bitbucket, Jira, Trello, and other tools to streamline repo access and issue tracking.
+title: GitKraken Desktop Integrations
+description: "Connect GitKraken Desktop to GitHub, GitLab, Bitbucket, Azure DevOps, Jira, and Trello, including self-hosted servers, and see which plan each one needs."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Connect GitKraken Desktop to GitHub, GitLab, Bitbucket, Azure DevOps, Jira, and Trello, including self-hosted servers, and see which plan each one needs."
 product: GitKraken Desktop
 feature: Integrations
 content_type: overview
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "plug"
     card_color: "purple"
     card_description: "Connect Git hosts and issue trackers"
+    rank_math_description: "Connect GitKraken Desktop to GitHub, GitLab, Bitbucket, Azure DevOps, Jira, and Trello, including self-hosted servers, and see which plan each one needs."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Integrations connect GitKraken Desktop to Git hosting services and issue trackers so you can clone repositories, manage remotes, review pull requests, and work with issues from one interface. Use this page to find the right integration for GitHub, GitLab, Bitbucket, Azure DevOps, Jira, Trello, and self-hosted services.
+Integrations connect GitKraken Desktop to Git hosting services and issue trackers so you can clone repositories, manage remotes, review pull requests, and work with issues from one interface. GitKraken Desktop has integrations for GitHub, GitLab, Bitbucket, Azure DevOps, Jira, Trello, and self-hosted services.
 
 To set up external coding agent CLIs such as Claude Code, Codex CLI, Copilot CLI, Gemini CLI, and OpenCode, see [Coding Agents in GitKraken Desktop](/gitkraken-desktop/agents/).
 

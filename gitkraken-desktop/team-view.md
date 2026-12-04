@@ -1,6 +1,8 @@
 ---
 title: Team View in GitKraken Desktop
-description: Learn how to use Team View in GitKraken Desktop to see branch activity, detect conflicts, and manage team visibility settings.
+description: "See which branch each teammate has checked out and which files they are changing with Team View in GitKraken Desktop, plus a warning where your edits overlap."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "See which branch each teammate has checked out and which files they are changing with Team View in GitKraken Desktop, plus a warning where your edits overlap."
 product: GitKraken Desktop
 feature: Team View
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "users-group"
     card_color: "amber"
     card_description: "See what teammates are working on and spot conflicts"
+    rank_math_description: "See which branch each teammate has checked out and which files they are changing with Team View in GitKraken Desktop, plus a warning where your edits overlap."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to monitor what teammates are currently working on in GitKraken Desktop so you can spot overlapping edits and potential conflicts earlier. Team View shows each teammate’s checked-out branch, local file changes, and activity status, and it is available on Advanced subscription tiers or higher.
+Team View in GitKraken Desktop shows each teammate’s checked-out branch, local file changes, and activity status, so you can spot overlapping edits and potential conflicts earlier.
 
 > **Note:** Team View is only available for Advanced subscription tiers or higher. See the <a href="/gitkraken-desktop/teams/">Teams</a> page for more information on managing teams.
 

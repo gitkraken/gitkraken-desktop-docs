@@ -1,6 +1,8 @@
 ---
 title: Bitbucket Data Center Integration with GitKraken Desktop
 description: Connect GitKraken Desktop to your Bitbucket Data Center server for repository access, SSH authentication, cloning, and pull request workflows.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Connect GitKraken Desktop to your Bitbucket Data Center server for repository access, SSH authentication, cloning, and pull request workflows."
 product: GitKraken Desktop
 feature: Bitbucket Data Center Integration
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "brand-bitbucket"
     card_color: "blue"
     card_description: "Connect Bitbucket Data Center with a personal access token"
+    rank_math_description: "Connect GitKraken Desktop to your Bitbucket Data Center server for repository access, SSH authentication, cloning, and pull request workflows."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to connect GitKraken Desktop to Bitbucket Data Center in a self-hosted environment so you can authenticate with a personal access token, configure SSH, clone repositories, and work with pull requests. This integration requires an Advanced subscription tier or higher.
+If your repositories live on a self-hosted Bitbucket Data Center server, connect GitKraken Desktop to it with a personal access token to clone from your repository list, add remotes, set up SSH, and create and view pull requests. This integration requires an Advanced subscription tier or higher.
 
 ## Requirements and limits
 

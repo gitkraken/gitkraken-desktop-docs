@@ -1,6 +1,8 @@
 ---
 title: View Diffs, File History, and Blame in GitKraken Desktop
 description: View diffs, file history, and blame in GitKraken Desktop to see what changed, including changes from coding agents, and set up external diff tools and patches.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "View diffs, file history, and blame in GitKraken Desktop to see what changed, including changes from coding agents, and set up external diff tools and patches."
 product: GitKraken Desktop
 feature: Diff Viewer
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "file-diff"
     card_color: "blue"
     card_description: "Diffs, file history, blame and external diff tools"
+    rank_math_description: "View diffs, file history, and blame in GitKraken Desktop to see what changed, including changes from coding agents, and set up external diff tools and patches."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to compare uncommitted changes, inspect commit diffs, switch between diff views, review file history or blame, set up an external diff tool, and create or apply patches in GitKraken Desktop.
+The diff viewer in GitKraken Desktop shows what changed in your uncommitted files, in a single commit, or between 2 commits, and opens a file's history or blame. You can also switch between Hunk, Inline, and Split views, set up an external diff tool, and create or apply patches.
 
 ## Key constraints
 

@@ -1,6 +1,8 @@
 ---
 title: Manage Git Worktrees in GitKraken Desktop
 description: Create, switch, and manage Git worktrees in GitKraken Desktop to work on several branches in parallel, including branches where coding agents run.
+post_date: "2024-11-12 18:23:04"
+post_excerpt: "Create, switch, and manage Git worktrees in GitKraken Desktop to work on several branches in parallel, including branches where coding agents run."
 product: GitKraken Desktop
 feature: Worktrees
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "git-branch"
     card_color: "amber"
     card_description: "Work on several branches at once in separate worktrees"
+    rank_math_description: "Create, switch, and manage Git worktrees in GitKraken Desktop to work on several branches in parallel, including branches where coding agents run."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to create, switch, lock, and remove Git worktrees in GitKraken Desktop when you need multiple branches checked out at the same time. Worktrees keep separate working directories while sharing the same repository history, which makes them useful for parallel feature work, testing, review workflows, and coding agent sessions.
+Git worktrees in GitKraken Desktop keep multiple branches checked out at the same time. You can create, switch, lock, and remove worktrees from the Left Panel. Worktrees keep separate working directories while sharing the same repository history, which makes them useful for parallel feature work, testing, review workflows, and coding agent sessions.
 
 If you use coding agents in GitKraken Desktop, the Agents view works with the same worktrees. See [Coding Agents in GitKraken Desktop](/gitkraken-desktop/agents/) for agent-specific setup, session management, and status details.
 

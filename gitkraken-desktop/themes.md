@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop Themes | Customize Light, Dark & Custom UI
-description: Learn how to switch between light and dark themes in GitKraken Desktop, sync with your system theme, and create custom themes using JSONC files.
+title: GitKraken Desktop Themes
+description: "GitKraken Desktop has built-in themes and can follow your system's light or dark setting, while custom JSONC themes are disabled as of version 11.8.0."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "GitKraken Desktop has built-in themes and can follow your system's light or dark setting, while custom JSONC themes are disabled as of version 11.8.0."
 product: GitKraken Desktop
 feature: Themes
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "palette"
     card_color: "purple"
     card_description: "Light and dark themes and system theme sync"
+    rank_math_description: "GitKraken Desktop has built-in themes and can follow your system's light or dark setting, while custom JSONC themes are disabled as of version 11.8.0."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to change the GitKraken Desktop theme, sync the app with your system theme, and understand the current status of custom theme support. It explains where theme controls live, how built-in themes work, and why custom themes are currently disabled as of version 11.8.0.
+Switch the GitKraken Desktop theme from <kbd>Preferences > UI Customization</kbd> or the Command Palette, or let the app follow your system’s light or dark setting. Custom themes are disabled as of GitKraken Desktop 11.8.0 while the UI is being modernized, and only built-in themes are available.
 
 ## Requirements and limits
 

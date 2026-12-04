@@ -1,6 +1,8 @@
 ---
 title: Bitbucket Integration with GitKraken Desktop
 description: Connect GitKraken Desktop with Bitbucket to clone repositories, manage pull requests, and configure SSH authentication.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Connect GitKraken Desktop with Bitbucket to clone repositories, manage pull requests, and configure SSH authentication."
 product: GitKraken Desktop
 feature: Bitbucket Integration
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "brand-bitbucket"
     card_color: "blue"
     card_description: "Clone repositories and manage pull requests on Bitbucket.org"
+    rank_math_description: "Connect GitKraken Desktop with Bitbucket to clone repositories, manage pull requests, and configure SSH authentication."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to connect GitKraken Desktop to Bitbucket.org for repository discovery, SSH setup, clone and remote workflows, and pull request activity.
+Bitbucket.org repositories and pull requests are available in GitKraken Desktop once you connect Bitbucket through your GitKraken account. You can then pick repositories from your Bitbucket list when you clone, see forks when you add remotes, set up SSH, and create and view pull requests.
 
 ## Requirements and limits
 

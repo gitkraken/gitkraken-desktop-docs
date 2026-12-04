@@ -1,6 +1,8 @@
 ---
 title: "Git Provider Integrations in GitKraken Desktop"
-description: "Pages for connecting GitKraken Desktop to GitHub, GitLab, Bitbucket, Azure DevOps, their self-hosted editions, and other Git hosts."
+description: "GitKraken Desktop connects to GitHub, GitLab, Bitbucket, Azure DevOps, their self-hosted editions, and any other Git host over HTTPS or SSH."
+post_date: "2026-11-11 04:13:05"
+post_excerpt: "GitKraken Desktop connects to GitHub, GitLab, Bitbucket, Azure DevOps, their self-hosted editions, and any other Git host over HTTPS or SSH."
 product: GitKraken Desktop
 feature: Integrations with Git Providers
 content_type: overview
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "plug-connected"
     card_color: "blue"
     card_description: "GitHub, GitLab, Bitbucket, Azure DevOps and other Git hosts"
+    rank_math_description: "GitKraken Desktop connects to GitHub, GitLab, Bitbucket, Azure DevOps, their self-hosted editions, and any other Git host over HTTPS or SSH."
 ---
 
 <kbd>Last updated: November 2026</kbd>

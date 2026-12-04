@@ -1,6 +1,8 @@
 ---
 title: "Working with Repositories in GitKraken Desktop"
 description: "Pages for cloning, branching, merging, rebasing, pushing, pull requests, worktrees, submodules, tags, and the terminal in GitKraken Desktop."
+post_date: "2026-11-11 04:13:05"
+post_excerpt: "Pages for cloning, branching, merging, rebasing, pushing, pull requests, worktrees, submodules, tags, and the terminal in GitKraken Desktop."
 product: GitKraken Desktop
 feature: Working with Repositories
 content_type: overview
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "git-branch"
     card_color: "amber"
     card_description: "Clone, branch, merge, push, pull requests, worktrees, submodules and more"
+    rank_math_description: "Pages for cloning, branching, merging, rebasing, pushing, pull requests, worktrees, submodules, tags, and the terminal in GitKraken Desktop."
 ---
 
 <kbd>Last updated: November 2026</kbd>

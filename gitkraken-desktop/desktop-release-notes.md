@@ -1,6 +1,8 @@
 ---
 title: "GitKraken Desktop Release Notes by Version"
 description: "Release notes for GitKraken Desktop: the current version and every earlier major version back to 8.x."
+post_date: "2026-11-11 04:13:05"
+post_excerpt: "Release notes for GitKraken Desktop: the current version and every earlier major version back to 8.x."
 product: GitKraken Desktop
 feature: Release Notes
 content_type: overview
@@ -26,6 +28,7 @@ custom_fields:
     card_icon: "tag"
     card_color: "green"
     card_description: "Current release notes and earlier versions back to 8.x"
+    rank_math_description: "Release notes for GitKraken Desktop: the current version and every earlier major version back to 8.x."
 ---
 
 <kbd>Last updated: November 2026</kbd>

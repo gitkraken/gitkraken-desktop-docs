@@ -1,6 +1,8 @@
 ---
 title: Review and Undo AI Coding Agent Changes in GitKraken Desktop
-description: See exactly what an AI coding agent changed in your Git repository and safely undo it in GitKraken Desktop with discard, reset, or revert.
+description: "See what an AI coding agent changed in your Git repository and undo it in GitKraken Desktop with discard, reset, or revert."
+post_date: "2026-11-02 14:52:18"
+post_excerpt: "See what an AI coding agent changed in your Git repository and undo it in GitKraken Desktop with discard, reset, or revert."
 product: GitKraken Desktop
 feature: Review and Undo Agent Changes
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "git-compare"
     card_color: "purple"
     card_description: "See what an agent changed and undo it"
+    rank_math_description: "See what an AI coding agent changed in your Git repository and undo it in GitKraken Desktop with discard, reset, or revert."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to see exactly what an AI coding agent changed in your repository and to undo those changes safely if something went wrong. It works with any agent that edits files in a Git repository. GitKraken Desktop reads the changes from Git, so it does not matter which agent made them.
+When an AI coding agent edits your repository, GitKraken Desktop shows what it changed and lets you discard, reset, or revert the work you do not want. GitKraken Desktop reads the changes from Git, so this works with any agent that edits files in a Git repository.
 
 ## Requirements and limits
 

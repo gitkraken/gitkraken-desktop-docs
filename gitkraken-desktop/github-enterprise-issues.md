@@ -1,6 +1,8 @@
 ---
 title: GitKraken Desktop + GitHub Enterprise Issues Integration
 description: Connect GitKraken Desktop with GitHub Enterprise Server to preview, filter, and create issues directly from your Git workflow.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Connect GitKraken Desktop with GitHub Enterprise Server to preview, filter, and create issues directly from your Git workflow."
 product: GitKraken Desktop
 feature: GitHub Enterprise Server Issues Integration
 content_type: how-to
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "brand-github"
     card_color: "green"
     card_description: "Issues from GitHub Enterprise Server"
+    rank_math_description: "Connect GitKraken Desktop with GitHub Enterprise Server to preview, filter, and create issues directly from your Git workflow."
 ---
 
 <kbd>Last updated: December 2026</kbd>
 
-This page explains how GitKraken Desktop connects to GitHub Enterprise Server Issues so you can preview, filter, and create issues alongside your repository work. Use it when you already work with GitHub Enterprise Server and want issue access inside GitKraken Desktop instead of switching to the web interface.
+After you connect GitKraken Desktop to GitHub Enterprise Server, the same connection lets you preview, filter, and create GitHub Enterprise Server issues alongside your repository work, without switching to the web interface. The issues integration requires GitHub Enterprise Server 2.20.24 or newer.
 
 > **Note:** The GitHub Enterprise Server Issues integration is view-only for Community users. To unlock full features, consider upgrading to a <a href="https://gitkraken.com/pricing?product=gitkraken&source=help_center">paid GitKraken license</a>.
 
@@ -54,7 +57,7 @@ This page explains how GitKraken Desktop connects to GitHub Enterprise Server Is
 
 The GitHub Enterprise Server integration and GitHub Enterprise Server Issues integration share the same connection.
 
-> **Note:** **Use GitHub Enterprise Server Issues in GitKraken Desktop when:** you want enterprise issue context beside your repository workflow after connecting the base integration. <strong>Don't use this page when:</strong> you still need to set up the underlying GitHub Enterprise Server authentication first.
+> **Note:** **Use GitHub Enterprise Server Issues in GitKraken Desktop when:** you want enterprise issue context beside your repository workflow after connecting the base integration. <strong>Connect GitHub Enterprise Server first when:</strong> you still need to set up the underlying GitHub Enterprise Server authentication.
 
 You can set up the integration from the ISSUES section in the Left Panel or from <kbd>Preferences > Integrations</kbd>.
 

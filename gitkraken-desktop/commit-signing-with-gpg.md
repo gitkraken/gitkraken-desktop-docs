@@ -1,6 +1,8 @@
 ---
 title: Sign Commits with GPG or SSH in GitKraken Desktop
-description: Learn how to verify your commits using GPG or SSH keys in GitKraken Desktop. Includes setup, configuration, and troubleshooting for Git commit signing.
+description: "Sign commits and tags in GitKraken Desktop with a GPG or SSH key, then add the public key to your hosting service so it shows your commits as verified."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Sign commits and tags in GitKraken Desktop with a GPG or SSH key, then add the public key to your hosting service so it shows your commits as verified."
 product: GitKraken Desktop
 feature: Commit Signing
 content_type: how-to
@@ -25,13 +27,14 @@ custom_fields:
     card_icon: "certificate"
     card_color: "amber"
     card_description: "Sign commits and tags with GPG or SSH keys"
+    rank_math_description: "Sign commits and tags in GitKraken Desktop with a GPG or SSH key, then add the public key to your hosting service so it shows your commits as verified."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
 ***
 
-Use this page to sign Git commits and tags in GitKraken Desktop with either GPG or SSH keys so hosting providers can verify your identity.
+GitKraken Desktop signs Git commits and tags with either GPG or SSH keys so hosting providers can verify your identity.
 
 ## Requirements and limits
 

@@ -1,6 +1,8 @@
 ---
 title: GitLab Self-Managed Integration with GitKraken Desktop
 description: Connect GitKraken Desktop with your GitLab Self-Managed server to manage repositories, SSH keys, and pull requests using personal access tokens.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Connect GitKraken Desktop with your GitLab Self-Managed server to manage repositories, SSH keys, and pull requests using personal access tokens."
 product: GitKraken Desktop
 feature: GitLab Self-Managed Integration
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "brand-gitlab"
     card_color: "blue"
     card_description: "Connect GitLab Self-Managed with a personal access token"
+    rank_math_description: "Connect GitKraken Desktop with your GitLab Self-Managed server to manage repositories, SSH keys, and pull requests using personal access tokens."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to connect GitKraken Desktop to a GitLab Self-Managed server so you can authenticate with a personal access token, manage SSH keys, discover repositories, and work with pull requests in your self-hosted GitLab environment. This integration requires a Pro subscription tier or higher.
+With a personal access token, GitKraken Desktop connects to your GitLab Self-Managed server so you can clone from your self-hosted repository list, add remotes, upload SSH keys, and create or view pull requests. This integration requires a Pro subscription tier or higher.
 
 > **Note:** GitLab Self-Managed integration requires a <a href="https://www.gitkraken.com/pricing?source=help_center&product=gitkraken" target="_blank">Pro subscription</a> tier or higher.
 
@@ -89,7 +92,7 @@ Once connected, GitKraken Desktop lets you clone from your self-hosted repositor
 > **Note:** GitKraken supports any version of GitLab Self-Managed released within the past year.
 
 
-> **Note:** **Use GitLab Self-Managed integration when:** your repositories live on a self-hosted GitLab server and you need PAT-based access. <strong>Don't use the GitLab.com page when:</strong> your environment requires self-managed host domains, self-hosted auth, or server-version compatibility checks.
+> **Note:** **Use GitLab Self-Managed integration when:** your repositories live on a self-hosted GitLab server and you need PAT-based access. <strong>Do not use the GitLab.com integration when:</strong> your environment requires self-managed host domains, self-hosted auth, or server-version compatibility checks.
 
 To authenticate:
 

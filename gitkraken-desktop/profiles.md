@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop Profiles | Manage Git Configs & Accounts
-description: Learn how to use GitKraken Desktop profiles to manage Git settings, integrations, avatars, and multiple accounts across different projects. Manage different gitconfig settings, repositories, and more!
+title: GitKraken Desktop Profiles
+description: "Profiles in GitKraken Desktop keep separate Git identities, integrations, preferences, and tabs for each work context, such as a work and a personal account."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Profiles in GitKraken Desktop keep separate Git identities, integrations, preferences, and tabs for each work context, such as a work and a personal account."
 product: GitKraken Desktop
 feature: Profiles
 content_type: reference
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "user-circle"
     card_color: "purple"
     card_description: "Separate Git identities, integrations and settings per profile"
+    rank_math_description: "Profiles in GitKraken Desktop keep separate Git identities, integrations, preferences, and tabs for each work context, such as a work and a personal account."
 ---
 <kbd>Last updated: December 2026</kbd>
 
@@ -34,7 +37,7 @@ custom_fields:
 
 ***
 
-Use profiles in GitKraken Desktop to keep separate Git identities, integrations, app preferences, and tab sets for different projects or environments. This page explains how to create and switch profiles, what a profile stores, how avatar behavior works, and when a paid GitKraken subscription is required for multiple profiles.
+Use profiles in GitKraken Desktop to keep separate Git identities, integrations, app preferences, and tab sets for different projects or environments. Multiple profiles require a paid GitKraken subscription.
 
 ## Requirements and limits
 
@@ -165,4 +168,4 @@ GitKraken Desktop uses initials based on the commit’s author name:
 
 ### Can profiles use different avatars?
 
-Yes it can, if each profile has a unique email address linked to a different Gravatar. GitKraken currently does not support custom image uploads.
+Profiles can use different avatars if each profile has a unique email address linked to a different Gravatar. GitKraken currently does not support custom image uploads.

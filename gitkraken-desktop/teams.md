@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop Teams | Manage Users, Roles & Collaboration
-description: Learn how to use GitKraken Desktop Teams to organize users, manage roles, and collaborate with features like Team View, shared Workspaces, and Cloud Patches.
+title: GitKraken Desktop Teams
+description: "Invite members to your organization, assign roles, and create teams in GitKraken Desktop for Team View, shared Workspaces, and Cloud Patches."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Invite members to your organization, assign roles, and create teams in GitKraken Desktop for Team View, shared Workspaces, and Cloud Patches."
 product: GitKraken Desktop
 feature: Teams
 content_type: how-to
@@ -30,17 +32,17 @@ custom_fields:
     card_icon: "users"
     card_color: "purple"
     card_description: "Invite members, assign roles and organize teams"
+    rank_math_description: "Invite members to your organization, assign roles, and create teams in GitKraken Desktop for Team View, shared Workspaces, and Cloud Patches."
 ---
 <kbd>Last updated: December 2026</kbd>
 
 <div style="display:flex; flex-direction:row-reverse; flex-wrap:wrap; align-items:center; gap:8px 32px; margin-bottom:24px;">
-  <p style="flex:1 1 300px; margin:0;">Use this page to manage organizations and teams in GitKraken Desktop so you can invite members, assign roles, organize users into teams, and enable collaboration features such as Team View, shared Workspaces, and Cloud Patches. Team availability depends on your GitKraken subscription tier.</p>
+  <p style="flex:1 1 300px; margin:0;">Teams in GitKraken Desktop group the members of your organization for Team View, shared Workspaces, and Cloud Patches. You invite members, assign roles, and create teams from your organization in Preferences. Team availability depends on your GitKraken subscription tier.</p>
   <img src="/wp-content/uploads/GitKraken_Keif_referral.png" alt="" width="1154" height="931" loading="lazy" style="flex:0 0 auto; max-height:200px; width:auto; height:auto; max-width:100%; margin:0 auto;">
 </div>
 
 ## Requirements and limits
 
-- This page covers organization and team management in GitKraken Desktop.
 - Pro accounts are limited to 1 team.
 - Advanced and Business plans support multiple teams.
 - Team-based collaboration features have different plan requirements: Team View requires Advanced or higher, while shared Workspaces require Pro or higher.

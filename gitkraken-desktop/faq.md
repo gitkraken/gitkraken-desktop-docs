@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop FAQ | Common Questions & Troubleshooting
-description: Get answers to frequently asked questions about GitKraken Desktop. Learn about features, integrations, installations, SSH issues, and troubleshooting steps.
+title: GitKraken Desktop FAQ
+description: "The GitKraken Desktop FAQ answers common questions about coding agents, Linux support, multiple accounts, signing in, SSH keys, and launch problems."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "The GitKraken Desktop FAQ answers common questions about coding agents, Linux support, multiple accounts, signing in, SSH keys, and launch problems."
 product: GitKraken Desktop
 feature: FAQ
 content_type: faq
@@ -23,10 +25,11 @@ custom_fields:
     nav_order: 30
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "The GitKraken Desktop FAQ answers common questions about coding agents, Linux support, multiple accounts, signing in, SSH keys, and launch problems."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Find quick answers to common GitKraken Desktop questions about supported platforms, accounts and plans, authentication, remote access, and troubleshooting.
+Find quick answers to common GitKraken Desktop questions about coding agents and worktrees, supported platforms, accounts and plans, authentication, remote access, and troubleshooting.
 
 **Key facts:**
 
