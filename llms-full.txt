@@ -2,14 +2,14 @@
 
 > Official documentation for GitKraken Desktop, a visual Git client for Windows, macOS, and Linux. Developers use it for everyday Git work and to run coding agents such as Claude Code and Codex CLI, each on its own branch and worktree, so agent changes can be reviewed and undone with the same Git tools they use for their own work.
 
-Generated: 2026-12-02
+Generated: 2026-12-04
 
 ---
 
-## GitKraken Desktop Documentation & Support | Master Git with GitKraken
+## GitKraken Desktop Documentation & Support
 
 URL: https://help.gitkraken.com/gitkraken-desktop/gitkraken-desktop-home/
-Description: Learn Git and run coding agents on their own branches with GitKraken Desktop. Find install guides, tutorials, integrations, release notes, and FAQs.
+Description: Install GitKraken Desktop, run coding agents on their own branches and worktrees, and find integration guides, release notes, and FAQs.
 
 Last updated: November 2026
 
@@ -67,14 +67,14 @@ Use these resources to get support or share product feedback:
 
 ---
 
-## Install GitKraken Desktop on Windows, macOS & Linux | Setup Guide
+## Install GitKraken Desktop on Windows, macOS & Linux
 
 URL: https://help.gitkraken.com/gitkraken-desktop/how-to-install/
-Description: Step-by-step installation guide for GitKraken Desktop on Windows, macOS, and Linux. Includes system requirements, video tutorials, and tips for WSL users.
+Description: Install GitKraken Desktop on Windows 10+, macOS 13+, or Linux from a .deb, .rpm, .tar.gz, or Snap package, and find where the app stores its data.
 
 Last updated: December 2026
 
-This installation guide explains how to install GitKraken Desktop on Windows, macOS, and Linux, including platform-specific download methods, system requirements, and data locations. Use it when setting up GitKraken Desktop for the first time or when verifying the correct installer and OS support for your environment.
+Download GitKraken Desktop for Windows 10+, macOS 13+ on Intel or Apple Silicon, or Linux, then run the installer for your platform and launch the app. Git command-line tools are optional for basic use and recommended for the terminal, Git LFS, and experimental tools.
 
 ## Requirements and platform support
 
@@ -250,14 +250,14 @@ You're now ready to start using GitKraken Desktop. For help getting started with
 
 ---
 
-## GitKraken Desktop FAQ | Common Questions & Troubleshooting
+## GitKraken Desktop FAQ
 
 URL: https://help.gitkraken.com/gitkraken-desktop/faq/
-Description: Get answers to frequently asked questions about GitKraken Desktop. Learn about features, integrations, installations, SSH issues, and troubleshooting steps.
+Description: The GitKraken Desktop FAQ answers common questions about coding agents, Linux support, multiple accounts, signing in, SSH keys, and launch problems.
 
 Last updated: December 2026
 
-Find quick answers to common GitKraken Desktop questions about supported platforms, accounts and plans, authentication, remote access, and troubleshooting.
+Find quick answers to common GitKraken Desktop questions about coding agents and worktrees, supported platforms, accounts and plans, authentication, remote access, and troubleshooting.
 
 **Key facts:**
 
@@ -425,22 +425,22 @@ gitkraken --xdg-portal-required-version=3
 ## Start Here with GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/desktop-start-here/
-Description: Start here to learn the GitKraken Desktop interface, profiles, preferences, integrations, teams, themes, and the beginner Git guide.
+Description: Get to know the GitKraken Desktop interface, set up profiles, preferences, and integrations, and pick up Git basics with the beginner guide.
 
 Last updated: November 2026
 
-Learn the GitKraken Desktop interface, set up profiles, preferences and integrations, and pick up the basics with the beginner guide.
+Start with the GitKraken Desktop interface, then set up your profiles, preferences, and integrations and work through the beginner Git guide.
 
 ---
 
-## GitKraken Desktop Interface Guide | Toolbar, Panels, and Graph
+## GitKraken Desktop Interface Guide
 
 URL: https://help.gitkraken.com/gitkraken-desktop/interface/
-Description: Learn the GitKraken Desktop interface, including the toolbar, Left Panel, Commit Panel, and Commit Graph, where your work and coding agent work appear together.
+Description: Find your way around the GitKraken Desktop toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and repository tabs.
 
 Last updated: December 2026
 
-Use this page to find your way around the main areas of the GitKraken Desktop interface: the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Each area links to a task guide when you need the full steps.
+The main areas of the GitKraken Desktop interface are the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Most of these controls appear only when a repository is open.
 
 ## Requirements and limits
 
@@ -534,7 +534,7 @@ The Left Panel shows repository references, such as local branches, remotes, and
 
 To switch the Left Panel mode, use the `List | Agents` segmented control at the top of the panel:
 
-* Click **List** for the traditional reference-based view described below.
+* Click **List** for the traditional reference-based view.
 * Click **Agents** to open the **Agents view**, which organizes the same worktrees around coding agent sessions, status, and quick actions. See [Coding Agents in GitKraken Desktop](/gitkraken-desktop/agents/) for agent session setup and workflows.
 
 To hide the segmented control, go to <kbd>Preferences > UI Customization</kbd>. For general worktree management, see [Manage Git Worktrees in GitKraken Desktop](/gitkraken-desktop/worktrees/).
@@ -678,10 +678,10 @@ For more advanced views, see [Hiding and Soloing](/gitkraken-desktop/hiding-and-
 
 ---
 
-## GitKraken Desktop Profiles | Manage Git Configs & Accounts
+## GitKraken Desktop Profiles
 
 URL: https://help.gitkraken.com/gitkraken-desktop/profiles/
-Description: Learn how to use GitKraken Desktop profiles to manage Git settings, integrations, avatars, and multiple accounts across different projects. Manage different gitconfig settings, repositories, and more!
+Description: Profiles in GitKraken Desktop keep separate Git identities, integrations, preferences, and tabs for each work context, such as a work and a personal account.
 
 Last updated: December 2026
 
@@ -689,7 +689,7 @@ Last updated: December 2026
 
 ***
 
-Use profiles in GitKraken Desktop to keep separate Git identities, integrations, app preferences, and tab sets for different projects or environments. This page explains how to create and switch profiles, what a profile stores, how avatar behavior works, and when a paid GitKraken subscription is required for multiple profiles.
+Use profiles in GitKraken Desktop to keep separate Git identities, integrations, app preferences, and tab sets for different projects or environments. Multiple profiles require a paid GitKraken subscription.
 
 ## Requirements and limits
 
@@ -795,18 +795,18 @@ GitKraken Desktop uses initials based on the commit’s author name:
 
 ### Can profiles use different avatars?
 
-Yes it can, if each profile has a unique email address linked to a different Gravatar. GitKraken currently does not support custom image uploads.
+Profiles can use different avatars if each profile has a unique email address linked to a different Gravatar. GitKraken currently does not support custom image uploads.
 
 ---
 
-## GitKraken Desktop Integrations | Connect Git & Issue Trackers
+## GitKraken Desktop Integrations
 
 URL: https://help.gitkraken.com/gitkraken-desktop/integrations/
-Description: Learn how to integrate GitKraken Desktop with GitHub, GitLab, Bitbucket, Jira, Trello, and other tools to streamline repo access and issue tracking.
+Description: Connect GitKraken Desktop to GitHub, GitLab, Bitbucket, Azure DevOps, Jira, and Trello, including self-hosted servers, and see which plan each one needs.
 
 Last updated: November 2026
 
-Integrations connect GitKraken Desktop to Git hosting services and issue trackers so you can clone repositories, manage remotes, review pull requests, and work with issues from one interface. Use this page to find the right integration for GitHub, GitLab, Bitbucket, Azure DevOps, Jira, Trello, and self-hosted services.
+Integrations connect GitKraken Desktop to Git hosting services and issue trackers so you can clone repositories, manage remotes, review pull requests, and work with issues from one interface. GitKraken Desktop has integrations for GitHub, GitLab, Bitbucket, Azure DevOps, Jira, Trello, and self-hosted services.
 
 To set up external coding agent CLIs such as Claude Code, Codex CLI, Copilot CLI, Gemini CLI, and OpenCode, see [Coding Agents in GitKraken Desktop](/gitkraken-desktop/agents/).
 
@@ -907,14 +907,14 @@ For more details, see the [GitKraken pricing plans](https://www.gitkraken.com/pr
 
 ---
 
-## GitKraken Desktop Command Palette | Fast Actions & Navigation
+## GitKraken Desktop Command Palette
 
 URL: https://help.gitkraken.com/gitkraken-desktop/command-palette/
-Description: Discover how to use the Command Palette in GitKraken Desktop to quickly run commands, open files, switch repos, and customize settings with shortcuts.
+Description: The Command Palette in GitKraken Desktop runs commands, opens files and repositories, checks out branches, and applies stashes without leaving the keyboard.
 
 Last updated: November 2026
 
-Use this page to run GitKraken Desktop actions from the Command Palette when you want a keyboard-first workflow for commands, files, repositories, worktrees, and settings. It explains how to open the palette, what command categories are available, and when it is faster than navigating the UI directly.
+Open the Command Palette in GitKraken Desktop with <kbd>Ctrl/⌘ + P</kbd> to run commands, open files and repositories, check out branches, and change settings from the keyboard. Results filter as you type, and <kbd>Enter</kbd> runs the selected item.
 
 ## Requirements and limits
 
@@ -1051,10 +1051,10 @@ GitKraken Desktop detects installed IDEs and lists each one as a separate **Open
 
 ---
 
-## GitKraken Desktop Keyboard Shortcuts | Speed Up Your Git Workflow
+## GitKraken Desktop Keyboard Shortcuts
 
 URL: https://help.gitkraken.com/gitkraken-desktop/keyboard-shortcuts/
-Description: Keyboard shortcuts for GitKraken Desktop on macOS, Windows, and Linux, for staging, committing, navigating the Commit Graph, and managing tabs and terminal tabs.
+Description: Keyboard shortcuts for GitKraken Desktop on macOS, Windows, and Linux for staging, committing, navigating the Commit Graph, and managing tabs and terminal tabs.
 
 Last updated: November 2026
 
@@ -1470,14 +1470,14 @@ Terminal tab shortcuts work while the terminal panel is open. The same actions a
 
 ---
 
-## GitKraken Desktop Preferences | Customize Settings & Workflow
+## GitKraken Desktop Preferences
 
 URL: https://help.gitkraken.com/gitkraken-desktop/preferences/
 Description: Find where each GitKraken Desktop setting lives in Preferences, including themes, integrations, profiles, commit signing, notifications, and terminal settings.
 
 Last updated: December 2026
 
-Use this page to find where a setting lives in GitKraken Desktop Preferences and what each Preferences section controls, before you change your workflow or environment.
+Preferences in GitKraken Desktop hold app-wide, profile-specific, and repository-specific settings, grouped into sections such as General and UI Customization. Open them from the gear icon in the top-right corner.
 
 ## Requirements and limits
 
@@ -1661,7 +1661,7 @@ The self-hosted and standalone versions of GitKraken Desktop do not show the Exp
 
 ## How repo-specific preferences work
 
-These settings apply only to the open repository, so you can configure each repository differently:
+Repo-specific preferences apply only to the open repository, so you can configure each repository differently:
 
 - [Encoding](/gitkraken-desktop/editing-files/#how-file-encoding-works)
 - [Gitflow](/gitkraken-desktop/git-flow/)
@@ -1677,10 +1677,10 @@ These settings apply only to the open repository, so you can configure each repo
 
 ---
 
-## Learn Git with GitKraken Desktop | Beginner Guide & Workflow
+## Learn Git with GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/guide/
-Description: New to Git? Get started with GitKraken Desktop using this beginner-friendly guide. Learn cloning, branching, staging, committing, and merging with tutorials and videos.
+Description: New Git users can follow one workflow in GitKraken Desktop from cloning a repository through branching, committing, pushing, and merging.
 
 Last updated: December 2026
 
@@ -1787,7 +1787,7 @@ Learn more in [Branching and Merging](/gitkraken-desktop/branching-and-merging/)
 
 ## Getting started summary
 
-This basic workflow sets the foundation for more advanced topics like [pushing and pulling](/gitkraken-desktop/pushing-and-pulling/) and [GitFlow](/gitkraken-desktop/git-flow/).
+The branch, commit, and merge workflow in GitKraken Desktop sets the foundation for more advanced topics like [pushing and pulling](/gitkraken-desktop/pushing-and-pulling/) and [GitFlow](/gitkraken-desktop/git-flow/).
 
 When you are ready to go further, continue with:
 
@@ -1802,18 +1802,17 @@ Walkthrough of creating a commit in GitKraken Desktop.
 
 ---
 
-## GitKraken Desktop Teams | Manage Users, Roles & Collaboration
+## GitKraken Desktop Teams
 
 URL: https://help.gitkraken.com/gitkraken-desktop/teams/
-Description: Learn how to use GitKraken Desktop Teams to organize users, manage roles, and collaborate with features like Team View, shared Workspaces, and Cloud Patches.
+Description: Invite members to your organization, assign roles, and create teams in GitKraken Desktop for Team View, shared Workspaces, and Cloud Patches.
 
 Last updated: December 2026
 
-Use this page to manage organizations and teams in GitKraken Desktop so you can invite members, assign roles, organize users into teams, and enable collaboration features such as Team View, shared Workspaces, and Cloud Patches. Team availability depends on your GitKraken subscription tier.
+Teams in GitKraken Desktop group the members of your organization for Team View, shared Workspaces, and Cloud Patches. You invite members, assign roles, and create teams from your organization in Preferences. Team availability depends on your GitKraken subscription tier.
 
 ## Requirements and limits
 
-- This page covers organization and team management in GitKraken Desktop.
 - Pro accounts are limited to 1 team.
 - Advanced and Business plans support multiple teams.
 - Team-based collaboration features have different plan requirements: Team View requires Advanced or higher, while shared Workspaces require Pro or higher.
@@ -1897,14 +1896,14 @@ Suggested users based on repository activity.
 
 ---
 
-## GitKraken Desktop Themes | Customize Light, Dark & Custom UI
+## GitKraken Desktop Themes
 
 URL: https://help.gitkraken.com/gitkraken-desktop/themes/
-Description: Learn how to switch between light and dark themes in GitKraken Desktop, sync with your system theme, and create custom themes using JSONC files.
+Description: GitKraken Desktop has built-in themes and can follow your system's light or dark setting, while custom JSONC themes are disabled as of version 11.8.0.
 
 Last updated: December 2026
 
-Use this page to change the GitKraken Desktop theme, sync the app with your system theme, and understand the current status of custom theme support. It explains where theme controls live, how built-in themes work, and why custom themes are currently disabled as of version 11.8.0.
+Switch the GitKraken Desktop theme from <kbd>Preferences > UI Customization</kbd> or the Command Palette, or let the app follow your system’s light or dark setting. Custom themes are disabled as of GitKraken Desktop 11.8.0 while the UI is being modernized, and only built-in themes are available.
 
 ## Requirements and limits
 
@@ -2013,7 +2012,7 @@ Please note that this site is not affiliated with GitKraken, and we do not provi
 
 ---
 
-## GitKraken Desktop Tips | Productivity Shortcuts & Power Features
+## GitKraken Desktop Tips
 
 URL: https://help.gitkraken.com/gitkraken-desktop/tips/
 Description: GitKraken Desktop tips for Profiles, the Command Palette, keyboard shortcuts, coding agents, cherry pick, integrations, and the Commit Graph.
@@ -2160,14 +2159,14 @@ Adjust the graph view to focus on the information you need.
 
 ---
 
-## GitKraken Desktop Experimental Features | Cloud Patches
+## Experimental Features and Cloud Patches in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/experimental-features/
 Description: Find GitKraken Desktop's experimental features and use Cloud Patches, including how to create, share, apply, and self-host them.
 
 Last updated: December 2026
 
-Use this page to find GitKraken Desktop's experimental features and to create, share, and apply Cloud Patches. Experimental features are previews whose behavior can change between releases.
+Experimental features in GitKraken Desktop are previews whose behavior can change between releases, and you find them in <kbd>Preferences > Experimental</kbd>. Cloud Patches, the current experimental feature, let you share staged changes or a commit as a link that teammates apply to a branch.
 
 ## Requirements and limits
 
@@ -2270,13 +2269,13 @@ Add, edit and delete files, view diffs, file history and blame, and commit or ch
 ## Add, Delete, and Filter Files in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/adding-and-removing/
-Description: Learn how to create, delete, and manage files and folders in GitKraken Desktop using the Command Palette, context menu, and file filter. This page covers file and folder operations only — for adding or removing remotes, see the Remotes documentation.
+Description: In GitKraken Desktop, you can create files and folders from the Command Palette or Commit Panel, delete any repository file, and filter the file list.
 
 Last updated: December 2026
 
-> **Note:** This page covers creating, deleting, and filtering files inside a repository. To add or remove a remote repository, see [Remote Repositories and Pushing/Pulling](/gitkraken-desktop/pushing-and-pulling/).
+> **Note:** To add or remove a remote repository, see [Remote Repositories and Pushing/Pulling](/gitkraken-desktop/pushing-and-pulling/).
 
-Use this page to create files, create folders, delete files, and filter repository contents from inside GitKraken Desktop. It covers both Command Palette and context-menu workflows, plus the `View all files` mode you need when you want to delete or locate files outside the current staged or changed set.
+Create files and folders in GitKraken Desktop from the Command Palette or the Commit Panel context menu, and delete files from the Commit Panel. To delete or filter files outside the current staged or changed set, turn on `View all files` first.
 
 ## Requirements and limits
 
@@ -2365,11 +2364,11 @@ Type a file name or extension to filter the list of files in your repository.
 ## Cherry Pick Commits in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/cherrypick/
-Description: Learn how to cherry pick single or multiple commits across branches in GitKraken Desktop, including using the interactive cherry-pick tool.
+Description: Cherry pick one or more commits onto your current branch in GitKraken Desktop, and reorder, squash, reword, or drop them first in the interactive view.
 
 Last updated: March 2026
 
-Use this page to cherry pick one or more commits onto your current branch in GitKraken Desktop when you need selected changes without merging an entire branch. It covers single-commit cherry picks, multi-commit interactive cherry pick, and the reorder, squash, reword, and drop actions available before applying changes.
+Cherry pick in GitKraken Desktop copies one or more commits onto your current branch when you need selected changes without merging an entire branch. When you pick several commits, the interactive cherry-pick tool lets you reorder, squash, reword, or drop them before they are applied.
 
 ***
 
@@ -2443,17 +2442,17 @@ To abandon the cherry-pick session, click: <button class='button button--primary
 
 ---
 
-## Committing Changes
+## Committing Changes in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/commits/
-Description: Learn how to commit changes in GitKraken Desktop, including staging files, co-authoring, templates, amending commits, and resetting or reverting history.
+Description: Stage and commit changes from the WIP node in GitKraken Desktop, add co-authors or a commit template, and amend, reset, undo, or revert commits.
 
 Last updated: October 2026
 
-Use this page to create commits, stage files, add co-authors, work with commit templates, amend recent history, and undo or revert changes in GitKraken Desktop. Basic local commit workflows are available in the app, while actions that rewrite pushed history require extra care because they may require a force push.
+In GitKraken Desktop, you commit from the WIP node at the top of the Commit Graph: select it, stage files, write a message, and click **Commit**. Amending a commit you already pushed requires a force push, and to reverse a commit that is already shared, use **Revert Commit** instead of Undo.
 
 **Key constraints**
-- Commit scope: This page covers local commit workflows in GitKraken Desktop
+- Commit scope: Local commit workflows in GitKraken Desktop
 - History rewrite warning: Amending a commit that has already been pushed requires a force push to update the remote branch
 - Hook behavior: Selecting **Skip Git hooks** bypasses all configured Git hooks for that commit
 - Commit templates: Repository-local commit templates take precedence over global templates
@@ -2669,11 +2668,11 @@ To restore multiple files at once, hold <kbd>Shift</kbd> or <kbd>Cmd</kbd>/<kbd>
 ## Detached HEAD in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/detached-head-state/
-Description: Learn how to safely enter, work in, and exit detached HEAD state in GitKraken Desktop. Includes recovery tips and commit preservation.
+Description: Enter, work in, and exit detached HEAD state in GitKraken Desktop, keep the commits you make there, and recover them if you switch branches too early.
 
 Last updated: November 2026
 
-Use this page to enter, work in, and recover from detached HEAD state in GitKraken Desktop when you need to inspect or test a specific commit without switching a branch pointer. It explains how to preserve commits created in detached HEAD state and how to recover lost work if you switch branches too early.
+Checking out a specific commit instead of a branch in GitKraken Desktop puts the repository in detached HEAD state, so you can inspect or test that commit. Commits you make there are not attached to any branch until you create one, and if you switch branches first, you may be able to recover them with **Undo** or `git reflog`.
 
 ## Requirements and limits
 
@@ -2764,7 +2763,7 @@ Description: View diffs, file history, and blame in GitKraken Desktop to see wha
 
 Last updated: December 2026
 
-Use this page to compare uncommitted changes, inspect commit diffs, switch between diff views, review file history or blame, set up an external diff tool, and create or apply patches in GitKraken Desktop.
+The diff viewer in GitKraken Desktop shows what changed in your uncommitted files, in a single commit, or between 2 commits, and opens a file's history or blame. You can also switch between Hunk, Inline, and Split views, set up an external diff tool, and create or apply patches.
 
 ## Key constraints
 
@@ -3006,11 +3005,11 @@ Apply a patch from the file system.
 ## Edit and Save Files in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/editing-files/
-Description: Learn how to open, edit, save, discard, and stage file changes using GitKraken Desktop’s built-in code editor. Includes shortcuts and encoding options.
+Description: The built-in editor in GitKraken Desktop is where you edit, save, discard, and stage file changes, preview Markdown, and choose a file's encoding.
 
 Last updated: December 2026
 
-Use this page to open, edit, save, discard, stage, and preview files in GitKraken Desktop’s built-in editor. It covers the different ways to enter edit mode, what the editor indicators mean, how save-and-stage behaves, and how to review or override file encoding when UTF-8 is not enough.
+GitKraken Desktop has a built-in editor where you open, edit, save, discard, and stage files, and preview Markdown files as you edit them. The editor expects UTF-8 encoding, and you can pick another encoding from the editor dropdown or <kbd>Preferences > Encoding</kbd>, though GitKraken Desktop does not convert a file's encoding when you save.
 
 ## Requirements and limits
 
@@ -3143,7 +3142,7 @@ You can switch between editing and previewing the markdown content.
 ## Working with Commits in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/desktop-working-with-commits/
-Description: Pages for staging, squashing, stashing, searching, and undoing commits in GitKraken Desktop.
+Description: Stage files, stash changes, and squash, search, or undo commits in GitKraken Desktop.
 
 Last updated: November 2026
 
@@ -3154,11 +3153,11 @@ Stage, squash, stash, search and undo commits in GitKraken Desktop.
 ## Stage, Unstage, and Ignore Files in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/staging/
-Description: Learn how to stage, unstage, discard changes, and manage .gitignore rules when committing in GitKraken Desktop. Includes line-by-line diff staging.
+Description: In GitKraken Desktop, stage or unstage whole files or single lines, discard changes, and add ignore rules to the root-level .gitignore file.
 
 Last updated: November 2026
 
-Use this page to stage, unstage, discard, and ignore files in GitKraken Desktop from the Commit Panel and diff view.
+Stage, unstage, discard, and ignore files in GitKraken Desktop from the Commit Panel, and work with single lines or hunks in the diff view. Select the `//WIP` node in the Commit Graph to open the Commit Panel with your uncommitted changes.
 
 ## Requirements and limits
 
@@ -3294,11 +3293,11 @@ For a file with a merge conflict, the prompt offers only **Ignore**. The same ap
 ## Squash Git Commits in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/squash/
-Description: Learn how to squash commits to combine multiple changes into one using GitKraken Desktop. Clean up Git history before pushing or finalizing branches.
+Description: Squash two or more consecutive commits into one in GitKraken Desktop, edit the combined message, and force push if the original commits were already pushed.
 
 Last updated: November 2026
 
-Use this page to squash multiple commits into one in GitKraken Desktop when you want a cleaner branch history before sharing or merging work. It covers the selection requirements for squash, what happens to the resulting commit message, and why force push may be required if the original commits were already pushed.
+Squash in GitKraken Desktop combines two or more consecutive commits into one, for a cleaner branch history before you share or merge your work. You then edit the combined commit message in the Commit Panel, and if the original commits were already pushed, updating the remote usually requires a force push.
 
 ## Requirements and limits
 
@@ -3367,11 +3366,11 @@ Use Force Push to push squashed commits and rewrite remote history.
 ## How to Stash Changes in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/stashing/
-Description: Save and manage your uncommitted changes with stashing in GitKraken Desktop. Learn to stash, pop, name, edit, and apply partial stashes using the GUI.
+Description: Stashing in GitKraken Desktop sets uncommitted changes aside without a commit, and you can stash only selected files or apply a stash one file at a time.
 
 Last updated: December 2026
 
-Use this page to stash, apply, pop, rename, and partially restore uncommitted changes in GitKraken Desktop when you need to switch context without creating a commit. You can stash all your changes or only selected files, and manage your stashes from the Commit Graph or the Left Panel.
+Stash your uncommitted changes in GitKraken Desktop when you need to switch context without creating a commit, then apply or pop them later or restore them one file at a time. You can stash all your changes or only selected files, and manage your stashes from the Commit Graph or the Left Panel.
 
 ## Requirements and limits
 
@@ -3493,11 +3492,11 @@ Apply part of a stash by selecting specific files.
 ## How to Search Git Commits in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/search/
-Description: Discover how to find commits by message, SHA, or author in GitKraken Desktop. Learn how to configure graph limits and use the search bar or Command Palette.
+Description: Commit search in GitKraken Desktop finds commits by message, SHA, or author, and you can load more Commit Graph history when results look incomplete.
 
 Last updated: November 2026
 
-Use this page to search commit history in GitKraken Desktop by message, SHA, or author and to control how much history is loaded into the Commit Graph. It is useful when search results seem incomplete because the graph depth is limited or when you want to jump into commit search from anywhere in the app.
+Search commit history in GitKraken Desktop by message, SHA, or author from the search bar or the Command Palette. If the Commit Graph has not loaded enough history, results can look incomplete, so you can set how many commits the graph loads in Preferences.
 
 ## Requirements and limits
 
@@ -3558,7 +3557,7 @@ Description: Undo or redo Git actions like commits, discards, and checkouts in G
 
 Last updated: December 2026
 
-Use this page to undo or redo Git actions in GitKraken Desktop, such as an accidental commit, a discarded change, or a deleted branch.
+Undo in GitKraken Desktop reverses your most recent supported Git action, such as an accidental commit, a discarded change, or a deleted branch.
 
 To undo a supported action, click the **Undo** button. If you undo something by mistake, you can **redo** it.
 
@@ -3653,11 +3652,11 @@ Open, clone and organize repositories, branch, merge and rebase, work with remot
 ## Open, Clone, or Initialize a Git Repository in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/open-clone-init/
-Description: Learn how to open, clone, or initialize repositories in GitKraken Desktop. Get started with repository management and project setup.
+Description: Open a local repository, clone a remote one with shallow clone or sparse checkout, or initialize a new repository in GitKraken Desktop.
 
 Last updated: December 2026
 
-Use this page to open an existing local repository, clone a remote repository, or initialize a new repository in GitKraken Desktop. You can also use shallow clone, sparse checkout, and the Repository Management tab to set up a new or existing project.
+GitKraken Desktop opens existing local repositories, clones remote ones, and initializes new ones from the Repository Management tab, the New Tab, or the File menu. Shallow clone and sparse checkout let you limit the history a clone downloads and the files it checks out.
 
 ## Requirements and limits
 
@@ -3867,11 +3866,11 @@ Customize repo group layout and colors
 ## View Activity Logs in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/activity-logs/
-Description: Learn how to view real-time Git actions, application events, and Git hook feedback using Activity Logs in GitKraken Desktop.
+Description: Activity Logs in GitKraken Desktop show application events, Git operations in the open repository, and Git hook output as you work.
 
 Last updated: December 2026
 
-Use this page to inspect Activity Logs in GitKraken Desktop when you need to see recent Git operations, application events, performance timing, or Git hook output. It explains the difference between the Application and Repository tabs, how extended logging changes the output, and how hook failures surface in the log UI.
+Activity Logs in GitKraken Desktop show recent Git operations, application events, performance timing, and Git hook output as you work. The **Application** tab lists events for the GitKraken Desktop instance, and the **Repository** tab lists Git operations for the active repository, with more detail when extended logging is on.
 
 ## Requirements and limits
 
@@ -3961,7 +3960,7 @@ Error snackbox linking to Git hook log
 ## Manage Favorite Repositories in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/favorites/
-Description: Learn how to favorite repositories in GitKraken Desktop for quick access via the Repo Management tab, dropdown menu, or shortcut keys.
+Description: Star a repository in the GitKraken Desktop Repo Management tab to add it to Favorites, and switch to up to 9 favorites with keyboard shortcuts.
 
 Last updated: November 2026
 
@@ -4017,11 +4016,11 @@ You can switch to your favorite repositories using keyboard shortcuts. GitKraken
 ## Branch, Merge, and Rebase in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/branching-and-merging/
-Description: Learn how to create branches, merge code, and rebase commits using GitKraken Desktop. Includes merge conflict resolution and external tool setup.
+Description: Create branches in GitKraken Desktop, then merge or rebase them by drag and drop and resolve conflicts in the Merge Tool or an external merge tool.
 
 Last updated: December 2026
 
-Use this page to create, rename, delete, merge, and rebase branches in GitKraken Desktop, resolve merge conflicts, and set up an external merge tool. Compare merge-based and rebase-based workflows to choose the right history strategy for your branch.
+Drag one branch onto another in GitKraken Desktop to merge or rebase it, and create, rename, or delete branches from the Commit Graph or the Left Panel. When a merge has conflicts, resolve them in the built-in Merge Tool or in an external merge tool.
 
 ## Key constraints
 
@@ -4306,11 +4305,11 @@ GitKraken Desktop replays the commits from the current branch's HEAD onto the se
 ## Conflict Prevention in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/conflict-prevention/
-Description: Discover how GitKraken Desktop prevents merge conflicts by alerting users to overlapping changes, target branch issues, and Org Member edits.
+Description: Conflict Prevention in GitKraken Desktop warns you when your changes overlap with an Org Member's work or your target branch, before you merge.
 
 Last updated: November 2026
 
-Use this page to detect likely merge conflicts in GitKraken Desktop before they reach the merge step. Conflict Prevention alerts you when your work overlaps with Org Members or a target branch, shows what changed, and provides early actions such as pushing, rebasing, merging, or sharing a Cloud Patch.
+Conflict Prevention in GitKraken Desktop detects likely merge conflicts before they reach the merge step. It alerts you when your work overlaps with Org Members or a target branch, shows what changed, and provides early actions such as pushing, rebasing, merging, or sharing a Cloud Patch.
 
 ## Requirements and limits
 
@@ -4411,13 +4410,11 @@ Conflict Prevention preferences panel
 ## Fork GitHub Repositories from GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/fork/
-Description: Learn how to fork public or private GitHub repositories directly from GitKraken Desktop and manage them as remotes.
+Description: Fork a GitHub or GitHub Enterprise Server repository from GitKraken Desktop, or add an existing fork, and use it as a remote for pull requests.
 
 Last updated: December 2026
 
-Use this page to fork GitHub or GitHub Enterprise Server repositories from GitKraken Desktop and add the fork as a remote without leaving the app. Forking is useful when you need your own copy of a repository to contribute changes, open pull requests, or maintain a separate version of a project.
-
-With the [GitHub integration](/gitkraken-desktop/github-gitkraken-desktop/) or [GitHub Enterprise Server integration](/gitkraken-desktop/github-enterprise/), you can fork repositories directly from GitKraken Desktop.
+With the [GitHub integration](/gitkraken-desktop/github-gitkraken-desktop/) or [GitHub Enterprise Server integration](/gitkraken-desktop/github-enterprise/), you can fork repositories directly from GitKraken Desktop and add the fork as a remote.
 
 ## Requirements and limits
 
@@ -4484,11 +4481,11 @@ You can also [add any remote](/gitkraken-desktop/pushing-and-pulling/#how-to-add
 ## Git Hooks in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/githooks/
-Description: Learn how to create, configure, and manage Git hooks in GitKraken Desktop. Supports custom hook paths, error handling, and pre-push validations.
+Description: GitKraken Desktop runs your Git hooks on commit, push, merge, and rebase, with a custom hooks path per repository and an option to skip hooks for one commit.
 
 Last updated: December 2026
 
-Use this page to create, configure, and troubleshoot Git hooks in GitKraken Desktop for commit, push, merge, and rebase workflows. It explains where hooks live, how custom hook paths work, which hook types GitKraken triggers, and how to bypass hooks intentionally when a commit should skip automation.
+Git hooks in your repository run when you commit, push, merge, or rebase in GitKraken Desktop, and any hook that exits with a non-zero code blocks the action. Hooks live in `.git/hooks` by default, and you can set a custom hooks folder per repository in <kbd>Preferences > Git Hooks</kbd>.
 
 ## Requirements and limits
 
@@ -4747,7 +4744,7 @@ To configure a global path, add the following to your `.gitconfig`:
 ## Hide and Solo Branches in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/hiding-and-soloing/
-Description: Learn how to reduce visual clutter in GitKraken Desktop by hiding or soloing branches, tags, remotes, and stashes from the Left Panel.
+Description: Hide and Solo in GitKraken Desktop reduce Commit Graph clutter by hiding branches, tags, remotes, and stashes or showing only the ones you solo.
 
 Last updated: November 2026
 
@@ -4794,7 +4791,7 @@ Description: Step-by-step guide to using interactive rebase in GitKraken Desktop
 
 Last updated: November 2026
 
-Use this page to run interactive rebase in GitKraken Desktop when you need to reorder, combine, rename, or drop commits before sharing or merging a branch. It explains how to start the rebase, what the available actions do, and which branch and history conditions must be met before the workflow is available.
+Interactive rebase in GitKraken Desktop lets you reorder, combine, rename, or drop commits before you share or merge a branch. You can start it from a branch or a parent commit when the branches share a common ancestor and the source branch has no merge commits.
 
 ## Requirements and limits
 
@@ -4888,11 +4885,11 @@ Use Reset to cancel changes and start over
 ## Deep Linking in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/linking/
-Description: Learn how to share and open deep links to specific branches, commits, tags, and repositories in GitKraken Desktop for faster collaboration.
+Description: Deep links in GitKraken Desktop take a teammate to a specific repository, branch, commit, or tag, and offer to clone the repository if needed.
 
 Last updated: November 2026
 
-Use deep links in GitKraken Desktop to share or open specific remote repositories, commits, branches, or tags. This allows your team to quickly access relevant project context with a single click.
+Use deep links in GitKraken Desktop to share or open specific remote repositories, commits, branches, or tags.
 
 ## Requirements and limits
 
@@ -4956,11 +4953,11 @@ Deep links streamline collaboration by ensuring you and your teammates view the 
 ## Push, Pull, and Fetch in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/pushing-and-pulling/
-Description: Learn how to push, pull, and fetch changes with GitKraken Desktop. Understand upstream branches, default pull behavior, and drag-and-drop actions.
+Description: Sync branches with a remote in GitKraken Desktop by pushing, pulling, and fetching, and set upstream branches and a default pull behavior.
 
 Last updated: November 2026
 
-Use this page to push, pull, fetch, add remotes, and set upstream branches in GitKraken Desktop when you need to synchronize local branches with a remote. It also explains the available pull behaviors, drag-and-drop shortcuts, and when GitKraken prompts you for remote creation or force-push decisions.
+Push, pull, and fetch in GitKraken Desktop sync your local branches with a remote. You can also add remotes, set upstream branches, choose a default pull behavior, and push by dragging a branch onto a remote branch.
 
 ## Requirements and limits
 
@@ -5040,7 +5037,7 @@ Fetching retrieves updates from remotes but doesn’t change your working direct
 Fetch from the pull dropdown menu
 
 ### What Fetch All does
-Shows how far ahead/behind your branches are compared to the remote.
+Fetch All shows how far ahead/behind your branches are compared to the remote.
 
 Ahead/behind indicators in the Left Panel
 
@@ -5053,15 +5050,15 @@ Fetching runs automatically every minute. Adjust the interval in <kbd>Preference
 Pulling performs a fetch and then updates your local branch.
 
 ### How pull with fast-forward if possible works
-Fast-forwards your branch if there are no conflicting commits; otherwise, merges.
+**Pull (fast-forward if possible)** fast-forwards your branch if there are no conflicting commits; otherwise, it merges.
 
 Example: Merge fallback when fast-forward not possible
 
 ### How pull with fast-forward only works
-Attempts to fast-forward. If not possible, no action is taken.
+**Pull (fast-forward only)** attempts to fast-forward. If not possible, no action is taken.
 
 ### How pull with rebase works
-Temporarily stashes your commits, pulls from remote, and replays your changes on top.
+**Pull (rebase)** temporarily stashes your commits, pulls from remote, and replays your changes on top.
 
 Rebase keeps commit history linear
 
@@ -5090,11 +5087,11 @@ Push without setting upstream via drag-and-drop
 ## Pull Requests in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/pull-requests/
-Description: Create, manage, and review pull requests in GitKraken Desktop. Supports GitHub, GitLab, Bitbucket, Azure DevOps, and includes templates, comments, and suggestions.
+Description: Create, filter, and merge pull requests on GitHub, GitLab, Bitbucket, and Azure DevOps in GitKraken Desktop, and open them for review in GitKraken Code Review.
 
 Last updated: December 2026
 
-Use this page to create, review, filter, comment on, and merge pull requests (PRs) in GitKraken Desktop on GitHub, GitLab, Bitbucket, and Azure DevOps. On GitHub, you also get GitHub Pull Request View, stacked pull requests, code suggestions, and in-app merge options. To review a pull request, you open it in GitKraken Code Review on GitKraken.dev.
+Create, filter, and merge pull requests (PRs) on GitHub, GitLab, Bitbucket, and Azure DevOps from GitKraken Desktop. On GitHub, you also get GitHub Pull Request View, stacked pull requests, code suggestions, and in-app merge options. To review a pull request, you open it in GitKraken Code Review on GitKraken.dev.
 
 ## Requirements and limits
 
@@ -5403,7 +5400,7 @@ Description: Use advanced filter syntax in GitKraken Desktop to find pull reques
 
 Last updated: March 2026
 
-This reference explains how to filter pull requests in GitKraken Desktop by title, author, assignee, branch, status, and other supported fields. Use it when you need to narrow large pull request lists quickly or want to know which filter operators work for GitHub and other hosted integrations.
+You can filter pull requests in GitKraken Desktop by title, author, assignee, branch, status, and other supported fields. GitHub supports the full set of filters, and GitLab, Bitbucket, Bitbucket Data Center, and Azure DevOps each support a subset.
 
 ***
 
@@ -5502,11 +5499,11 @@ GitKraken Desktop supports some—but not all—filter options across integratio
 ## Manage Git Submodules in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/submodules/
-Description: Learn how to add, update, and manage Git submodules in GitKraken Desktop, including how to track commits and enable automatic updates.
+Description: GitKraken Desktop adds, initializes, and updates Git submodules, changes the commit a parent repository points to, and can keep submodules up to date.
 
 Last updated: December 2026
 
-Use this page to add, update, initialize, and manage Git submodules in GitKraken Desktop when one repository needs to reference another repository at a fixed commit. You can also change the commit the parent repository points to and turn on automatic submodule updates.
+When one repository needs to reference another repository at a fixed commit, add it as a Git submodule in GitKraken Desktop and initialize, update, and manage it from the Submodules pane. You can also change the commit the parent repository points to and turn on automatic submodule updates.
 
 ## Requirements and limits
 
@@ -5645,11 +5642,11 @@ GitKraken Desktop does **not** support subtree workflows in-app.
 ## Manage Git Tags in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/tags/
-Description: Learn how to create, annotate, move, and share Git tags in GitKraken Desktop to mark releases and key commits.
+Description: Mark releases and key commits with Git tags in GitKraken Desktop, then annotate, push, move, or delete them from the Commit Graph or Left Panel.
 
 Last updated: December 2026
 
-Use this page to create, annotate, push, move, delete, and filter Git tags in GitKraken Desktop. Tags are useful when you want to mark releases, deployment points, or other important commits and then share or inspect those references from the commit graph or Left Panel.
+Git tags in GitKraken Desktop mark releases, deployment points, or other important commits, and you create, annotate, push, move, delete, and filter them from the Commit Graph or the Left Panel.
 
 ## Requirements and limits
 
@@ -5789,11 +5786,11 @@ Show or hide the Tags pane in the Left Panel
 ## Team View in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/team-view/
-Description: Learn how to use Team View in GitKraken Desktop to see branch activity, detect conflicts, and manage team visibility settings.
+Description: See which branch each teammate has checked out and which files they are changing with Team View in GitKraken Desktop, plus a warning where your edits overlap.
 
 Last updated: December 2026
 
-Use this page to monitor what teammates are currently working on in GitKraken Desktop so you can spot overlapping edits and potential conflicts earlier. Team View shows each teammate’s checked-out branch, local file changes, and activity status, and it is available on Advanced subscription tiers or higher.
+Team View in GitKraken Desktop shows each teammate’s checked-out branch, local file changes, and activity status, so you can spot overlapping edits and potential conflicts earlier.
 
 > **Note:** Team View is only available for Advanced subscription tiers or higher. See the [Teams](/gitkraken-desktop/teams/) page for more information on managing teams.
 
@@ -5880,14 +5877,14 @@ Take advantage of these additional collaboration tools:
 
 ---
 
-## GitKraken Terminal Guide
+## In-App Terminal in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/terminal/
-Description: Use the GitKraken Desktop in-app terminal to run Git commands in the open repository or worktree, manage terminal tabs, run coding agents manually, and customize shell preferences.
+Description: The GitKraken Desktop in-app terminal runs Git commands and coding agent CLIs in the open repository or worktree, with tabs, autocomplete, and shell settings.
 
 Last updated: December 2026
 
-Use this page to run commands in the open repository or worktree from the GitKraken Desktop in-app terminal. You can open several terminal tabs, use command and flag autocomplete, keep separate terminals for each worktree, run coding agents manually, and change the shell and terminal appearance.
+The in-app terminal in GitKraken Desktop, called GitKraken Terminal in earlier versions, runs commands in the open repository or worktree. You can open several terminal tabs, use command and flag autocomplete, keep separate terminals for each worktree, run coding agents manually, and change the shell and terminal appearance.
 
 ## Requirements and limits
 
@@ -6028,11 +6025,11 @@ Use the terminal to run common Git operations:
 ## Use GitKraken Desktop with Windows Subsystem for Linux (WSL 2)
 
 URL: https://help.gitkraken.com/gitkraken-desktop/windows-subsystem-for-linux/
-Description: Step-by-step guide to using GitKraken Desktop in WSL 2, including setup, installation, GUI support, known issues, and file system access.
+Description: Set up WSL 2 with WSLg, install GitKraken Desktop for Linux in it, and fix display, sign-in, and cross-file-system issues.
 
 Last updated: November 2026
 
-Use this page to install and run GitKraken Desktop inside Windows Subsystem for Linux 2 (WSL 2) when your repositories live on the Linux file system.
+Install and run GitKraken Desktop for Linux inside Windows Subsystem for Linux 2 (WSL 2) when your repositories live on the Linux file system. With WSLg, the app displays natively within Windows.
 
 ## Requirements and limits
 
@@ -6240,7 +6237,7 @@ Description: Create, switch, and manage Git worktrees in GitKraken Desktop to wo
 
 Last updated: November 2026
 
-Use this page to create, switch, lock, and remove Git worktrees in GitKraken Desktop when you need multiple branches checked out at the same time. Worktrees keep separate working directories while sharing the same repository history, which makes them useful for parallel feature work, testing, review workflows, and coding agent sessions.
+Git worktrees in GitKraken Desktop keep multiple branches checked out at the same time. You can create, switch, lock, and remove worktrees from the Left Panel. Worktrees keep separate working directories while sharing the same repository history, which makes them useful for parallel feature work, testing, review workflows, and coding agent sessions.
 
 If you use coding agents in GitKraken Desktop, the Agents view works with the same worktrees. See [Coding Agents in GitKraken Desktop](/gitkraken-desktop/agents/) for agent-specific setup, session management, and status details.
 
@@ -6398,11 +6395,11 @@ When you start a coding agent session from the [Agents view](/gitkraken-desktop/
 ## Workspaces in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/workspaces/
-Description: Learn how to create, manage, and share Cloud or Local Workspaces in GitKraken Desktop to organize and collaborate across repositories.
+Description: Group repositories into Local or Cloud Workspaces in GitKraken Desktop, run actions across them at once, and share Cloud Workspaces with your team.
 
 Last updated: December 2026
 
-Use this page to create Local or Cloud Workspaces in GitKraken Desktop so you can organize repositories, run multi-repository actions, review pull requests across a group of repos, and share workspace context with a team. Cloud Workspaces require connected integrations, while Local Workspaces stay on your machine until you convert them.
+A Workspace in GitKraken Desktop groups repositories so you can run multi-repository actions on them, such as fetch and pull. Cloud Workspaces require connected integrations, can be shared with your team, and show the group's pull requests in Launchpad, while Local Workspaces stay on your machine until you convert them.
 
 ## Requirements and limits
 
@@ -6657,14 +6654,14 @@ For details, see Microsoft's guide: [Change application connection & security po
 
 ---
 
-## GitKraken Launchpad Overview
+## GitKraken Launchpad in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/gitkraken-launchpad/
-Description: Learn how to track pull requests, issues, and WIPs using GitKraken Launchpad, including Personal and Team Views, integrations, filters, and saved views.
+Description: GitKraken Launchpad in GitKraken Desktop tracks your pull requests, issues, and WIPs, with Personal and Team Views, pinned and snoozed items, and saved views.
 
 Last updated: November 2026
 
-Use GitKraken Launchpad to monitor pull requests, issues, and works in progress (WIPs) across a selected Workspace or team. Use this page to open Launchpad, connect integrations, switch between Personal and Team Views, save filtered views, and check which features differ between Cloud and On-Premise environments.
+Use GitKraken Launchpad to monitor pull requests, issues, and works in progress (WIPs) across a selected Workspace or team. Launchpad opens from the **Launchpad** tab in the top-left corner of GitKraken Desktop and shows items from the integrations you connect in <kbd>Preferences > Integrations</kbd>.
 
 Launchpad displaying a list of unassigned reviewers, with a PR open for more details
 
@@ -6917,14 +6914,14 @@ Launchpad in On-Premise with limited cloud features
 
 ---
 
-## GitKraken AI Features Overview
+## GitKraken AI in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/gkd-gitkraken-ai/
-Description: Use GitKraken AI to generate commit messages, PR descriptions, and explanations of code changes. Customize your AI provider and prompts to fit your workflow.
+Description: GitKraken AI in GitKraken Desktop writes commit messages and pull request descriptions, explains commits and branches, and suggests merge conflict resolutions.
 
 Last updated: November 2026
 
-GitKraken AI in GitKraken Desktop helps developers generate commit messages, explain commits and branches, draft pull request text, resolve merge conflicts, and customize AI providers and prompts. Use this page to understand which AI workflows are available, when to use them, and which features require a paid GitKraken subscription.
+GitKraken AI in GitKraken Desktop helps developers generate commit messages, explain commits and branches, draft pull request text, resolve merge conflicts, and customize AI providers and prompts.
 
 > **Warning:** GitKraken AI requires a [paid GitKraken subscription](https://www.gitkraken.com/pricing?source=help_center&product=gitkraken).
 
@@ -7280,7 +7277,7 @@ Keep GitKraken AI on or turn it off
 ## Agent Workflows in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/desktop-agent-workflows/
-Description: Pages for running coding agents in GitKraken Desktop and reviewing, cleaning up, merging, and removing the work they leave behind.
+Description: Each coding agent in GitKraken Desktop runs in its own worktree, so you can review, clean up, and merge its work before you remove the worktree.
 
 Last updated: November 2026
 
@@ -7297,13 +7294,13 @@ Last updated: November 2026
 
 In GitKraken Desktop, each coding agent session runs on its own branch in its own Git worktree. The agent's changes stay separate from yours and show up in the Commit Graph like any other branch, where you can review them and undo them.
 
-  Use this page to run external coding agent CLIs, such as Claude Code, Codex CLI, Copilot CLI, Cursor CLI, Gemini CLI, or OpenCode, from inside GitKraken Desktop, and to create, monitor, and manage their sessions in the **Agents view**.
+  Run external coding agent CLIs, such as Claude Code, Codex CLI, Copilot CLI, Cursor CLI, Gemini CLI, or OpenCode, from inside GitKraken Desktop, and create, monitor, and manage their sessions in the **Agents view**.
 
 > **Note:** **On-premises note:** Which coding agents you can run depends on your security policy, network access, and the CLIs your organization allows. OpenCode and Gemini CLI can run in fully air-gapped environments when you point them to an internal model endpoint. Claude Code, Codex CLI, Copilot CLI, and Cursor CLI are also supported when your organization permits them and the required services are reachable from your environment.
 
 GitKraken Desktop with the Agents view open in the Left Panel, showing worktree cards next to the Commit Graph and a terminal running Claude Code.
 
-A **coding agent** is an external CLI that can work on code in a terminal session. In GitKraken Desktop, each **agent session** runs that CLI in its own [**worktree**](/gitkraken-desktop/worktrees/). The **Agents view** shows those worktrees as agent-focused cards so you can start parallel work, monitor progress, and switch back when an agent needs attention.
+A **coding agent** is an external CLI that can work on code in a terminal session. In GitKraken Desktop, each **agent session** runs that CLI in its own [**worktree**](/gitkraken-desktop/worktrees/). The **Agents view** (called Agent Sessions View in earlier versions) shows those worktrees as agent-focused cards so you can start parallel work, monitor progress, and switch back when an agent needs attention.
 
 GitKraken Desktop explicitly integrates with a set of supported coding agent CLIs. You can also run other coding agents manually in the embedded terminal, even if they do not appear in the coding agent configuration.
 
@@ -7744,11 +7741,11 @@ GitKraken Desktop uses hooks or plugins to receive agent status events, such as 
 ## Review and Undo AI Coding Agent Changes in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/review-and-undo-agent-changes/
-Description: See exactly what an AI coding agent changed in your Git repository and safely undo it in GitKraken Desktop with discard, reset, or revert.
+Description: See what an AI coding agent changed in your Git repository and undo it in GitKraken Desktop with discard, reset, or revert.
 
 Last updated: November 2026
 
-Use this page to see exactly what an AI coding agent changed in your repository and to undo those changes safely if something went wrong. It works with any agent that edits files in a Git repository. GitKraken Desktop reads the changes from Git, so it does not matter which agent made them.
+When an AI coding agent edits your repository, GitKraken Desktop shows what it changed and lets you discard, reset, or revert the work you do not want. GitKraken Desktop reads the changes from Git, so this works with any agent that edits files in a Git repository.
 
 ## Requirements and limits
 
@@ -7936,7 +7933,7 @@ Yes. Revert individual hunks, restore individual files, or use a **Soft** reset 
 ## Clean Up AI Coding Agent Commits Before Review in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/clean-up-agent-commits/
-Description: Turn a Claude Code or Codex agent's one giant commit, or a run of "fix stuff" commits, into a history a reviewer can follow in GitKraken Desktop. Use Commit Composer to regroup the changes with AI, or interactive rebase to squash, reorder and reword the commits by hand on every plan.
+Description: Regroup an AI coding agent's commits into a history a reviewer can follow in GitKraken Desktop, with Commit Composer or by hand with interactive rebase.
 
 Last updated: November 2026
 
@@ -8084,7 +8081,7 @@ Description: Merge two AI coding agents' branches in GitKraken Desktop, resolve 
 
 Last updated: November 2026
 
-Yes, GitKraken Desktop can help when two AI coding agents worked in separate worktrees and their branches now conflict. Its Merge Tool, with optional Auto-resolve with AI, resolves the conflicts one file at a time. You merge both branches into one integration branch, resolve each conflict in the Merge Tool, with or without Auto-resolve with AI, and then test the combined result before you open a pull request.
+When two AI coding agents work in separate worktrees and their branches conflict, you can combine their work in GitKraken Desktop. Merge both branches into one integration branch, resolve each conflicted file in the Merge Tool, by hand or with Auto-resolve with AI, and then test the combined result before you open a pull request.
 
 ## Requirements and limits
 
@@ -8223,7 +8220,7 @@ Description: See every worktree your coding agents left behind in one place in G
 
 Last updated: November 2026
 
-GitKraken Desktop shows all of a repository's worktrees in one place, including the ones your coding agents created, and lets you remove them with or without their branches. Use this page to find stale agent worktrees and orphaned branches, check whether their work was merged, and clean them up without losing work you meant to keep.
+GitKraken Desktop shows all of a repository's worktrees in one place, including the ones your coding agents created, and lets you remove them with or without their branches. Before you remove a stale agent worktree or an orphaned branch, check whether its work was merged so you do not lose work you meant to keep.
 
 ## Requirements and limits
 
@@ -8353,7 +8350,7 @@ Worktrees from agent sessions appear as cards in the Agents view, with the agent
 ## Git Provider Integrations in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/desktop-integrations-with-git-providers/
-Description: Pages for connecting GitKraken Desktop to GitHub, GitLab, Bitbucket, Azure DevOps, their self-hosted editions, and other Git hosts.
+Description: GitKraken Desktop connects to GitHub, GitLab, Bitbucket, Azure DevOps, their self-hosted editions, and any other Git host over HTTPS or SSH.
 
 Last updated: November 2026
 
@@ -8364,11 +8361,11 @@ Connect GitKraken Desktop to GitHub, GitLab, Bitbucket, Azure DevOps and their s
 ## GitHub Integration with GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/github-gitkraken-desktop/
-Description: Learn how to connect GitKraken Desktop with GitHub to sign in, clone repos, create pull requests, manage SSH keys, and use OAuth features.
+Description: The GitHub integration in GitKraken Desktop covers sign-in, cloning, SSH keys, and pull requests on GitHub.com, plus Pull Request View and multiple accounts.
 
 Last updated: December 2026
 
-Use this page to connect GitKraken Desktop to GitHub for sign-in, repository access, SSH setup, pull request work, and account management on GitHub.com. If repositories or remotes are missing after you connect, see [How to fix missing repositories or remotes](#how-to-fix-missing-repositories-or-remotes).
+Sign in to GitKraken Desktop with your GitHub account, then use the GitHub.com connection to clone your repositories, add SSH keys to GitHub, and create and merge pull requests. If repositories or remotes are missing after you connect, see [How to fix missing repositories or remotes](#how-to-fix-missing-repositories-or-remotes).
 
 ## Requirements and limits
 
@@ -8596,11 +8593,11 @@ With a Pro plan, you can also use [multiple profiles](/gitkraken-desktop/profile
 ## GitHub Enterprise Integration with GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/github-enterprise/
-Description: Connect GitKraken Desktop with your GitHub Enterprise Server to manage repos, pull requests, SSH keys, and profiles using OAuth or access tokens.
+Description: A personal access token connects GitKraken Desktop to GitHub Enterprise Server, so you can clone repos, add remotes, upload SSH keys, and create pull requests.
 
 Last updated: December 2026
 
-This page explains how to connect GitKraken Desktop to GitHub Enterprise Server so you can authenticate, browse repositories, manage remotes, upload SSH keys, and work with pull requests from one interface. Use it when setting up a self-hosted GitHub Enterprise Server connection or switching between enterprise accounts with profiles.
+To connect GitKraken Desktop to GitHub Enterprise Server, enter your server's host domain and a personal access token in <kbd>Preferences > Integrations</kbd>. Once connected, you can browse repositories when cloning, add remotes, upload SSH keys, and create and view pull requests, with one GitHub Enterprise Server account per profile.
 
 > **Note:** GitHub Enterprise Server integration is available on Advanced, Business, and Enterprise plans.
 
@@ -8698,11 +8695,11 @@ GitKraken supports one GitHub Enterprise Server account per profile. Use [multip
 ## GitLab Integration with GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/gitlab-gitkraken-desktop/
-Description: Connect GitKraken Desktop with GitLab to clone repositories, manage SSH keys, create pull requests, and streamline development with OAuth.
+Description: Connect GitLab.com to GitKraken Desktop through your GitKraken account to clone your GitLab repositories, upload SSH keys, and create pull requests.
 
 Last updated: December 2026
 
-Use this page to connect GitKraken Desktop to GitLab.com for repository access, SSH setup, clone and remote workflows, and pull request activity. On the Community plan, GitLab access is limited to public repositories, and you use profiles to work with more than 1 GitLab account.
+The GitLab.com integration in GitKraken Desktop lists your GitLab repositories when you clone and your forks when you add remotes, uploads SSH keys to GitLab, and lets you create and manage pull requests. On the Community plan, GitLab access is limited to public repositories, and you use profiles to work with more than 1 GitLab account.
 
 ## Requirements and limits
 
@@ -8815,7 +8812,7 @@ Description: Connect GitKraken Desktop with your GitLab Self-Managed server to m
 
 Last updated: December 2026
 
-Use this page to connect GitKraken Desktop to a GitLab Self-Managed server so you can authenticate with a personal access token, manage SSH keys, discover repositories, and work with pull requests in your self-hosted GitLab environment. This integration requires a Pro subscription tier or higher.
+With a personal access token, GitKraken Desktop connects to your GitLab Self-Managed server so you can clone from your self-hosted repository list, add remotes, upload SSH keys, and create or view pull requests. This integration requires a Pro subscription tier or higher.
 
 > **Note:** GitLab Self-Managed integration requires a [Pro subscription](https://www.gitkraken.com/pricing?source=help_center&product=gitkraken) tier or higher.
 
@@ -8872,7 +8869,7 @@ Once connected, GitKraken Desktop lets you clone from your self-hosted repositor
 
 > **Note:** GitKraken supports any version of GitLab Self-Managed released within the past year.
 
-> **Note:** **Use GitLab Self-Managed integration when:** your repositories live on a self-hosted GitLab server and you need PAT-based access. **Don't use the GitLab.com page when:** your environment requires self-managed host domains, self-hosted auth, or server-version compatibility checks.
+> **Note:** **Use GitLab Self-Managed integration when:** your repositories live on a self-hosted GitLab server and you need PAT-based access. **Do not use the GitLab.com integration when:** your environment requires self-managed host domains, self-hosted auth, or server-version compatibility checks.
 
 To authenticate:
 
@@ -8925,7 +8922,7 @@ Description: Connect GitKraken Desktop with Bitbucket to clone repositories, man
 
 Last updated: December 2026
 
-Use this page to connect GitKraken Desktop to Bitbucket.org for repository discovery, SSH setup, clone and remote workflows, and pull request activity.
+Bitbucket.org repositories and pull requests are available in GitKraken Desktop once you connect Bitbucket through your GitKraken account. You can then pick repositories from your Bitbucket list when you clone, see forks when you add remotes, set up SSH, and create and view pull requests.
 
 ## Requirements and limits
 
@@ -9056,7 +9053,7 @@ Description: Connect GitKraken Desktop to your Bitbucket Data Center server for 
 
 Last updated: December 2026
 
-Use this page to connect GitKraken Desktop to Bitbucket Data Center in a self-hosted environment so you can authenticate with a personal access token, configure SSH, clone repositories, and work with pull requests. This integration requires an Advanced subscription tier or higher.
+If your repositories live on a self-hosted Bitbucket Data Center server, connect GitKraken Desktop to it with a personal access token to clone from your repository list, add remotes, set up SSH, and create and view pull requests. This integration requires an Advanced subscription tier or higher.
 
 ## Requirements and limits
 
@@ -9178,7 +9175,7 @@ Description: Connect GitKraken Desktop to Azure DevOps to manage repositories, S
 
 Last updated: December 2026
 
-Use this page to connect GitKraken Desktop to Azure DevOps for repository access, pull request work, and SSH setup by using OAuth or a personal access token. The integration requires a Pro subscription or higher, and PAT authentication is the fallback when an Azure DevOps organization blocks third-party OAuth access.
+Connect GitKraken Desktop to Azure DevOps with OAuth or a personal access token for repository access, pull request work, and SSH setup. The integration requires a Pro subscription or higher, and PAT authentication is the fallback when an Azure DevOps organization blocks third-party OAuth access.
 
 ## Requirements and limits
 
@@ -9342,11 +9339,11 @@ If your Azure DevOps pull request does not appear in GitKraken Desktop:
 ## Installing Self-Signed Certificates for GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/self-signed-certificates/
-Description: Learn how to install a self-signed SSL certificate so GitKraken Desktop can recognize it. Follow step-by-step guides for Windows, macOS, and Linux.
+Description: Install a self-signed SSL certificate on Windows, macOS, or Linux so GitKraken Desktop trusts your private remote host, and fix common SSL errors.
 
 Last updated: November 2026
 
-Use this page to install a self-signed SSL certificate so GitKraken Desktop can trust a private or internally signed remote host. You export the certificate with a browser, add it to your system's trusted certificates, and fix the most common SSL errors.
+To let GitKraken Desktop trust a private or internally signed remote host, install its self-signed SSL certificate. You export the certificate with a browser, add it to your system's trusted certificates, and fix the most common SSL errors.
 
 ## Requirements and limits
 
@@ -9512,11 +9509,11 @@ For more help installing certificates on your operating system, see:
 ## Authentication with Other Git Hosts in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/authentication/
-Description: Learn how to authenticate with TFS, AWS CodeCommit, Google Cloud Source Repositories, and custom Git hosts using HTTPS or SSH in GitKraken Desktop.
+Description: Authenticate with TFS, AWS CodeCommit, Google Cloud Source Repositories, and custom Git hosts using HTTPS or SSH in GitKraken Desktop.
 
 Last updated: November 2026
 
-Use this page to authenticate GitKraken Desktop with Git hosts that do not have a dedicated integration page, including TFS, AWS CodeCommit, Google Cloud Source Repositories, and custom services. It covers HTTPS cloning, SSH key setup, SSH agent usage, proxy handling, and credential reset behavior.
+GitKraken Desktop authenticates with TFS, AWS CodeCommit, Google Cloud Source Repositories, and custom Git hosts over HTTPS or SSH. HTTPS is the default method, and SSH needs a key pair set up in <kbd>Preferences > SSH</kbd> before you clone.
 
 ## Requirements and limits
 
@@ -9555,7 +9552,7 @@ To use a local SSH agent instead of managing keys manually, enable **Use local S
 
 ## How HTTPS authentication works
 
-This is the default and most common method for interacting with remotes. It requires your Git username and password.
+HTTPS is the default and most common method for interacting with remotes. It requires your Git username and password.
 
 > **Note:** **Use HTTPS when:** you want the simplest setup and your host supports standard username/password or token-based HTTPS access. **Use SSH instead when:** your environment already relies on SSH keys or you want to avoid repeated HTTPS credential prompts.
 
@@ -9677,7 +9674,7 @@ Fixed:
 ## Issue Tracker Integrations in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/desktop-integrations-with-issue-trackers/
-Description: Pages for working with Jira, GitHub, GitLab, and Trello issues in GitKraken Desktop.
+Description: Preview, filter, create, and branch from Jira, GitHub, GitLab, and Trello issues in GitKraken Desktop.
 
 Last updated: November 2026
 
@@ -9688,11 +9685,11 @@ Bring Jira, GitHub, GitLab and Trello issues into GitKraken Desktop to preview, 
 ## GitKraken Desktop & Jira Issues Integration
 
 URL: https://help.gitkraken.com/gitkraken-desktop/jira/
-Description: Learn how to connect and manage Jira Issues in GitKraken Desktop. Preview, edit, and create issues, filter with JQL, and sync changes with Jira Cloud or Data Center.
+Description: Preview, edit, and create Jira Cloud and Jira Data Center issues in GitKraken Desktop, filter them with JQL, and create branches from them.
 
 Last updated: December 2026
 
-Use this page to connect GitKraken Desktop to Jira Cloud or Jira Data Center so you can preview, create, edit, filter, and branch from Jira issues alongside your repository work. Jira is view-only for Community users, while paid GitKraken subscriptions unlock the full issue management workflow.
+You can preview, create, edit, filter, and branch from Jira Cloud and Jira Data Center issues in GitKraken Desktop, alongside your repository work. Jira is view-only for Community users, while paid GitKraken subscriptions unlock the full issue management workflow.
 
 ## Requirements and limits
 
@@ -9733,7 +9730,7 @@ Use this page to connect GitKraken Desktop to Jira Cloud or Jira Data Center so 
 
 Set up the integration from the ISSUES section in the Left Panel or from <kbd>Preferences > Integrations</kbd>. If you do not see the ISSUES section, right-click any Left Panel header and enable it from the context menu.
 
-> **Note:** **Use Jira Cloud on this page when:** your organization uses Atlassian's hosted Jira authorization flow. **Use Jira Data Center instead when:** your team runs self-hosted Jira and needs PAT-based setup with Data Center-specific compatibility.
+> **Note:** **Use Jira Cloud when:** your organization uses Atlassian's hosted Jira authorization flow. **Use Jira Data Center instead when:** your team runs self-hosted Jira and needs PAT-based setup with Data Center-specific compatibility.
 
 Connecting Jira integration in GitKraken.
 
@@ -9823,11 +9820,11 @@ For deeper integration between Git and Jira, see [Git Integration for Jira](/git
 ## GitKraken Desktop & Jira Data Center Issues Integration
 
 URL: https://help.gitkraken.com/gitkraken-desktop/jira-data-center/
-Description: Learn how to connect Jira Data Center with GitKraken Desktop. Use Personal Access Tokens to manage, preview, create, and sync Jira issues from within your Git workflow.
+Description: GitKraken Desktop connects to Jira Data Center 8.4 or newer with a Personal Access Token, so you can preview, create, and manage Jira issues.
 
 Last updated: December 2026
 
-Use this page to connect GitKraken Desktop to Jira Data Center so you can preview, create, and manage Jira issues from the Left Panel. This integration requires an Advanced subscription tier or higher, supports Jira Data Center 8.4 or newer, and uses a Personal Access Token instead of the Jira Cloud authorization flow.
+Teams that run self-hosted Jira Data Center 8.4 or newer can preview, create, and manage Jira issues from the GitKraken Desktop Left Panel. The integration connects with a Personal Access Token instead of the Jira Cloud authorization flow and requires an Advanced subscription tier or higher.
 
 ## Requirements and limits
 
@@ -9904,11 +9901,11 @@ For more information on each feature, refer to the [Jira Cloud integration guide
 ## GitKraken Desktop + Git Integration for Jira
 
 URL: https://help.gitkraken.com/gitkraken-desktop/git-integration-for-jira/
-Description: Connect GitKraken Desktop with Git Integration for Jira to navigate commits and diffs directly from Jira issues, and open GitKraken from Jira for deeper Git context.
+Description: The Git Integration for Jira app links Jira Cloud and GitKraken Desktop, so you can open file diffs and commits in Jira and open GitKraken Desktop from Jira.
 
 Last updated: December 2026
 
-This page explains how GitKraken Desktop works with the [Git Integration for Jira](https://marketplace.atlassian.com/apps/4984/git-integration-for-jira?product=gitkraken&source=help_center) app so you can jump between Jira issues, commits, and file diffs. Use it when your team works in Jira Cloud and you want direct navigation between issue context and Git history.
+GitKraken Desktop works with the [Git Integration for Jira](https://marketplace.atlassian.com/apps/4984/git-integration-for-jira?product=gitkraken&source=help_center) app so you can jump between Jira issues, commits, and file diffs when your team works in Jira Cloud.
 
 ## Requirements and limits
 
@@ -9917,7 +9914,7 @@ This page explains how GitKraken Desktop works with the [Git Integration for Jir
 - Repository requirement: Set <kbd>Preferences &gt; Issue Tracker</kbd> to Jira Cloud for the relevant repository
 - Project requirement: A Jira project must be selected in the Left Panel
 - App dependency: The Git Integration for Jira app must be installed on the same Jira Cloud instance
-- Workflow scope: This page covers navigation between Jira, commits, and file diffs rather than general Jira issue management
+- Workflow scope: Navigation between Jira, commits, and file diffs rather than general Jira issue management
 
 ---
 
@@ -9959,11 +9956,11 @@ Open GitKraken from a Jira issue via Git Integration.
 ## GitKraken Desktop + GitHub Issues Integration
 
 URL: https://help.gitkraken.com/gitkraken-desktop/github-issues/
-Description: Learn how to connect GitKraken Desktop with GitHub Issues to manage, filter, preview, and create issues directly from your Git workflow.
+Description: GitHub Issues in GitKraken Desktop uses your GitHub connection to preview, create, edit, and filter GitHub.com issues and to create branches from them.
 
 Last updated: November 2026
 
-Use this page to connect GitKraken Desktop to GitHub Issues so you can preview, create, edit, filter, and branch from issues alongside your repository work. GitHub Issues uses the same GitHub integration connection, and Community users are limited to public repositories.
+Your GitHub.com issues appear in the GitKraken Desktop Left Panel, where you can preview, create, edit, and filter them and create a branch from any issue. GitHub Issues uses the same GitHub integration connection, and Community users are limited to public repositories.
 
 > **Note:** The GitHub Issues integration is limited to public repositories for Community users. To use all features, upgrade to a [paid GitKraken license](https://gitkraken.com/pricing?source=help_center&product=gitkraken).
 
@@ -10096,7 +10093,7 @@ Description: Connect GitKraken Desktop with GitHub Enterprise Server to preview,
 
 Last updated: December 2026
 
-This page explains how GitKraken Desktop connects to GitHub Enterprise Server Issues so you can preview, filter, and create issues alongside your repository work. Use it when you already work with GitHub Enterprise Server and want issue access inside GitKraken Desktop instead of switching to the web interface.
+After you connect GitKraken Desktop to GitHub Enterprise Server, the same connection lets you preview, filter, and create GitHub Enterprise Server issues alongside your repository work, without switching to the web interface. The issues integration requires GitHub Enterprise Server 2.20.24 or newer.
 
 > **Note:** The GitHub Enterprise Server Issues integration is view-only for Community users. To unlock full features, consider upgrading to a [paid GitKraken license](https://gitkraken.com/pricing?product=gitkraken&source=help_center).
 
@@ -10121,7 +10118,7 @@ This page explains how GitKraken Desktop connects to GitHub Enterprise Server Is
 
 The GitHub Enterprise Server integration and GitHub Enterprise Server Issues integration share the same connection.
 
-> **Note:** **Use GitHub Enterprise Server Issues in GitKraken Desktop when:** you want enterprise issue context beside your repository workflow after connecting the base integration. **Don't use this page when:** you still need to set up the underlying GitHub Enterprise Server authentication first.
+> **Note:** **Use GitHub Enterprise Server Issues in GitKraken Desktop when:** you want enterprise issue context beside your repository workflow after connecting the base integration. **Connect GitHub Enterprise Server first when:** you still need to set up the underlying GitHub Enterprise Server authentication.
 
 You can set up the integration from the ISSUES section in the Left Panel or from <kbd>Preferences > Integrations</kbd>.
 
@@ -10151,7 +10148,7 @@ Description: Connect GitKraken Desktop with GitLab to view, filter, and manage i
 
 Last updated: November 2026
 
-Use this page to connect GitKraken Desktop to GitLab Issues so you can preview, create, edit, filter, and branch from issues without leaving your Git workflow. GitLab Issues uses the same GitLab integration connection, and Community users are limited to public repositories.
+GitLab Issues in GitKraken Desktop lists your GitLab.com issues in the Left Panel, where you can preview, create, edit, and filter them and create a branch from an issue. It uses the same connection as the GitLab integration, and Community users are limited to public repositories.
 
 ## Requirements and limits
 
@@ -10282,11 +10279,11 @@ View GitLab issue on web.
 ## GitKraken Desktop + GitLab Self-Managed Issues Integration
 
 URL: https://help.gitkraken.com/gitkraken-desktop/gitlab-self-managed-issues/
-Description: Connect GitKraken with GitLab Self-Managed to preview, manage, and filter issues directly from your Git workflow.
+Description: GitKraken Desktop shows issues from GitLab Self-Managed 13.1 or newer in the Left Panel, view-only for Community users and editable on paid plans.
 
 Last updated: December 2026
 
-Use this page to connect GitKraken Desktop to GitLab Self-Managed Issues so you can preview, manage, filter, and branch from issues alongside your repository work. This integration shares the GitLab Self-Managed connection, requires GitLab Self-Managed 13.1 or newer, and is view-only for Community users.
+Issues from your GitLab Self-Managed instance load in the ISSUES section of the GitKraken Desktop Left Panel, where you can preview, filter, and open issue details. This integration shares the GitLab Self-Managed connection, requires GitLab Self-Managed 13.1 or newer, and is view-only for Community users.
 
 > **Note:** The GitLab Self-Managed Issues integration is view-only for Community users. To unlock all features, consider upgrading to a [paid GitKraken license](https://gitkraken.com/pricing?source=help_center&product=gitkraken).
 
@@ -10328,7 +10325,7 @@ To edit issues, create issue-based branches, or open issues in GitLab Self-Manag
 
 The GitLab Self-Managed and GitLab Self-Managed Issues integrations share the same connection.
 
-> **Note:** **Use GitLab Self-Managed Issues in GitKraken Desktop when:** you already have the self-managed GitLab integration connected and want issue workflows next to your repository work. **Don't use this page when:** you still need to configure the underlying self-managed GitLab connection first.
+> **Note:** **Use GitLab Self-Managed Issues in GitKraken Desktop when:** you already have the self-managed GitLab integration connected and want issue workflows next to your repository work. **Connect GitLab Self-Managed first when:** you still need to configure the underlying self-managed GitLab connection.
 
 Set up the integration from the ISSUES section in the Left Panel or from <kbd>Preferences > Integrations</kbd>.
 
@@ -10358,7 +10355,7 @@ Description: Connect GitKraken Desktop to Trello to preview, manage, and link ca
 
 Last updated: November 2026
 
-Use this page to connect GitKraken Desktop to Trello so you can preview, create, edit, filter, and branch from cards without leaving your Git workflow. Trello is view-only for Community users, while paid GitKraken subscriptions unlock the full card management workflow.
+The Trello integration in GitKraken Desktop shows your Trello cards in the Left Panel, where you can preview, create, edit, filter, and branch from them. Trello is view-only for Community users, while paid GitKraken subscriptions unlock the full card management workflow.
 
 ## Requirements and limits
 
@@ -10478,7 +10475,7 @@ Open Trello card in browser.
 ## Git Workflows and Extensions in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/desktop-git-workflows-and-extensions/
-Description: Pages for using Gitflow, Git LFS, commit signing, and GitHub Actions workflows with GitKraken Desktop.
+Description: GitKraken Desktop works with Gitflow, Git LFS, commit signing, and GitHub Actions workflows in your repositories.
 
 Last updated: November 2026
 
@@ -10489,11 +10486,11 @@ Use Gitflow, Git LFS, commit signing and GitHub Actions workflows with GitKraken
 ## Gitflow in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/git-flow/
-Description: Learn how to use Gitflow in GitKraken Desktop to manage features, releases, and hotfixes with organized branching workflows.
+Description: Initialize Gitflow in GitKraken Desktop, then start and finish feature, release, and hotfix branches, with tags created for releases and hotfixes.
 
 Last updated: November 2026
 
-Use this page to configure and run Gitflow in GitKraken Desktop when your team organizes work into feature, release, and hotfix branches.
+Gitflow in GitKraken Desktop organizes work into feature, release, and hotfix branches. Initialize it in <kbd>Preferences > Gitflow</kbd>, then start and finish Gitflow branches from the **GITFLOW** section of the Left Panel.
 
 ## Requirements and limits
 
@@ -10628,13 +10625,13 @@ Setting tag prefix.
 ## Using Git LFS in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/git-lfs/
-Description: Learn how to manage large files with Git LFS in GitKraken Desktop. Covers installation, initialization, configuration, and common troubleshooting.
+Description: Set up Git LFS in GitKraken Desktop to track large binary files, from installing Git and Git LFS to adding tracking patterns and fixing common problems.
 
 Last updated: December 2026
 
 ***
 
-Use this page to install, initialize, and manage Git LFS in GitKraken Desktop when your repository includes large binary files. It explains the Git, Git LFS, and GitKraken version requirements, how tracking patterns work, where LFS actions live in the UI, and common troubleshooting steps when LFS is missing or misconfigured.
+With Git and Git LFS installed, GitKraken Desktop can initialize Git LFS in a repository, track large binary files by pattern, and run LFS commands such as pull and prune from the toolbar. Tracking patterns live in the repository's `.gitattributes` file and apply only to new files unless you remove and re-add existing ones.
 
 ## Requirements and limits
 
@@ -10856,13 +10853,13 @@ Need more? Visit the [Git LFS GitHub](https://github.com/git-lfs/git-lfs).
 ## Sign Commits with GPG or SSH in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/commit-signing-with-gpg/
-Description: Learn how to verify your commits using GPG or SSH keys in GitKraken Desktop. Includes setup, configuration, and troubleshooting for Git commit signing.
+Description: Sign commits and tags in GitKraken Desktop with a GPG or SSH key, then add the public key to your hosting service so it shows your commits as verified.
 
 Last updated: November 2026
 
 ***
 
-Use this page to sign Git commits and tags in GitKraken Desktop with either GPG or SSH keys so hosting providers can verify your identity.
+GitKraken Desktop signs Git commits and tags with either GPG or SSH keys so hosting providers can verify your identity.
 
 ## Requirements and limits
 
@@ -11077,11 +11074,11 @@ Generating SSH key.
 ## Create and Manage GitHub Actions Workflows in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/github-actions/
-Description: Learn how to automate tasks with GitHub Actions in GitKraken Desktop. Covers creating, editing, and deleting workflow files directly in your repository.
+Description: Create, edit, and delete GitHub Actions workflows from GitKraken Desktop by committing the YAML files in your repository's .github/workflows directory.
 
 Last updated: November 2026
 
-GitHub Actions workflows in GitKraken Desktop are managed by editing the YAML files stored in your repository's `.github/workflows` directory. As of GitKraken Desktop 11.10, workflow management is no longer available from the Left Panel, so use this page when you need the current file-based workflow for creating, editing, or deleting Actions definitions.
+GitHub Actions workflows in GitKraken Desktop are managed by editing the YAML files stored in your repository's `.github/workflows` directory. As of GitKraken Desktop 11.10, workflow management is no longer available from the Left Panel, so you create, edit, and delete workflows by committing changes to those files.
 
 ## Requirements and limits
 
@@ -11147,7 +11144,7 @@ For workflow syntax, best practices, and advanced automation examples, visit the
 ## GitKraken Desktop On-Premise
 
 URL: https://help.gitkraken.com/gitkraken-desktop/desktop-on-premise/
-Description: Pages for installing, configuring, and upgrading GitKraken Self-Hosted Server, and for running GitKraken On-Premise Serverless.
+Description: Install, configure, and upgrade GitKraken Self-Hosted Server for GitKraken Desktop, or run the stand-alone GitKraken On-Premise Serverless edition instead.
 
 Last updated: November 2026
 
@@ -11158,11 +11155,11 @@ Run GitKraken Desktop in your own environment, with GitKraken Self-Hosted Server
 ## Set Up GitKraken Self-Hosted Server (On-Premise)
 
 URL: https://help.gitkraken.com/gitkraken-desktop/self-hosted/
-Description: Learn how to install and configure GitKraken On-Premise Self-Hosted Server, including system requirements, supported OS versions, and benefits for secure environments.
+Description: Check which GitKraken Desktop features, integrations, and AI options work in GitKraken On-Premise Self-Hosted Server, and the Linux server it needs.
 
 Last updated: December 2026
 
-Use this page to understand what GitKraken On-Premise Self-Hosted Server is, when to choose it, and what infrastructure it requires before installation.
+GitKraken On-Premise Self-Hosted Server is a version of GitKraken Desktop that operates entirely within your internal network, with a central server that handles authentication and license management. The server runs in Docker containers on a lightweight Linux server or virtual machine.
 
 ## Requirements and limits
 
@@ -11331,11 +11328,11 @@ To install Docker CE, the host system must meet Docker's requirements:
 ## Install GitKraken Self-Hosted Server with Docker
 
 URL: https://help.gitkraken.com/gitkraken-desktop/how-to-install-self-hosted/
-Description: Step-by-step guide to installing GitKraken Self-Hosted Server on CentOS, Ubuntu, or RHEL7 using Docker and Docker Compose.
+Description: Install GitKraken Self-Hosted Server with Docker and Docker Compose on CentOS, Ubuntu, or RHEL7, including servers without internet access.
 
 Last updated: December 2026
 
-Use this page to install GitKraken Self-Hosted Server on a Linux host with Docker and Docker Compose. It covers the initial server setup flow, offline installation notes, and platform-specific Docker installation steps for CentOS, Ubuntu, and RHEL7 before you bring the GitKraken services online.
+GitKraken Self-Hosted Server runs on a Linux host with Docker and Docker Compose. You install Docker CE on CentOS, Ubuntu, or RHEL7, with or without internet access, then load the GitKraken Self-Hosted images and start the server.
 
 ## Requirements and limits
 
@@ -11715,15 +11712,15 @@ sudo /usr/local/bin/docker-compose up
 ## Configure GitKraken Self-Hosted Server (LDAP, SMTP, and Super User)
 
 URL: https://help.gitkraken.com/gitkraken-desktop/configure-self-managed/
-Description: Step-by-step instructions to configure GitKraken Self-Hosted Server. Set up licensing, LDAP authentication, SMTP server, and Super User access.
+Description: Set up GitKraken Self-Hosted Server after installation with a license, Built-in or LDAP authentication, SMTP if you use Built-in, and a Super User account.
 
 Last updated: December 2026
 
-Use this page to complete the first-time configuration of GitKraken Self-Hosted Server after installation. It covers license upload, authentication mode selection, LDAP setup, SMTP settings, Super User creation, and initial user-management steps needed before the server is ready for administrators and users.
+After installation, you configure GitKraken Self-Hosted Server in a browser: upload the license, choose Built-in or LDAP authentication, set up an SMTP server if you use Built-in authentication, and create the Super User account. When you save, the Manage Users screen opens so you can add users.
 
 ## Requirements and limits
 
-- Use this page after the GitKraken Self-Hosted Server installation is already running and reachable in a browser.
+- Prerequisite: The GitKraken Self-Hosted Server installation is running and reachable in a browser.
 - A valid Self-Hosted license file is required before configuration can be completed.
 - Choose either Built-in authentication or LDAP; SMTP is required unless you use LDAP authentication.
 - The Super User account manages the server, does not consume a user license, and cannot sign in to GitKraken Desktop directly.
@@ -11850,11 +11847,11 @@ Modify user registration settings
 ## Upgrade GitKraken Self-Hosted Server (Docker & Client Instructions)
 
 URL: https://help.gitkraken.com/gitkraken-desktop/upgrade-enterprise/
-Description: Step-by-step guide to upgrading GitKraken Self-Hosted Server, Docker images, client installers, and license file—including how to reset the Super User password.
+Description: Upgrade GitKraken Self-Hosted Server with Docker, update client installers and the license file, and reset the Super User password.
 
 Last updated: March 2026
 
-Use this page to upgrade GitKraken Self-Hosted Server, client installers, and license files when your deployment runs on Docker. It also covers the Super User password reset flow, so administrators can handle both standard upgrades and recovery tasks from the same procedure.
+Upgrading GitKraken Self-Hosted Server on Docker means replacing the server images, the client installers, and the license file. You can also reset the Super User password with the `SUPER_USER_RESET` environment variable in `docker-compose.yml`.
 
 > **Note:** GitKraken Desktop Self-Hosted and On-Premise Serverless versions are sold separately from standard subscriptions. To purchase, see our [On-Premise Pricing](https://www.gitkraken.com/git-client/on-premise-pricing?source=help_center&product=gitkraken) page.
 
@@ -11994,11 +11991,11 @@ Use the License tab to upload a new license file.
 ## GitKraken On-Premise Serverless (Stand-Alone) Setup
 
 URL: https://help.gitkraken.com/gitkraken-desktop/serverless/
-Description: Learn how to install, license, and run GitKraken On-Premise Serverless on Windows, macOS, and Linux in offline or secure environments.
+Description: Install GitKraken On-Premise Serverless on Windows, macOS, or Linux and activate it with a .dat license file in offline or tightly controlled environments.
 
 Last updated: November 2026
 
-Use this page to install and license GitKraken On-Premise Serverless, also called GitKraken Stand-Alone, when your team works in offline or tightly controlled environments.
+GitKraken On-Premise Serverless, also called GitKraken Stand-Alone, is the edition of GitKraken Desktop for teams that work in offline or tightly controlled environments. You install it without a server or an account, and you activate it by loading a `.dat` license file at first launch.
 
 ## Requirements and limits
 
@@ -12266,7 +12263,7 @@ Update your license manually from the client footer.
 ## Known Issues in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/desktop-known-issues/
-Description: Pages for troubleshooting GitKraken Desktop: error logs, performance fixes, and common issues.
+Description: When something breaks in GitKraken Desktop, check the error logs, try the performance fixes, or look up the fix for a common issue.
 
 Last updated: November 2026
 
@@ -12274,21 +12271,21 @@ Find error logs, performance fixes and solutions to common GitKraken Desktop pro
 
 ---
 
-## View and Submit Error Logs
+## View and Submit Error Logs in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/error-logs/
-Description: Learn how to access GitKraken Desktop error logs to troubleshoot issues and send diagnostics to support.
+Description: Open the GitKraken Desktop error log from the Help menu or the Command Palette to see recent error toasts and send them to support.
 
 Last updated: November 2026
 
-This page explains how to view recent GitKraken Desktop error logs so you can troubleshoot problems and share diagnostics with support. Use it when you see red error toasts in the app, need the underlying log text for a ticket, or want to capture recent failure details before reproducing an issue again.
+GitKraken Desktop error logs list the most recent error toasts, so you can troubleshoot a problem or send the details to support. Open them from **Help > Support > View Error Logs** or the Command Palette when you see a red error toast or need the log text for a support ticket.
 
 ## Requirements and limits
 
 - Error logs contain the most recent GitKraken Desktop error toasts, not a full application log history.
 - You can open error logs from the Help menu or the Command Palette.
 - Include the log contents when contacting support so the issue can be investigated faster.
-- Use this page for error toasts specifically; other diagnostics may live in separate log views.
+- Error logs cover error toasts specifically; other diagnostics may live in separate log views.
 
 ## How to open error logs in GitKraken Desktop
 
@@ -12303,7 +12300,7 @@ You can also search for "error log" in the Command Palette.
 
 ## What the error log contains
 
-This will open a text file with a list of the most recent error toasts, which are the red notifications that appear in the upper-right corner of GitKraken Desktop.
+**View Error Logs** opens a text file with a list of the most recent error toasts, which are the red notifications that appear in the upper-right corner of GitKraken Desktop.
 
 ## How to send error logs to support
 
@@ -12318,7 +12315,7 @@ Description: Troubleshoot and fix performance issues in GitKraken Desktop with m
 
 Last updated: December 2026
 
-Use this page to diagnose slow or unresponsive behavior in GitKraken Desktop, especially in large or complex repositories. It focuses on practical fixes such as repository maintenance, graph-size limits, auto-fetch changes, branch cleanup, LFS cleanup, and build verification for macOS systems.
+GitKraken Desktop can become slow or unresponsive in large or complex repositories. Repository maintenance, a lower graph-size limit, disabling auto-fetch, branch cleanup, and LFS cleanup can improve responsiveness, and on macOS you can check that the installed build matches your chip.
 
 ## Requirements and limits
 
@@ -12383,11 +12380,11 @@ Check your version from the GitKraken menu.
 
 3. **If it doesn’t match,** [download the correct version](https://www.gitkraken.com/download) and reinstall.
 
-> **Note:** Performance issues may also be impacted by file system speed, antivirus scanning, or external integrations. If the above steps don’t help, reach out to [GitKraken support](https://help.gitkraken.com/gitkraken-desktop/contact-support/).
+> **Note:** Performance issues may also be impacted by file system speed, antivirus scanning, or external integrations. If the steps do not help, reach out to [GitKraken support](https://help.gitkraken.com/gitkraken-desktop/contact-support/).
 
 ---
 
-## GitKraken Desktop – Common Issues and Fixes
+## Common Issues and Fixes in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/common-issues/
 Description: Troubleshoot common GitKraken Desktop problems, including login errors, GitHub integrations, performance issues, and the Git version GitKraken Desktop runs.
@@ -12396,7 +12393,7 @@ Last updated: November 2026
 
 ***
 
-Use this page to troubleshoot common GitKraken Desktop problems related to licensing, integrations, SSH, WSL, platform-specific behavior, and known error messages. For the most frequent fixes, start with the Quick Start checklist.
+When GitKraken Desktop does not recognize your license, shows a 1000-series integration error, clones over HTTPS instead of SSH, or does not launch in WSL, try the matching fix before you contact GitKraken Support. For the most frequent fixes, start with the Quick Start checklist.
 
 ## Requirements and limits
 
@@ -12590,7 +12587,7 @@ If the problem persists, report it to [GitKraken Support](https://help.gitkraken
 
 ## How to fix 1000-series integration errors
 
-These integration errors have the following codes:
+The 1000-series integration errors in GitKraken Desktop have the following codes:
 - 1002
 - 1003
 - 1005
@@ -12673,19 +12670,18 @@ sudo rm /usr/local/bin/gk
 
 ---
 
-## GitKraken Desktop – Data Security and Storage Practices
+## Data Security and Storage Practices in GitKraken Desktop
 
 URL: https://help.gitkraken.com/gitkraken-desktop/gkc-security/
-Description: Learn how GitKraken Desktop collects, transmits, and stores user and repository data securely. Includes encryption methods, data storage locations, and compliance details.
+Description: Check what data GitKraken cloud services collect, where each service stores it, how it is encrypted, and how to request the SOC 2 report.
 
 Last updated: November 2026
 
-This page explains GitKraken Desktop data security and storage practices, including what information GitKraken services collect, how that data is secured in transit and at rest, and how SOC 2 report access works. Use it when reviewing security posture, storage locations, or compliance-related documentation for GitKraken Desktop.
+The GitKraken cloud services that GitKraken Desktop uses encrypt the data they collect with TLS in transit and with AES-256 at rest. GitKraken is SOC 2 certified, and Business and Enterprise customers can request the SOC 2 report through the Trust Center.
 
 ## Requirements and limits
 
-- This page summarizes GitKraken cloud-service data handling and storage practices; it is not a product configuration guide.
-- Security details vary by service, so use the table below for service-specific storage and encryption information.
+- Security details vary by service, so use the table for service-specific storage and encryption information.
 - Data in transit is secured with TLS across the listed services.
 - SOC 2 reports are available only to Business and Enterprise customers and require a signed MNDA through the Trust Center.
 
@@ -13273,14 +13269,14 @@ _"A special agent with a license to commit."_
 
 ---
 
-## System Requirements
+## System Requirements for GitKraken Self-Hosted
 
 URL: https://help.gitkraken.com/gitkraken-desktop/system-requirements/
-Description: Minimum requirements for GitKraken Self-Hosted servers
+Description: GitKraken Self-Hosted needs a Linux server with Docker CE support, at least 2 CPU cores, 4 GB of RAM, and 5 GB of disk space.
 
 Last updated: March 2026
 
-Use this page to confirm the minimum server resources and supported Linux distributions for GitKraken Self-Hosted before deployment. It summarizes the CPU, memory, storage, and Docker-host operating system requirements you need to validate before starting an installation or upgrade.
+GitKraken Self-Hosted runs on a Linux server with Docker CE support and needs at least 2 CPU cores, 4 GB of RAM, and 5 GB of disk space. Check these minimums and the supported CentOS, Ubuntu, and Red Hat Enterprise Linux versions before you install or upgrade.
 
 **Requirements summary**
 - Deployment target: GitKraken Self-Hosted server
@@ -13288,8 +13284,8 @@ Use this page to confirm the minimum server resources and supported Linux distri
 - Minimum RAM: 4 GB
 - Minimum disk space: 5 GB
 - Host requirement: Linux server with Docker CE support
-- Supported Linux families on this page: CentOS, Ubuntu, and Red Hat Enterprise Linux
-- Legacy note: Some Ubuntu versions listed below are legacy Docker-era requirements and are no longer officially supported upstream
+- Supported Linux families: CentOS, Ubuntu, and Red Hat Enterprise Linux
+- Legacy note: Some Ubuntu versions listed are legacy Docker-era requirements and are no longer officially supported upstream
 
 ---
 
