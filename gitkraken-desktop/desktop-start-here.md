@@ -1,6 +1,8 @@
 ---
 title: "Start Here with GitKraken Desktop"
-description: "Start here to learn the GitKraken Desktop interface, profiles, preferences, integrations, teams, themes, and the beginner Git guide."
+description: "Get to know the GitKraken Desktop interface, set up profiles, preferences, and integrations, and pick up Git basics with the beginner guide."
+post_date: "2026-11-11 04:13:05"
+post_excerpt: "Get to know the GitKraken Desktop interface, set up profiles, preferences, and integrations, and pick up Git basics with the beginner guide."
 product: GitKraken Desktop
 feature: Start Here
 content_type: overview
@@ -25,8 +27,9 @@ custom_fields:
     card_icon: "rocket"
     card_color: "purple"
     card_description: "Interface, profiles, preferences, integrations and the beginner Git guide"
+    rank_math_description: "Get to know the GitKraken Desktop interface, set up profiles, preferences, and integrations, and pick up Git basics with the beginner guide."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
-Learn the GitKraken Desktop interface, set up profiles, preferences and integrations, and pick up the basics with the beginner guide.
+Start with the GitKraken Desktop interface, then set up your profiles, preferences, and integrations and work through the beginner Git guide.

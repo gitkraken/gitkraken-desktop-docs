@@ -1,6 +1,8 @@
 ---
-title: System Requirements
-description: Minimum requirements for GitKraken Self-Hosted servers
+title: System Requirements for GitKraken Self-Hosted
+description: "GitKraken Self-Hosted needs a Linux server with Docker CE support, at least 2 CPU cores, 4 GB of RAM, and 5 GB of disk space."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "GitKraken Self-Hosted needs a Linux server with Docker CE support, at least 2 CPU cores, 4 GB of RAM, and 5 GB of disk space."
 product: GitKraken Self-Hosted
 feature: System Requirements
 content_type: reference
@@ -17,10 +19,12 @@ llms_include: true
 tags: [system-requirements, self-hosted, docker, ports, storage]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    rank_math_description: "GitKraken Self-Hosted needs a Linux server with Docker CE support, at least 2 CPU cores, 4 GB of RAM, and 5 GB of disk space."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-Use this page to confirm the minimum server resources and supported Linux distributions for GitKraken Self-Hosted before deployment. It summarizes the CPU, memory, storage, and Docker-host operating system requirements you need to validate before starting an installation or upgrade.
+GitKraken Self-Hosted runs on a Linux server with Docker CE support and needs at least 2 CPU cores, 4 GB of RAM, and 5 GB of disk space. Check these minimums and the supported CentOS, Ubuntu, and Red Hat Enterprise Linux versions before you install or upgrade.
 
 **Requirements summary**
 - Deployment target: GitKraken Self-Hosted server
@@ -28,8 +32,8 @@ Use this page to confirm the minimum server resources and supported Linux distri
 - Minimum RAM: 4 GB
 - Minimum disk space: 5 GB
 - Host requirement: Linux server with Docker CE support
-- Supported Linux families on this page: CentOS, Ubuntu, and Red Hat Enterprise Linux
-- Legacy note: Some Ubuntu versions listed below are legacy Docker-era requirements and are no longer officially supported upstream
+- Supported Linux families: CentOS, Ubuntu, and Red Hat Enterprise Linux
+- Legacy note: Some Ubuntu versions listed are legacy Docker-era requirements and are no longer officially supported upstream
 
 ---
 

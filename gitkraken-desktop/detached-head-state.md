@@ -1,6 +1,8 @@
 ---
 title: Detached HEAD in GitKraken Desktop
-description: Learn how to safely enter, work in, and exit detached HEAD state in GitKraken Desktop. Includes recovery tips and commit preservation.
+description: "Enter, work in, and exit detached HEAD state in GitKraken Desktop, keep the commits you make there, and recover them if you switch branches too early."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Enter, work in, and exit detached HEAD state in GitKraken Desktop, keep the commits you make there, and recover them if you switch branches too early."
 product: GitKraken Desktop
 feature: Detached HEAD
 content_type: how-to
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "git-commit"
     card_color: "blue"
     card_description: "Work in and leave detached HEAD safely"
+    rank_math_description: "Enter, work in, and exit detached HEAD state in GitKraken Desktop, keep the commits you make there, and recover them if you switch branches too early."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to enter, work in, and recover from detached HEAD state in GitKraken Desktop when you need to inspect or test a specific commit without switching a branch pointer. It explains how to preserve commits created in detached HEAD state and how to recover lost work if you switch branches too early.
+Checking out a specific commit instead of a branch in GitKraken Desktop puts the repository in detached HEAD state, so you can inspect or test that commit. Commits you make there are not attached to any branch until you create one, and if you switch branches first, you may be able to recover them with **Undo** or `git reflog`.
 
 ## Requirements and limits
 

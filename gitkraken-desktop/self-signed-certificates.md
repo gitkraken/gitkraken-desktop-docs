@@ -1,6 +1,8 @@
 ---
 title: Installing Self-Signed Certificates for GitKraken Desktop
-description: Learn how to install a self-signed SSL certificate so GitKraken Desktop can recognize it. Follow step-by-step guides for Windows, macOS, and Linux.
+description: "Install a self-signed SSL certificate on Windows, macOS, or Linux so GitKraken Desktop trusts your private remote host, and fix common SSL errors."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Install a self-signed SSL certificate on Windows, macOS, or Linux so GitKraken Desktop trusts your private remote host, and fix common SSL errors."
 product: GitKraken Desktop
 feature: Self-Signed Certificates
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "certificate"
     card_color: "blue"
     card_description: "Trust a self-signed certificate on Windows, macOS and Linux"
+    rank_math_description: "Install a self-signed SSL certificate on Windows, macOS, or Linux so GitKraken Desktop trusts your private remote host, and fix common SSL errors."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to install a self-signed SSL certificate so GitKraken Desktop can trust a private or internally signed remote host. You export the certificate with a browser, add it to your system's trusted certificates, and fix the most common SSL errors.
+To let GitKraken Desktop trust a private or internally signed remote host, install its self-signed SSL certificate. You export the certificate with a browser, add it to your system's trusted certificates, and fix the most common SSL errors.
 
 ## Requirements and limits
 

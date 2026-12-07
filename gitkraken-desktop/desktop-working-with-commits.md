@@ -1,6 +1,8 @@
 ---
 title: "Working with Commits in GitKraken Desktop"
-description: "Pages for staging, squashing, stashing, searching, and undoing commits in GitKraken Desktop."
+description: "Stage files, stash changes, and squash, search, or undo commits in GitKraken Desktop."
+post_date: "2026-11-11 04:13:05"
+post_excerpt: "Stage files, stash changes, and squash, search, or undo commits in GitKraken Desktop."
 product: GitKraken Desktop
 feature: Working with Commits
 content_type: overview
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "git-commit"
     card_color: "green"
     card_description: "Stage, squash, stash, search and undo commits"
+    rank_math_description: "Stage files, stash changes, and squash, search, or undo commits in GitKraken Desktop."
 ---
 
 <kbd>Last updated: November 2026</kbd>

@@ -1,6 +1,8 @@
 ---
 title: "Agent Workflows in GitKraken Desktop"
-description: "Pages for running coding agents in GitKraken Desktop and reviewing, cleaning up, merging, and removing the work they leave behind."
+description: "Each coding agent in GitKraken Desktop runs in its own worktree, so you can review, clean up, and merge its work before you remove the worktree."
+post_date: "2026-11-11 04:13:05"
+post_excerpt: "Each coding agent in GitKraken Desktop runs in its own worktree, so you can review, clean up, and merge its work before you remove the worktree."
 product: GitKraken Desktop
 feature: Agent Workflows
 content_type: overview
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "robot"
     card_color: "purple"
     card_description: "Run coding agents in worktrees, then review, clean up and merge their work"
+    rank_math_description: "Each coding agent in GitKraken Desktop runs in its own worktree, so you can review, clean up, and merge its work before you remove the worktree."
 ---
 
 <kbd>Last updated: November 2026</kbd>

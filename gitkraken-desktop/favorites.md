@@ -1,6 +1,8 @@
 ---
 title: Manage Favorite Repositories in GitKraken Desktop
-description: Learn how to favorite repositories in GitKraken Desktop for quick access via the Repo Management tab, dropdown menu, or shortcut keys.
+description: "Star a repository in the GitKraken Desktop Repo Management tab to add it to Favorites, and switch to up to 9 favorites with keyboard shortcuts."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Star a repository in the GitKraken Desktop Repo Management tab to add it to Favorites, and switch to up to 9 favorites with keyboard shortcuts."
 product: GitKraken Desktop
 feature: Favorites
 content_type: how-to
@@ -25,6 +27,7 @@ custom_fields:
     card_icon: "star"
     card_color: "amber"
     card_description: "Quick access to the repositories you use most"
+    rank_math_description: "Star a repository in the GitKraken Desktop Repo Management tab to add it to Favorites, and switch to up to 9 favorites with keyboard shortcuts."
 ---
 <kbd>Last updated: November 2026</kbd>
 

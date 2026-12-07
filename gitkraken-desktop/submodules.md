@@ -1,6 +1,8 @@
 ---
 title: Manage Git Submodules in GitKraken Desktop
-description: Learn how to add, update, and manage Git submodules in GitKraken Desktop, including how to track commits and enable automatic updates.
+description: "GitKraken Desktop adds, initializes, and updates Git submodules, changes the commit a parent repository points to, and can keep submodules up to date."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "GitKraken Desktop adds, initializes, and updates Git submodules, changes the commit a parent repository points to, and can keep submodules up to date."
 product: GitKraken Desktop
 feature: Submodules
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "folders"
     card_color: "amber"
     card_description: "Add, update and track Git submodules"
+    rank_math_description: "GitKraken Desktop adds, initializes, and updates Git submodules, changes the commit a parent repository points to, and can keep submodules up to date."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to add, update, initialize, and manage Git submodules in GitKraken Desktop when one repository needs to reference another repository at a fixed commit. You can also change the commit the parent repository points to and turn on automatic submodule updates.
+When one repository needs to reference another repository at a fixed commit, add it as a Git submodule in GitKraken Desktop and initialize, update, and manage it from the Submodules pane. You can also change the commit the parent repository points to and turn on automatic submodule updates.
 
 ## Requirements and limits
 

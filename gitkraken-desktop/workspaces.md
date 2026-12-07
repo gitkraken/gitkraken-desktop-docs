@@ -1,6 +1,8 @@
 ---
 title: Workspaces in GitKraken Desktop
-description: Learn how to create, manage, and share Cloud or Local Workspaces in GitKraken Desktop to organize and collaborate across repositories.
+description: "Group repositories into Local or Cloud Workspaces in GitKraken Desktop, run actions across them at once, and share Cloud Workspaces with your team."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Group repositories into Local or Cloud Workspaces in GitKraken Desktop, run actions across them at once, and share Cloud Workspaces with your team."
 product: GitKraken Desktop
 feature: Workspaces
 content_type: how-to
@@ -22,10 +24,11 @@ custom_fields:
     nav_order: 80
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Group repositories into Local or Cloud Workspaces in GitKraken Desktop, run actions across them at once, and share Cloud Workspaces with your team."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to create Local or Cloud Workspaces in GitKraken Desktop so you can organize repositories, run multi-repository actions, review pull requests across a group of repos, and share workspace context with a team. Cloud Workspaces require connected integrations, while Local Workspaces stay on your machine until you convert them.
+A Workspace in GitKraken Desktop groups repositories so you can run multi-repository actions on them, such as fetch and pull. Cloud Workspaces require connected integrations, can be shared with your team, and show the group's pull requests in Launchpad, while Local Workspaces stay on your machine until you convert them.
 
 ## Requirements and limits
 

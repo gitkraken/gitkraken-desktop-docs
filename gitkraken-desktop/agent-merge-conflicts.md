@@ -1,6 +1,8 @@
 ---
 title: Resolve Merge Conflicts Between AI Agent Branches in GitKraken Desktop
 description: Merge two AI coding agents' branches in GitKraken Desktop, resolve conflicts with the Merge Tool or Auto-resolve with AI, and test the combined result.
+post_date: "2026-11-02 14:52:18"
+post_excerpt: "Merge two AI coding agents' branches in GitKraken Desktop, resolve conflicts with the Merge Tool or Auto-resolve with AI, and test the combined result."
 product: GitKraken Desktop
 feature: Agent Merge Conflicts
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "git-merge"
     card_color: "purple"
     card_description: "Merge two agents' branches and resolve conflicts"
+    rank_math_description: "Merge two AI coding agents' branches in GitKraken Desktop, resolve conflicts with the Merge Tool or Auto-resolve with AI, and test the combined result."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Yes, GitKraken Desktop can help when two AI coding agents worked in separate worktrees and their branches now conflict. Its Merge Tool, with optional Auto-resolve with AI, resolves the conflicts one file at a time. You merge both branches into one integration branch, resolve each conflict in the Merge Tool, with or without Auto-resolve with AI, and then test the combined result before you open a pull request.
+When two AI coding agents work in separate worktrees and their branches conflict, you can combine their work in GitKraken Desktop. Merge both branches into one integration branch, resolve each conflicted file in the Merge Tool, by hand or with Auto-resolve with AI, and then test the combined result before you open a pull request.
 
 ## Requirements and limits
 

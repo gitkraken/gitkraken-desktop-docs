@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop Command Palette | Fast Actions & Navigation
-description: Discover how to use the Command Palette in GitKraken Desktop to quickly run commands, open files, switch repos, and customize settings with shortcuts.
+title: GitKraken Desktop Command Palette
+description: "The Command Palette in GitKraken Desktop runs commands, opens files and repositories, checks out branches, and applies stashes without leaving the keyboard."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "The Command Palette in GitKraken Desktop runs commands, opens files and repositories, checks out branches, and applies stashes without leaving the keyboard."
 product: GitKraken Desktop
 feature: Command Palette
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "command"
     card_color: "purple"
     card_description: "Run commands, open files and switch repos from the keyboard"
+    rank_math_description: "The Command Palette in GitKraken Desktop runs commands, opens files and repositories, checks out branches, and applies stashes without leaving the keyboard."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to run GitKraken Desktop actions from the Command Palette when you want a keyboard-first workflow for commands, files, repositories, worktrees, and settings. It explains how to open the palette, what command categories are available, and when it is faster than navigating the UI directly.
+Open the Command Palette in GitKraken Desktop with <kbd>Ctrl/⌘ + P</kbd> to run commands, open files and repositories, check out branches, and change settings from the keyboard. Results filter as you type, and <kbd>Enter</kbd> runs the selected item.
 
 ## Requirements and limits
 

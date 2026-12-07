@@ -1,6 +1,8 @@
 ---
 title: GitKraken Desktop + Git Integration for Jira
-description: Connect GitKraken Desktop with Git Integration for Jira to navigate commits and diffs directly from Jira issues, and open GitKraken from Jira for deeper Git context.
+description: "The Git Integration for Jira app links Jira Cloud and GitKraken Desktop, so you can open file diffs and commits in Jira and open GitKraken Desktop from Jira."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "The Git Integration for Jira app links Jira Cloud and GitKraken Desktop, so you can open file diffs and commits in Jira and open GitKraken Desktop from Jira."
 product: Git Integration for Jira
 feature: GitKraken Desktop Integration
 content_type: how-to
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "link"
     card_color: "green"
     card_description: "Move between Jira issues and GitKraken Desktop"
+    rank_math_description: "The Git Integration for Jira app links Jira Cloud and GitKraken Desktop, so you can open file diffs and commits in Jira and open GitKraken Desktop from Jira."
 ---
 
 <kbd>Last updated: December 2026</kbd>
 
-This page explains how GitKraken Desktop works with the <a href="https://marketplace.atlassian.com/apps/4984/git-integration-for-jira?product=gitkraken&source=help_center" target="_blank">Git Integration for Jira</a> app so you can jump between Jira issues, commits, and file diffs. Use it when your team works in Jira Cloud and you want direct navigation between issue context and Git history.
+GitKraken Desktop works with the <a href="https://marketplace.atlassian.com/apps/4984/git-integration-for-jira?product=gitkraken&source=help_center" target="_blank">Git Integration for Jira</a> app so you can jump between Jira issues, commits, and file diffs when your team works in Jira Cloud.
 
 ## Requirements and limits
 
@@ -38,7 +41,7 @@ This page explains how GitKraken Desktop works with the <a href="https://marketp
 - Repository requirement: Set <kbd>Preferences &gt; Issue Tracker</kbd> to Jira Cloud for the relevant repository
 - Project requirement: A Jira project must be selected in the Left Panel
 - App dependency: The Git Integration for Jira app must be installed on the same Jira Cloud instance
-- Workflow scope: This page covers navigation between Jira, commits, and file diffs rather than general Jira issue management
+- Workflow scope: Navigation between Jira, commits, and file diffs rather than general Jira issue management
 
 ---
 

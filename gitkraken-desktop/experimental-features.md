@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop Experimental Features | Cloud Patches
+title: Experimental Features and Cloud Patches in GitKraken Desktop
 description: Find GitKraken Desktop's experimental features and use Cloud Patches, including how to create, share, apply, and self-host them.
+post_date: "2023-04-28 00:36:06"
+post_excerpt: "Find GitKraken Desktop's experimental features and use Cloud Patches, including how to create, share, apply, and self-host them."
 product: GitKraken Desktop
 feature: Experimental Features
 content_type: overview
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "flask"
     card_color: "purple"
     card_description: "Cloud Patches and other preview features"
+    rank_math_description: "Find GitKraken Desktop's experimental features and use Cloud Patches, including how to create, share, apply, and self-host them."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to find GitKraken Desktop's experimental features and to create, share, and apply Cloud Patches. Experimental features are previews whose behavior can change between releases.
+Experimental features in GitKraken Desktop are previews whose behavior can change between releases, and you find them in <kbd>Preferences > Experimental</kbd>. Cloud Patches, the current experimental feature, let you share staged changes or a commit as a link that teammates apply to a branch.
 
 ## Requirements and limits
 

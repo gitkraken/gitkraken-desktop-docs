@@ -1,6 +1,8 @@
 ---
 title: GitKraken Desktop + Trello Integration
 description: Connect GitKraken Desktop to Trello to preview, manage, and link cards with your branches and repositories.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Connect GitKraken Desktop to Trello to preview, manage, and link cards with your branches and repositories."
 product: GitKraken Desktop
 feature: Trello Integration
 content_type: how-to
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "brand-trello"
     card_color: "green"
     card_description: "Preview Trello cards and branch from them"
+    rank_math_description: "Connect GitKraken Desktop to Trello to preview, manage, and link cards with your branches and repositories."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to connect GitKraken Desktop to Trello so you can preview, create, edit, filter, and branch from cards without leaving your Git workflow. Trello is view-only for Community users, while paid GitKraken subscriptions unlock the full card management workflow.
+The Trello integration in GitKraken Desktop shows your Trello cards in the Left Panel, where you can preview, create, edit, filter, and branch from them. Trello is view-only for Community users, while paid GitKraken subscriptions unlock the full card management workflow.
 
 ## Requirements and limits
 

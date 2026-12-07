@@ -1,6 +1,8 @@
 ---
 title: GitKraken Desktop & Jira Issues Integration
-description: Learn how to connect and manage Jira Issues in GitKraken Desktop. Preview, edit, and create issues, filter with JQL, and sync changes with Jira Cloud or Data Center.
+description: "Preview, edit, and create Jira Cloud and Jira Data Center issues in GitKraken Desktop, filter them with JQL, and create branches from them."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Preview, edit, and create Jira Cloud and Jira Data Center issues in GitKraken Desktop, filter them with JQL, and create branches from them."
 product: GitKraken Desktop
 feature: Jira Issues Integration
 content_type: how-to
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "ticket"
     card_color: "green"
     card_description: "Preview, create and filter Jira issues with JQL"
+    rank_math_description: "Preview, edit, and create Jira Cloud and Jira Data Center issues in GitKraken Desktop, filter them with JQL, and create branches from them."
 ---
 
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to connect GitKraken Desktop to Jira Cloud or Jira Data Center so you can preview, create, edit, filter, and branch from Jira issues alongside your repository work. Jira is view-only for Community users, while paid GitKraken subscriptions unlock the full issue management workflow.
+You can preview, create, edit, filter, and branch from Jira Cloud and Jira Data Center issues in GitKraken Desktop, alongside your repository work. Jira is view-only for Community users, while paid GitKraken subscriptions unlock the full issue management workflow.
 
 ## Requirements and limits
 
@@ -73,7 +76,7 @@ Use this page to connect GitKraken Desktop to Jira Cloud or Jira Data Center so 
 
 Set up the integration from the ISSUES section in the Left Panel or from <kbd>Preferences > Integrations</kbd>. If you do not see the ISSUES section, right-click any Left Panel header and enable it from the context menu.
 
-> **Note:** **Use Jira Cloud on this page when:** your organization uses Atlassian's hosted Jira authorization flow. <strong>Use Jira Data Center instead when:</strong> your team runs self-hosted Jira and needs PAT-based setup with Data Center-specific compatibility.
+> **Note:** **Use Jira Cloud when:** your organization uses Atlassian's hosted Jira authorization flow. <strong>Use Jira Data Center instead when:</strong> your team runs self-hosted Jira and needs PAT-based setup with Data Center-specific compatibility.
 
 <figure>
   <img src="/wp-content/uploads/connect-jira-issues-2025@2x.png" class="help-center-img img-bordered" alt="Connecting Jira integration in GitKraken">

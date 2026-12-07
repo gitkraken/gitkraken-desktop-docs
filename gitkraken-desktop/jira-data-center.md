@@ -1,6 +1,8 @@
 ---
 title: GitKraken Desktop & Jira Data Center Issues Integration
-description: Learn how to connect Jira Data Center with GitKraken Desktop. Use Personal Access Tokens to manage, preview, create, and sync Jira issues from within your Git workflow.
+description: "GitKraken Desktop connects to Jira Data Center 8.4 or newer with a Personal Access Token, so you can preview, create, and manage Jira issues."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "GitKraken Desktop connects to Jira Data Center 8.4 or newer with a Personal Access Token, so you can preview, create, and manage Jira issues."
 product: GitKraken Desktop
 feature: Jira Data Center Integration
 content_type: how-to
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "ticket"
     card_color: "green"
     card_description: "Connect Jira Data Center with a personal access token"
+    rank_math_description: "GitKraken Desktop connects to Jira Data Center 8.4 or newer with a Personal Access Token, so you can preview, create, and manage Jira issues."
 ---
 
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to connect GitKraken Desktop to Jira Data Center so you can preview, create, and manage Jira issues from the Left Panel. This integration requires an Advanced subscription tier or higher, supports Jira Data Center 8.4 or newer, and uses a Personal Access Token instead of the Jira Cloud authorization flow.
+Teams that run self-hosted Jira Data Center 8.4 or newer can preview, create, and manage Jira issues from the GitKraken Desktop Left Panel. The integration connects with a Personal Access Token instead of the Jira Cloud authorization flow and requires an Advanced subscription tier or higher.
 
 ## Requirements and limits
 

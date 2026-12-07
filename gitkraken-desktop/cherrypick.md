@@ -1,6 +1,8 @@
 ---
 title: Cherry Pick Commits in GitKraken Desktop
-description: Learn how to cherry pick single or multiple commits across branches in GitKraken Desktop, including using the interactive cherry-pick tool.
+description: "Cherry pick one or more commits onto your current branch in GitKraken Desktop, and reorder, squash, reword, or drop them first in the interactive view."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Cherry pick one or more commits onto your current branch in GitKraken Desktop, and reorder, squash, reword, or drop them first in the interactive view."
 product: GitKraken Desktop
 feature: Cherry Pick
 content_type: how-to
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "git-cherry-pick"
     card_color: "blue"
     card_description: "Copy one or more commits to another branch"
+    rank_math_description: "Cherry pick one or more commits onto your current branch in GitKraken Desktop, and reorder, squash, reword, or drop them first in the interactive view."
 ---
 
 <kbd>Last updated: March 2026</kbd>
 
-Use this page to cherry pick one or more commits onto your current branch in GitKraken Desktop when you need selected changes without merging an entire branch. It covers single-commit cherry picks, multi-commit interactive cherry pick, and the reorder, squash, reword, and drop actions available before applying changes.
+Cherry pick in GitKraken Desktop copies one or more commits onto your current branch when you need selected changes without merging an entire branch. When you pick several commits, the interactive cherry-pick tool lets you reorder, squash, reword, or drop them before they are applied.
 
 ***
 

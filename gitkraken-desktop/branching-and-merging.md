@@ -1,6 +1,8 @@
 ---
 title: Branch, Merge, and Rebase in GitKraken Desktop
-description: Learn how to create branches, merge code, and rebase commits using GitKraken Desktop. Includes merge conflict resolution and external tool setup.
+description: "Create branches in GitKraken Desktop, then merge or rebase them by drag and drop and resolve conflicts in the Merge Tool or an external merge tool."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Create branches in GitKraken Desktop, then merge or rebase them by drag and drop and resolve conflicts in the Merge Tool or an external merge tool."
 product: GitKraken Desktop
 feature: Branching and Merging
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "git-branch"
     card_color: "amber"
     card_description: "Create branches, merge, rebase and resolve conflicts"
+    rank_math_description: "Create branches in GitKraken Desktop, then merge or rebase them by drag and drop and resolve conflicts in the Merge Tool or an external merge tool."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to create, rename, delete, merge, and rebase branches in GitKraken Desktop, resolve merge conflicts, and set up an external merge tool. Compare merge-based and rebase-based workflows to choose the right history strategy for your branch.
+Drag one branch onto another in GitKraken Desktop to merge or rebase it, and create, rename, or delete branches from the Commit Graph or the Left Panel. When a merge has conflicts, resolve them in the built-in Merge Tool or in an external merge tool.
 
 ## Key constraints
 

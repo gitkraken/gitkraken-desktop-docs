@@ -1,6 +1,8 @@
 ---
-title: Committing Changes
-description: Learn how to commit changes in GitKraken Desktop, including staging files, co-authoring, templates, amending commits, and resetting or reverting history.
+title: Committing Changes in GitKraken Desktop
+description: "Stage and commit changes from the WIP node in GitKraken Desktop, add co-authors or a commit template, and amend, reset, undo, or revert commits."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Stage and commit changes from the WIP node in GitKraken Desktop, add co-authors or a commit template, and amend, reset, undo, or revert commits."
 product: GitKraken Desktop
 feature: Commits
 content_type: how-to
@@ -25,13 +27,14 @@ custom_fields:
     card_icon: "git-commit"
     card_color: "blue"
     card_description: "Commit, amend, co-author, reset and revert"
+    rank_math_description: "Stage and commit changes from the WIP node in GitKraken Desktop, add co-authors or a commit template, and amend, reset, undo, or revert commits."
 ---
 <kbd>Last updated: October 2026</kbd>
 
-Use this page to create commits, stage files, add co-authors, work with commit templates, amend recent history, and undo or revert changes in GitKraken Desktop. Basic local commit workflows are available in the app, while actions that rewrite pushed history require extra care because they may require a force push.
+In GitKraken Desktop, you commit from the WIP node at the top of the Commit Graph: select it, stage files, write a message, and click **Commit**. Amending a commit you already pushed requires a force push, and to reverse a commit that is already shared, use **Revert Commit** instead of Undo.
 
 **Key constraints**
-- Commit scope: This page covers local commit workflows in GitKraken Desktop
+- Commit scope: Local commit workflows in GitKraken Desktop
 - History rewrite warning: Amending a commit that has already been pushed requires a force push to update the remote branch
 - Hook behavior: Selecting **Skip Git hooks** bypasses all configured Git hooks for that commit
 - Commit templates: Repository-local commit templates take precedence over global templates

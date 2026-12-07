@@ -1,6 +1,8 @@
 ---
 title: Pull Requests in GitKraken Desktop
-description: Create, manage, and review pull requests in GitKraken Desktop. Supports GitHub, GitLab, Bitbucket, Azure DevOps, and includes templates, comments, and suggestions.
+description: "Create, filter, and merge pull requests on GitHub, GitLab, Bitbucket, and Azure DevOps in GitKraken Desktop, and open them for review in GitKraken Code Review."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Create, filter, and merge pull requests on GitHub, GitLab, Bitbucket, and Azure DevOps in GitKraken Desktop, and open them for review in GitKraken Code Review."
 product: GitKraken Desktop
 feature: Pull Requests
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "git-pull-request"
     card_color: "amber"
     card_description: "Create, review and merge pull requests"
+    rank_math_description: "Create, filter, and merge pull requests on GitHub, GitLab, Bitbucket, and Azure DevOps in GitKraken Desktop, and open them for review in GitKraken Code Review."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to create, review, filter, comment on, and merge pull requests (PRs) in GitKraken Desktop on GitHub, GitLab, Bitbucket, and Azure DevOps. On GitHub, you also get GitHub Pull Request View, stacked pull requests, code suggestions, and in-app merge options. To review a pull request, you open it in GitKraken Code Review on GitKraken.dev.
+Create, filter, and merge pull requests (PRs) on GitHub, GitLab, Bitbucket, and Azure DevOps from GitKraken Desktop. On GitHub, you also get GitHub Pull Request View, stacked pull requests, code suggestions, and in-app merge options. To review a pull request, you open it in GitKraken Code Review on GitKraken.dev.
 
 ## Requirements and limits
 

@@ -1,6 +1,8 @@
 ---
 title: GitKraken Desktop Support Terms and Conditions
-description: Learn about GitKraken Desktop Support terms and conditions
+description: "Check which GitKraken Desktop plans include guaranteed support, the response time for each plan, the support hours, and how long major releases are supported."
+post_date: "2023-03-04 00:44:08"
+post_excerpt: "Check which GitKraken Desktop plans include guaranteed support, the response time for each plan, the support hours, and how long major releases are supported."
 product: GitKraken Desktop
 feature: Support Terms and Conditions
 content_type: policy
@@ -22,12 +24,13 @@ custom_fields:
     nav_order: 190
     nav_parent: ""
     page_type: "content"
+    rank_math_description: "Check which GitKraken Desktop plans include guaranteed support, the response time for each plan, the support hours, and how long major releases are supported."
 ---
 
 
 <kbd>Last updated: November 2026</kbd>
 
-This page explains GitKraken Desktop support terms and conditions, including eligible plans, support hours, response times, release support expectations, and end-of-life policy. Use it when you need to understand what support your plan includes, how quickly support responds, or how GitKraken handles support for older releases.
+GitKraken Desktop support terms cover which plans include guaranteed support, support hours and response times, how long GitKraken supports each release, and the end-of-life policy.
 
 ## Requirements and limits
 

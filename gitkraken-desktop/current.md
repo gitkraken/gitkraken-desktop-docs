@@ -1,6 +1,8 @@
 ---
 title: GitKraken Desktop Release Notes
 description: View the latest features, improvements, and fixes shipping in the current version of GitKraken Desktop.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "View the latest features, improvements, and fixes shipping in the current version of GitKraken Desktop."
 product: GitKraken Desktop
 feature: Release Notes
 content_type: release-notes
@@ -27,6 +29,7 @@ custom_fields:
     card_icon: "tag"
     card_color: "green"
     card_description: "The latest release"
+    rank_math_description: "View the latest features, improvements, and fixes shipping in the current version of GitKraken Desktop."
 ---
 <kbd>Last updated: December 2026</kbd>
 

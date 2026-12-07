@@ -1,6 +1,8 @@
 ---
 title: View Activity Logs in GitKraken Desktop
-description: Learn how to view real-time Git actions, application events, and Git hook feedback using Activity Logs in GitKraken Desktop.
+description: "Activity Logs in GitKraken Desktop show application events, Git operations in the open repository, and Git hook output as you work."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Activity Logs in GitKraken Desktop show application events, Git operations in the open repository, and Git hook output as you work."
 product: GitKraken Desktop
 feature: Activity Logs
 content_type: troubleshooting
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "list-details"
     card_color: "amber"
     card_description: "Real-time Git actions, app events and hook output"
+    rank_math_description: "Activity Logs in GitKraken Desktop show application events, Git operations in the open repository, and Git hook output as you work."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to inspect Activity Logs in GitKraken Desktop when you need to see recent Git operations, application events, performance timing, or Git hook output. It explains the difference between the Application and Repository tabs, how extended logging changes the output, and how hook failures surface in the log UI.
+Activity Logs in GitKraken Desktop show recent Git operations, application events, performance timing, and Git hook output as you work. The **Application** tab lists events for the GitKraken Desktop instance, and the **Repository** tab lists Git operations for the active repository, with more detail when extended logging is on.
 
 ## Requirements and limits
 

@@ -1,6 +1,8 @@
 ---
 title: Authentication with Other Git Hosts in GitKraken Desktop
-description: Learn how to authenticate with TFS, AWS CodeCommit, Google Cloud Source Repositories, and custom Git hosts using HTTPS or SSH in GitKraken Desktop.
+description: "Authenticate with TFS, AWS CodeCommit, Google Cloud Source Repositories, and custom Git hosts using HTTPS or SSH in GitKraken Desktop."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Authenticate with TFS, AWS CodeCommit, Google Cloud Source Repositories, and custom Git hosts using HTTPS or SSH in GitKraken Desktop."
 product: GitKraken Desktop
 feature: Generic Git Host Authentication
 content_type: reference
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "key"
     card_color: "blue"
     card_description: "HTTPS or SSH for TFS, AWS CodeCommit and other hosts"
+    rank_math_description: "Authenticate with TFS, AWS CodeCommit, Google Cloud Source Repositories, and custom Git hosts using HTTPS or SSH in GitKraken Desktop."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to authenticate GitKraken Desktop with Git hosts that do not have a dedicated integration page, including TFS, AWS CodeCommit, Google Cloud Source Repositories, and custom services. It covers HTTPS cloning, SSH key setup, SSH agent usage, proxy handling, and credential reset behavior.
+GitKraken Desktop authenticates with TFS, AWS CodeCommit, Google Cloud Source Repositories, and custom Git hosts over HTTPS or SSH. HTTPS is the default method, and SSH needs a key pair set up in <kbd>Preferences > SSH</kbd> before you clone.
 
 ## Requirements and limits
 
@@ -75,7 +78,7 @@ To use a local SSH agent instead of managing keys manually, enable **Use local S
 
 ## How HTTPS authentication works
 
-This is the default and most common method for interacting with remotes. It requires your Git username and password.
+HTTPS is the default and most common method for interacting with remotes. It requires your Git username and password.
 
 > **Note:** **Use HTTPS when:** you want the simplest setup and your host supports standard username/password or token-based HTTPS access. <strong>Use SSH instead when:</strong> your environment already relies on SSH keys or you want to avoid repeated HTTPS credential prompts.
 

@@ -1,6 +1,8 @@
 ---
 title: Azure DevOps Integration with GitKraken Desktop
 description: Connect GitKraken Desktop to Azure DevOps to manage repositories, SSH keys, and pull requests using OAuth or Personal Access Tokens.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Connect GitKraken Desktop to Azure DevOps to manage repositories, SSH keys, and pull requests using OAuth or Personal Access Tokens."
 product: GitKraken Desktop
 feature: Azure DevOps Integration
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "brand-azure"
     card_color: "blue"
     card_description: "Connect Azure DevOps with OAuth or a personal access token"
+    rank_math_description: "Connect GitKraken Desktop to Azure DevOps to manage repositories, SSH keys, and pull requests using OAuth or Personal Access Tokens."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to connect GitKraken Desktop to Azure DevOps for repository access, pull request work, and SSH setup by using OAuth or a personal access token. The integration requires a Pro subscription or higher, and PAT authentication is the fallback when an Azure DevOps organization blocks third-party OAuth access.
+Connect GitKraken Desktop to Azure DevOps with OAuth or a personal access token for repository access, pull request work, and SSH setup. The integration requires a Pro subscription or higher, and PAT authentication is the fallback when an Azure DevOps organization blocks third-party OAuth access.
 
 ## Requirements and limits
 

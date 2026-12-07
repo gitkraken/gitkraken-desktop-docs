@@ -1,6 +1,8 @@
 ---
 title: Use GitKraken Desktop with Windows Subsystem for Linux (WSL 2)
-description: Step-by-step guide to using GitKraken Desktop in WSL 2, including setup, installation, GUI support, known issues, and file system access.
+description: "Set up WSL 2 with WSLg, install GitKraken Desktop for Linux in it, and fix display, sign-in, and cross-file-system issues."
+post_date: "2023-01-23 21:05:57"
+post_excerpt: "Set up WSL 2 with WSLg, install GitKraken Desktop for Linux in it, and fix display, sign-in, and cross-file-system issues."
 product: GitKraken Desktop
 feature: WSL 2 Support
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "brand-windows"
     card_color: "amber"
     card_description: "Run GitKraken Desktop in WSL 2"
+    rank_math_description: "Set up WSL 2 with WSLg, install GitKraken Desktop for Linux in it, and fix display, sign-in, and cross-file-system issues."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to install and run GitKraken Desktop inside Windows Subsystem for Linux 2 (WSL 2) when your repositories live on the Linux file system.
+Install and run GitKraken Desktop for Linux inside Windows Subsystem for Linux 2 (WSL 2) when your repositories live on the Linux file system. With WSLg, the app displays natively within Windows.
 
 ## Requirements and limits
 

@@ -1,6 +1,8 @@
 ---
 title: Pull Request Filter Syntax in GitKraken Desktop
 description: Use advanced filter syntax in GitKraken Desktop to find pull requests by title, author, label, branch, CI status, and more across supported integrations.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Use advanced filter syntax in GitKraken Desktop to find pull requests by title, author, label, branch, CI status, and more across supported integrations."
 product: GitKraken Desktop
 feature: Pull Request Filter Syntax
 content_type: reference
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "filter"
     card_color: "amber"
     card_description: "Filter pull requests by author, label, branch and status"
+    rank_math_description: "Use advanced filter syntax in GitKraken Desktop to find pull requests by title, author, label, branch, CI status, and more across supported integrations."
 ---
 <kbd>Last updated: March 2026</kbd>
 
-This reference explains how to filter pull requests in GitKraken Desktop by title, author, assignee, branch, status, and other supported fields. Use it when you need to narrow large pull request lists quickly or want to know which filter operators work for GitHub and other hosted integrations.
+You can filter pull requests in GitKraken Desktop by title, author, assignee, branch, status, and other supported fields. GitHub supports the full set of filters, and GitLab, Bitbucket, Bitbucket Data Center, and Azure DevOps each support a subset.
 
 ***
 

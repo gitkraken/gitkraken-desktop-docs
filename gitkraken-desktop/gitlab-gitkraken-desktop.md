@@ -1,6 +1,8 @@
 ---
 title: GitLab Integration with GitKraken Desktop
-description: Connect GitKraken Desktop with GitLab to clone repositories, manage SSH keys, create pull requests, and streamline development with OAuth.
+description: "Connect GitLab.com to GitKraken Desktop through your GitKraken account to clone your GitLab repositories, upload SSH keys, and create pull requests."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Connect GitLab.com to GitKraken Desktop through your GitKraken account to clone your GitLab repositories, upload SSH keys, and create pull requests."
 product: GitKraken Desktop
 feature: GitLab Integration
 content_type: how-to
@@ -25,10 +27,11 @@ custom_fields:
     card_icon: "brand-gitlab"
     card_color: "blue"
     card_description: "Clone repositories, manage SSH keys and create pull requests with GitLab.com"
+    rank_math_description: "Connect GitLab.com to GitKraken Desktop through your GitKraken account to clone your GitLab repositories, upload SSH keys, and create pull requests."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to connect GitKraken Desktop to GitLab.com for repository access, SSH setup, clone and remote workflows, and pull request activity. On the Community plan, GitLab access is limited to public repositories, and you use profiles to work with more than 1 GitLab account.
+The GitLab.com integration in GitKraken Desktop lists your GitLab repositories when you clone and your forks when you add remotes, uploads SSH keys to GitLab, and lets you create and manage pull requests. On the Community plan, GitLab access is limited to public repositories, and you use profiles to work with more than 1 GitLab account.
 
 ## Requirements and limits
 

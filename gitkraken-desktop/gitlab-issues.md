@@ -1,6 +1,8 @@
 ---
 title: GitKraken Desktop + GitLab Issues Integration
 description: Connect GitKraken Desktop with GitLab to view, filter, and manage issues directly from your local Git interface.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Connect GitKraken Desktop with GitLab to view, filter, and manage issues directly from your local Git interface."
 product: GitKraken Desktop
 feature: GitLab Issues Integration
 content_type: how-to
@@ -25,11 +27,12 @@ custom_fields:
     card_icon: "brand-gitlab"
     card_color: "green"
     card_description: "View, filter and manage GitLab issues"
+    rank_math_description: "Connect GitKraken Desktop with GitLab to view, filter, and manage issues directly from your local Git interface."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to connect GitKraken Desktop to GitLab Issues so you can preview, create, edit, filter, and branch from issues without leaving your Git workflow. GitLab Issues uses the same GitLab integration connection, and Community users are limited to public repositories.
+GitLab Issues in GitKraken Desktop lists your GitLab.com issues in the Left Panel, where you can preview, create, edit, and filter them and create a branch from an issue. It uses the same connection as the GitLab integration, and Community users are limited to public repositories.
 
 ## Requirements and limits
 

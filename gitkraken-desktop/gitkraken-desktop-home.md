@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop Documentation & Support | Master Git with GitKraken
-description: Learn Git and run coding agents on their own branches with GitKraken Desktop. Find install guides, tutorials, integrations, release notes, and FAQs.
+title: GitKraken Desktop Documentation & Support
+description: "Install GitKraken Desktop, run coding agents on their own branches and worktrees, and find integration guides, release notes, and FAQs."
+post_date: "2022-05-18 22:20:51"
+post_excerpt: "Install GitKraken Desktop, run coding agents on their own branches and worktrees, and find integration guides, release notes, and FAQs."
 product: GitKraken Desktop
 feature: Help Center Home
 content_type: home
@@ -22,6 +24,7 @@ custom_fields:
     nav_order: 10
     nav_parent: ""
     page_type: "main-index"
+    rank_math_description: "Install GitKraken Desktop, run coding agents on their own branches and worktrees, and find integration guides, release notes, and FAQs."
 ---
 
 <kbd>Last updated: November 2026</kbd>
