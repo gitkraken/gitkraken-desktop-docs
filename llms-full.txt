@@ -2,7 +2,7 @@
 
 > Official documentation for GitKraken Desktop, a visual Git client for Windows, macOS, and Linux. Developers use it for everyday Git work and to run coding agents such as Claude Code and Codex CLI, each on its own branch and worktree, so agent changes can be reviewed and undone with the same Git tools they use for their own work.
 
-Generated: 2026-12-04
+Generated: 2026-12-10
 
 ---
 
