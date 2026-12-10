@@ -1,6 +1,8 @@
 ---
-title: View and Submit Error Logs
-description: Learn how to access GitKraken Desktop error logs to troubleshoot issues and send diagnostics to support.
+title: View and Submit Error Logs in GitKraken Desktop
+description: "Open the GitKraken Desktop error log from the Help menu or the Command Palette to see recent error toasts and send them to support."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Open the GitKraken Desktop error log from the Help menu or the Command Palette to see recent error toasts and send them to support."
 product: GitKraken Desktop
 feature: Error Logs
 content_type: troubleshooting
@@ -16,17 +18,27 @@ llms_include: true
 tags: [error-logs, diagnostics, support, troubleshooting, errors]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-known-issues"
+    nav_label: "Error Logs"
+    nav_order: 10
+    nav_parent: "desktop-known-issues"
+    page_type: "content"
+    card_icon: "file-alert"
+    card_color: "red"
+    card_description: "Open error logs to send to support"
+    rank_math_description: "Open the GitKraken Desktop error log from the Help menu or the Command Palette to see recent error toasts and send them to support."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-This page explains how to view recent GitKraken Desktop error logs so you can troubleshoot problems and share diagnostics with support. Use it when you see red error toasts in the app, need the underlying log text for a ticket, or want to capture recent failure details before reproducing an issue again.
+GitKraken Desktop error logs list the most recent error toasts, so you can troubleshoot a problem or send the details to support. Open them from **Help > Support > View Error Logs** or the Command Palette when you see a red error toast or need the log text for a support ticket.
 
 ## Requirements and limits
 
 - Error logs contain the most recent GitKraken Desktop error toasts, not a full application log history.
 - You can open error logs from the Help menu or the Command Palette.
 - Include the log contents when contacting support so the issue can be investigated faster.
-- Use this page for error toasts specifically; other diagnostics may live in separate log views.
+- Error logs cover error toasts specifically; other diagnostics may live in separate log views.
 
 ## How to open error logs in GitKraken Desktop
 
@@ -47,7 +59,7 @@ You can access error logs via:
 
 ## What the error log contains
 
-This will open a text file with a list of the most recent error toasts, which are the red notifications that appear in the upper-right corner of GitKraken Desktop.
+**View Error Logs** opens a text file with a list of the most recent error toasts, which are the red notifications that appear in the upper-right corner of GitKraken Desktop.
 
 ## How to send error logs to support
 

@@ -1,6 +1,8 @@
 ---
-title: Learn Git with GitKraken Desktop | Beginner Guide & Workflow
-description: New to Git? Get started with GitKraken Desktop using this beginner-friendly guide. Learn cloning, branching, staging, committing, and merging with tutorials and videos.
+title: Learn Git with GitKraken Desktop
+description: "New Git users can follow one workflow in GitKraken Desktop from cloning a repository through branching, committing, pushing, and merging."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "New Git users can follow one workflow in GitKraken Desktop from cloning a repository through branching, committing, pushing, and merging."
 product: GitKraken Desktop
 feature: Beginner Guide
 content_type: how-to
@@ -16,6 +18,20 @@ llms_include: true
 tags: [git, beginner, guide, workflow]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-start-here"
+    nav_label: "Beginner Guide & Workflow"
+    nav_order: 70
+    nav_parent: "desktop-start-here"
+    page_type: "content"
+    entry_title: "Make your first commit"
+    entry_role: "Developer"
+    entry_desc: "Clone a repo, stage changes and push from the Commit Graph"
+    entry_order: 10
+    card_icon: "school"
+    card_color: "purple"
+    card_description: "Clone, branch, stage, commit and merge, step by step"
+    rank_math_description: "New Git users can follow one workflow in GitKraken Desktop from cloning a repository through branching, committing, pushing, and merging."
 ---
 <kbd>Last updated: December 2026</kbd>
 
@@ -151,7 +167,7 @@ Learn more in [Branching and Merging](/gitkraken-desktop/branching-and-merging/)
 
 ## Getting started summary
 
-This basic workflow sets the foundation for more advanced topics like [pushing and pulling](/gitkraken-desktop/pushing-and-pulling/) and [GitFlow](/gitkraken-desktop/git-flow/).
+The branch, commit, and merge workflow in GitKraken Desktop sets the foundation for more advanced topics like [pushing and pulling](/gitkraken-desktop/pushing-and-pulling/) and [GitFlow](/gitkraken-desktop/git-flow/).
 
 When you are ready to go further, continue with:
 

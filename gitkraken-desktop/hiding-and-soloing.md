@@ -1,6 +1,8 @@
 ---
 title: Hide and Solo Branches in GitKraken Desktop
-description: Learn how to reduce visual clutter in GitKraken Desktop by hiding or soloing branches, tags, remotes, and stashes from the Left Panel.
+description: "Hide and Solo in GitKraken Desktop reduce Commit Graph clutter by hiding branches, tags, remotes, and stashes or showing only the ones you solo."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Hide and Solo in GitKraken Desktop reduce Commit Graph clutter by hiding branches, tags, remotes, and stashes or showing only the ones you solo."
 product: GitKraken Desktop
 feature: Hide and Solo
 content_type: how-to
@@ -16,6 +18,16 @@ llms_include: true
 tags: [hide, solo, branches, commit-graph, left-panel]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-working-with-repositories"
+    nav_label: "Hide and Solo"
+    nav_order: 80
+    nav_parent: "desktop-working-with-repositories"
+    page_type: "content"
+    card_icon: "eye-off"
+    card_color: "amber"
+    card_description: "Hide or solo branches, tags, remotes and stashes"
+    rank_math_description: "Hide and Solo in GitKraken Desktop reduce Commit Graph clutter by hiding branches, tags, remotes, and stashes or showing only the ones you solo."
 ---
 <kbd>Last updated: November 2026</kbd>
 

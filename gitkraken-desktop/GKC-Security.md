@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop – Data Security and Storage Practices
-description: Learn how GitKraken Desktop collects, transmits, and stores user and repository data securely. Includes encryption methods, data storage locations, and compliance details.
+title: Data Security and Storage Practices in GitKraken Desktop
+description: "Check what data GitKraken cloud services collect, where each service stores it, how it is encrypted, and how to request the SOC 2 report."
+post_date: "2023-11-06 22:28:35"
+post_excerpt: "Check what data GitKraken cloud services collect, where each service stores it, how it is encrypted, and how to request the SOC 2 report."
 product: GitKraken Desktop
 feature: Data Security and Storage Practices
 content_type: policy
@@ -16,19 +18,25 @@ llms_include: true
 tags: [security, compliance, storage, encryption, soc2]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "gkc-security"
+    nav_label: "Security"
+    nav_order: 170
+    nav_parent: ""
+    page_type: "content"
+    rank_math_description: "Check what data GitKraken cloud services collect, where each service stores it, how it is encrypted, and how to request the SOC 2 report."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px 32px; margin-bottom:24px;">
-  <p style="flex:1 1 300px; margin:0;">This page explains GitKraken Desktop data security and storage practices, including what information GitKraken services collect, how that data is secured in transit and at rest, and how SOC 2 report access works. Use it when reviewing security posture, storage locations, or compliance-related documentation for GitKraken Desktop.</p>
+  <p style="flex:1 1 300px; margin:0;">The GitKraken cloud services that GitKraken Desktop uses encrypt the data they collect with TLS in transit and with AES-256 at rest. GitKraken is SOC 2 certified, and Business and Enterprise customers can request the SOC 2 report through the Trust Center.</p>
   <img src="/wp-content/uploads/GitKraken_Keif_security.png" alt="" width="587" height="850" loading="lazy" style="flex:0 0 auto; max-height:200px; width:auto; height:auto; max-width:100%; margin:0 auto;">
 </div>
 
 ## Requirements and limits
 
-- This page summarizes GitKraken cloud-service data handling and storage practices; it is not a product configuration guide.
-- Security details vary by service, so use the table below for service-specific storage and encryption information.
+- Security details vary by service, so use the table for service-specific storage and encryption information.
 - Data in transit is secured with TLS across the listed services.
 - SOC 2 reports are available only to Business and Enterprise customers and require a signed MNDA through the Trust Center.
 
@@ -94,13 +102,4 @@ The following table summarizes the data GitKraken Desktop services collect and h
 ## How to request the SOC 2 report
 GitKraken and its tools are SOC 2 certified. To request a copy of the SOC 2 report, visit the [Trust Center](https://trust.gitkraken.com/) to start the request process. GitKraken requires a signed MNDA before providing a copy of the report.
 
-<div class="bbb-callout bbb--info">
-    <div class="irow">
-    <div class="ilogobox">
-        <span class="logoimg"></span>
-    </div>
-    <div class="imsgbox">
-       SOC 2 reports are only available for Business and Enterprise customers.
-    </div>
-    </div>
-</div>
+> **Note:** SOC 2 reports are only available for Business and Enterprise customers.

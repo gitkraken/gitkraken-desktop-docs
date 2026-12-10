@@ -1,6 +1,8 @@
 ---
 title: Manage Git Worktrees in GitKraken Desktop
 description: Create, switch, and manage Git worktrees in GitKraken Desktop to work on several branches in parallel, including branches where coding agents run.
+post_date: "2024-11-12 18:23:04"
+post_excerpt: "Create, switch, and manage Git worktrees in GitKraken Desktop to work on several branches in parallel, including branches where coding agents run."
 product: GitKraken Desktop
 feature: Worktrees
 content_type: how-to
@@ -16,10 +18,20 @@ llms_include: true
 tags: [worktrees, branches, parallel-work, repositories, checkout]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-working-with-repositories"
+    nav_label: "Worktrees"
+    nav_order: 190
+    nav_parent: "desktop-working-with-repositories"
+    page_type: "content"
+    card_icon: "git-branch"
+    card_color: "amber"
+    card_description: "Work on several branches at once in separate worktrees"
+    rank_math_description: "Create, switch, and manage Git worktrees in GitKraken Desktop to work on several branches in parallel, including branches where coding agents run."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to create, switch, lock, and remove Git worktrees in GitKraken Desktop when you need multiple branches checked out at the same time. Worktrees keep separate working directories while sharing the same repository history, which makes them useful for parallel feature work, testing, review workflows, and coding agent sessions.
+Git worktrees in GitKraken Desktop keep multiple branches checked out at the same time. You can create, switch, lock, and remove worktrees from the Left Panel. Worktrees keep separate working directories while sharing the same repository history, which makes them useful for parallel feature work, testing, review workflows, and coding agent sessions.
 
 If you use coding agents in GitKraken Desktop, the Agents view works with the same worktrees. See [Coding Agents in GitKraken Desktop](/gitkraken-desktop/agents/) for agent-specific setup, session management, and status details.
 
@@ -82,9 +94,7 @@ Worktrees are useful when you want to:
 
 Once committed, changes in one worktree become visible in others.
 
-<div class='callout callout--basic'>
-  <p><strong>Using coding agents?</strong> The Agents view in GitKraken Desktop runs each agent session in its own Git worktree. If you want to run Claude Code, Codex CLI, Copilot CLI, Cursor CLI, Gemini CLI, or OpenCode in GitKraken Desktop, see <a href="/gitkraken-desktop/agents/">Coding Agents in GitKraken Desktop</a>.</p>
-</div>
+> **Note:** **Using coding agents?** The Agents view in GitKraken Desktop runs each agent session in its own Git worktree. If you want to run Claude Code, Codex CLI, Copilot CLI, Cursor CLI, Gemini CLI, or OpenCode in GitKraken Desktop, see <a href="/gitkraken-desktop/agents/">Coding Agents in GitKraken Desktop</a>.
 
 ***
 
@@ -181,9 +191,7 @@ To change lock status:
 
 Locking a worktree prevents accidental changes while you work elsewhere.
 
-<div class='callout callout--basic'>
-  <p><strong>Tip:</strong> A merged PR pill on a worktree card in the Agents view means the branch has a merged pull request on GitHub, GitLab, Azure DevOps, Bitbucket, or Bitbucket Data Center. Use this as a signal that it is safe to remove the worktree and delete the branch. See <a href="/gitkraken-desktop/clean-up-agent-worktrees/">Clean Up AI Coding Agent Worktrees and Branches</a>.</p>
-</div>
+> **Tip:** A merged PR pill on a worktree card in the Agents view means the branch has a merged pull request on GitHub, GitLab, Azure DevOps, Bitbucket, or Bitbucket Data Center. Use this as a signal that it is safe to remove the worktree and delete the branch. See <a href="/gitkraken-desktop/clean-up-agent-worktrees/">Clean Up AI Coding Agent Worktrees and Branches</a>.
 
 ## Multiple WIP nodes for multiple worktrees
 

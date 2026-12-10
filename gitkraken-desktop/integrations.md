@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop Integrations | Connect Git & Issue Trackers
-description: Learn how to integrate GitKraken Desktop with GitHub, GitLab, Bitbucket, Jira, Trello, and other tools to streamline repo access and issue tracking.
+title: GitKraken Desktop Integrations
+description: "Connect GitKraken Desktop to GitHub, GitLab, Bitbucket, Azure DevOps, Jira, and Trello, including self-hosted servers, and see which plan each one needs."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Connect GitKraken Desktop to GitHub, GitLab, Bitbucket, Azure DevOps, Jira, and Trello, including self-hosted servers, and see which plan each one needs."
 product: GitKraken Desktop
 feature: Integrations
 content_type: overview
@@ -16,10 +18,20 @@ llms_include: true
 tags: [integrations, git-hosting, issue-trackers, setup]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-start-here"
+    nav_label: "Integrations"
+    nav_order: 30
+    nav_parent: "desktop-start-here"
+    page_type: "content"
+    card_icon: "plug"
+    card_color: "purple"
+    card_description: "Connect Git hosts and issue trackers"
+    rank_math_description: "Connect GitKraken Desktop to GitHub, GitLab, Bitbucket, Azure DevOps, Jira, and Trello, including self-hosted servers, and see which plan each one needs."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Integrations connect GitKraken Desktop to Git hosting services and issue trackers so you can clone repositories, manage remotes, review pull requests, and work with issues from one interface. Use this page to find the right integration for GitHub, GitLab, Bitbucket, Azure DevOps, Jira, Trello, and self-hosted services.
+Integrations connect GitKraken Desktop to Git hosting services and issue trackers so you can clone repositories, manage remotes, review pull requests, and work with issues from one interface. GitKraken Desktop has integrations for GitHub, GitLab, Bitbucket, Azure DevOps, Jira, Trello, and self-hosted services.
 
 To set up external coding agent CLIs such as Claude Code, Codex CLI, Copilot CLI, Gemini CLI, and OpenCode, see [Coding Agents in GitKraken Desktop](/gitkraken-desktop/agents/).
 
@@ -81,9 +93,7 @@ When you sign in to your GitKraken account, GitKraken Desktop connects the Git h
 
 GitKraken Desktop skips integrations that are already connected. On the Community plan, it does not automatically connect integrations that need a paid plan, such as Azure DevOps. While the connection runs, the **Connect to** buttons in <kbd>Preferences > Integrations</kbd> show a loading indicator.
 
-<div class='callout callout--warning'>
-  <p><strong>Note:</strong> Self-hosted server integrations require a paid plan. GitLab Self-Managed is available on Pro and up, while GitHub Enterprise and Bitbucket Data Center require Advanced.</p>
-</div>
+> **Note:** Self-hosted server integrations require a paid plan. GitLab Self-Managed is available on Pro and up, while GitHub Enterprise and Bitbucket Data Center require Advanced.
 
 ***
 
@@ -99,9 +109,7 @@ To track your development tasks, connect GitKraken Desktop to these issue tracke
 - [GitHub Issues](/gitkraken-desktop/github-issues/)
 - [GitHub Enterprise Server Issues](/gitkraken-desktop/github-enterprise-issues/)
 
-<div class='callout callout--warning'>
-  <p><strong>Community plan limits:</strong> You can access only public repositories on GitHub and GitLab. Jira Cloud, GitHub Enterprise, GitLab Self-Managed, and Trello are view-only.</p>
-</div>
+> **Warning:** **Community plan limits:** You can access only public repositories on GitHub and GitLab. Jira Cloud, GitHub Enterprise, GitLab Self-Managed, and Trello are view-only.
 
 ***
 

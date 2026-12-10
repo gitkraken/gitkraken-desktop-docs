@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop Keyboard Shortcuts | Speed Up Your Git Workflow
-description: Keyboard shortcuts for GitKraken Desktop on macOS, Windows, and Linux, for staging, committing, navigating the Commit Graph, and managing tabs and terminal tabs.
+title: GitKraken Desktop Keyboard Shortcuts
+description: Keyboard shortcuts for GitKraken Desktop on macOS, Windows, and Linux for staging, committing, navigating the Commit Graph, and managing tabs and terminal tabs.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Keyboard shortcuts for GitKraken Desktop on macOS, Windows, and Linux for staging, committing, navigating the Commit Graph, and managing tabs and terminal tabs."
 product: GitKraken Desktop
 feature: Keyboard Shortcuts
 content_type: reference
@@ -16,6 +18,16 @@ llms_include: true
 tags: [keyboard-shortcuts, shortcuts, navigation, command-palette, tabs]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-start-here"
+    nav_label: "Keyboard Shortcuts"
+    nav_order: 50
+    nav_parent: "desktop-start-here"
+    page_type: "content"
+    card_icon: "keyboard"
+    card_color: "purple"
+    card_description: "Shortcuts for macOS, Windows and Linux"
+    rank_math_description: "Keyboard shortcuts for GitKraken Desktop on macOS, Windows, and Linux for staging, committing, navigating the Commit Graph, and managing tabs and terminal tabs."
 ---
 <kbd>Last updated: November 2026</kbd>
 

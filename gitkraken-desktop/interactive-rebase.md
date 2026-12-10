@@ -1,6 +1,8 @@
 ---
 title: Interactive Rebase in GitKraken Desktop
 description: Step-by-step guide to using interactive rebase in GitKraken Desktop to clean up your Git commit history by picking, squashing, rewording, or dropping commits.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Step-by-step guide to using interactive rebase in GitKraken Desktop to clean up your Git commit history by picking, squashing, rewording, or dropping commits."
 product: GitKraken Desktop
 feature: Interactive Rebase
 content_type: how-to
@@ -16,10 +18,20 @@ llms_include: true
 tags: [interactive-rebase, history, squash, reword, drop]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-working-with-repositories"
+    nav_label: "Interactive Rebase"
+    nav_order: 90
+    nav_parent: "desktop-working-with-repositories"
+    page_type: "content"
+    card_icon: "git-compare"
+    card_color: "amber"
+    card_description: "Pick, squash, reword or drop commits"
+    rank_math_description: "Step-by-step guide to using interactive rebase in GitKraken Desktop to clean up your Git commit history by picking, squashing, rewording, or dropping commits."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to run interactive rebase in GitKraken Desktop when you need to reorder, combine, rename, or drop commits before sharing or merging a branch. It explains how to start the rebase, what the available actions do, and which branch and history conditions must be met before the workflow is available.
+Interactive rebase in GitKraken Desktop lets you reorder, combine, rename, or drop commits before you share or merge a branch. You can start it from a branch or a parent commit when the branches share a common ancestor and the source branch has no merge commits.
 
 ## Requirements and limits
 
@@ -76,9 +88,7 @@ Interactive rebase is available only if:
 - Neither branch includes the repo’s initial commit
 - You’re not trying to rebase a parent onto a child (e.g., `main` onto `feature`)
 
-<div class='callout callout--note'>
-  <p><strong>Note:</strong> If you start the rebase in GitKraken Desktop, you must complete it there.</p>
-</div>
+> **Note:** If you start the rebase in GitKraken Desktop, you must complete it there.
 
 ***
 

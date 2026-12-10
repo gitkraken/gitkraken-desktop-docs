@@ -1,6 +1,8 @@
 ---
 title: Manage Git Tags in GitKraken Desktop
-description: Learn how to create, annotate, move, and share Git tags in GitKraken Desktop to mark releases and key commits.
+description: "Mark releases and key commits with Git tags in GitKraken Desktop, then annotate, push, move, or delete them from the Commit Graph or Left Panel."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Mark releases and key commits with Git tags in GitKraken Desktop, then annotate, push, move, or delete them from the Commit Graph or Left Panel."
 product: GitKraken Desktop
 feature: Tags
 content_type: how-to
@@ -16,10 +18,20 @@ llms_include: true
 tags: [tags, releases, annotate, git, versions]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-working-with-repositories"
+    nav_label: "Tags"
+    nav_order: 150
+    nav_parent: "desktop-working-with-repositories"
+    page_type: "content"
+    card_icon: "tag"
+    card_color: "amber"
+    card_description: "Create, annotate, move and push tags"
+    rank_math_description: "Mark releases and key commits with Git tags in GitKraken Desktop, then annotate, push, move, or delete them from the Commit Graph or Left Panel."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to create, annotate, push, move, delete, and filter Git tags in GitKraken Desktop. Tags are useful when you want to mark releases, deployment points, or other important commits and then share or inspect those references from the commit graph or Left Panel.
+Git tags in GitKraken Desktop mark releases, deployment points, or other important commits, and you create, annotate, push, move, delete, and filter them from the Commit Graph or the Left Panel.
 
 ## Requirements and limits
 

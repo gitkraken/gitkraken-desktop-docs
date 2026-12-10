@@ -1,11 +1,14 @@
 ---
 title: Configure GitKraken Self-Hosted Server (LDAP, SMTP, and Super User)
-description: Step-by-step instructions to configure GitKraken Self-Hosted Server. Set up licensing, LDAP authentication, SMTP server, and Super User access.
+description: "Set up GitKraken Self-Hosted Server after installation with a license, Built-in or LDAP authentication, SMTP if you use Built-in, and a Super User account."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Set up GitKraken Self-Hosted Server after installation with a license, Built-in or LDAP authentication, SMTP if you use Built-in, and a Super User account."
 product: GitKraken Self-Hosted
 feature: Self-Hosted Configuration
 content_type: how-to
 audience: enterprise-admin
 plan_required: Enterprise
+role_required: [Server Administrator]
 os_support: [server-linux]
 git_hosts: [n/a]
 integrations: []
@@ -16,23 +19,31 @@ llms_include: true
 tags: [self-hosted, ldap, smtp, super-user, configuration]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-on-premise"
+    nav_label: "Configure Self-Hosted Server"
+    nav_order: 30
+    nav_parent: "desktop-on-premise"
+    page_type: "content"
+    card_icon: "settings"
+    card_color: "purple"
+    card_description: "License, authentication, LDAP, SMTP and Super User setup"
+    rank_math_description: "Set up GitKraken Self-Hosted Server after installation with a license, Built-in or LDAP authentication, SMTP if you use Built-in, and a Super User account."
 ---
 
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to complete the first-time configuration of GitKraken Self-Hosted Server after installation. It covers license upload, authentication mode selection, LDAP setup, SMTP settings, Super User creation, and initial user-management steps needed before the server is ready for administrators and users.
+After installation, you configure GitKraken Self-Hosted Server in a browser: upload the license, choose Built-in or LDAP authentication, set up an SMTP server if you use Built-in authentication, and create the Super User account. When you save, the Manage Users screen opens so you can add users.
 
 ## Requirements and limits
 
-- Use this page after the GitKraken Self-Hosted Server installation is already running and reachable in a browser.
+- Prerequisite: The GitKraken Self-Hosted Server installation is running and reachable in a browser.
 - A valid Self-Hosted license file is required before configuration can be completed.
 - Choose either Built-in authentication or LDAP; SMTP is required unless you use LDAP authentication.
 - The Super User account manages the server, does not consume a user license, and cannot sign in to GitKraken Desktop directly.
 - LDAP setup requires server connection details, group mappings, and user attribute mappings before users can authenticate successfully.
 
-<div class='callout callout--warning'>
-  <p>GitKraken Desktop Self-Hosted and On-Premise Serverless products are sold separately from standard subscriptions. Visit our <a href='https://www.gitkraken.com/git-client/on-premise-pricing?source=help_center&product=gitkraken'>On-Premise Pricing</a> page to learn more.</p>
-</div>
+> **Warning:** GitKraken Desktop Self-Hosted and On-Premise Serverless products are sold separately from standard subscriptions. Visit our <a href='https://www.gitkraken.com/git-client/on-premise-pricing?source=help_center&product=gitkraken'>On-Premise Pricing</a> page to learn more.
 
 ***
 
@@ -132,9 +143,7 @@ Provide the DN of a search user account with read access to users and groups:
 <figcaption style="text-align: center; color: #888">Designate an LDAP search user account</figcaption>
 </figure>
 
-<div class='callout callout--warning'>
-  <p>Note: The Domain Search Password field will always appear blank, even when a value is set.</p>
-</div>
+> **Note:** The Domain Search Password field will always appear blank, even when a value is set.
 
 Enable the Sync Server if you want GitKraken to regularly sync with LDAP:
 
@@ -178,9 +187,7 @@ The Super User is the license owner of GitKraken Self-Hosted. This account:
 <figcaption style="text-align: center; color: #888">Define the Super User account</figcaption>
 </figure>
 
-<div class='callout callout--neutral'>
-  <p>Note: To reset the Super User password, visit the <a href="/gitkraken-desktop/upgrade-enterprise/#how-to-reset-the-super-user-password">upgrade guide</a>.</p>
-</div>
+> **Note:** To reset the Super User password, visit the <a href="/gitkraken-desktop/upgrade-enterprise/#how-to-reset-the-super-user-password">upgrade guide</a>.
 
 Configuration is now complete! You should see the 'Manage Users' screen, where you can begin adding users.
 

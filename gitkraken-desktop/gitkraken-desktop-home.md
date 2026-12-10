@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop Documentation & Support | Master Git with GitKraken
-description: Learn Git and run coding agents on their own branches with GitKraken Desktop. Find install guides, tutorials, integrations, release notes, and FAQs.
+title: GitKraken Desktop Documentation & Support
+description: "Install GitKraken Desktop, run coding agents on their own branches and worktrees, and find integration guides, release notes, and FAQs."
+post_date: "2022-05-18 22:20:51"
+post_excerpt: "Install GitKraken Desktop, run coding agents on their own branches and worktrees, and find integration guides, release notes, and FAQs."
 product: GitKraken Desktop
 feature: Help Center Home
 content_type: home
@@ -16,11 +18,20 @@ llms_include: true
 tags: [home, docs, help-center, getting-started]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "gitkraken-desktop-home"
+    nav_label: "GitKraken Desktop Documentation & Support"
+    nav_order: 10
+    nav_parent: ""
+    page_type: "main-index"
+    rank_math_description: "Install GitKraken Desktop, run coding agents on their own branches and worktrees, and find integration guides, release notes, and FAQs."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
 GitKraken Desktop is a visual Git client for Windows, macOS, and Linux. You can use it for everyday Git work and to run coding agents on their own branches and worktrees, where their changes show up in the Commit Graph next to yours.
+
+---
 
 <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px 32px; margin-bottom:24px;">
   <p style="flex:1 1 300px; margin:0;">Start here to find installation steps, interface walkthroughs, coding agent workflows, worktrees, terminal usage, integrations, release notes, and support resources for GitKraken Desktop.</p>

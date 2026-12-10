@@ -1,6 +1,8 @@
 ---
 title: Git Hooks in GitKraken Desktop
-description: Learn how to create, configure, and manage Git hooks in GitKraken Desktop. Supports custom hook paths, error handling, and pre-push validations.
+description: "GitKraken Desktop runs your Git hooks on commit, push, merge, and rebase, with a custom hooks path per repository and an option to skip hooks for one commit."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "GitKraken Desktop runs your Git hooks on commit, push, merge, and rebase, with a custom hooks path per repository and an option to skip hooks for one commit."
 product: GitKraken Desktop
 feature: Git Hooks
 content_type: how-to
@@ -16,11 +18,21 @@ llms_include: true
 tags: [githooks, hooks, pre-push, validation, core-hookspath]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-working-with-repositories"
+    nav_label: "Git Hooks"
+    nav_order: 70
+    nav_parent: "desktop-working-with-repositories"
+    page_type: "content"
+    card_icon: "code"
+    card_color: "amber"
+    card_description: "Run Git hooks from GitKraken Desktop actions"
+    rank_math_description: "GitKraken Desktop runs your Git hooks on commit, push, merge, and rebase, with a custom hooks path per repository and an option to skip hooks for one commit."
 ---
 
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to create, configure, and troubleshoot Git hooks in GitKraken Desktop for commit, push, merge, and rebase workflows. It explains where hooks live, how custom hook paths work, which hook types GitKraken triggers, and how to bypass hooks intentionally when a commit should skip automation.
+Git hooks in your repository run when you commit, push, merge, or rebase in GitKraken Desktop, and any hook that exits with a non-zero code blocks the action. Hooks live in `.git/hooks` by default, and you can set a custom hooks folder per repository in <kbd>Preferences > Git Hooks</kbd>.
 
 ## Requirements and limits
 
@@ -221,9 +233,7 @@ Open Visual Studio Code and go to <kbd><strong>~/repo/.git/hooks</strong></kbd>.
 <figcaption style="text-align: center; color: #888">Creating a new Git hook file in VS Code</figcaption>
 </figure>
 
-<div class='callout callout--warning'>
-    <p>Note 📝 - You may need to make the .git folder visible in VS Code by adjusting <code>files.exclude</code> settings.</p>
-</div>
+> **Warning:** Note 📝 - You may need to make the .git folder visible in VS Code by adjusting <code>files.exclude</code> settings.
 
 **2. Make the file executable**  
 Open the GitKraken Terminal and change to the `.git/hooks` directory. Run:
@@ -237,9 +247,7 @@ chmod +x pre-commit
 <figcaption style="text-align: center; color: #888">Making the pre-commit file executable using terminal</figcaption>
 </figure>
 
-<div class='callout callout--warning'>
-    <p><strong>Note:</strong> If your terminal is not set up in GitKraken Desktop, see <a href="/gitkraken-desktop/tips/#how-to-open-the-gitkraken-desktop-terminal">How to open the GitKraken Desktop terminal</a>.</p>
-</div>
+> **Note:** If your terminal is not set up in GitKraken Desktop, see <a href="/gitkraken-desktop/tips/#how-to-open-the-gitkraken-desktop-terminal">How to open the GitKraken Desktop terminal</a>.
 
 **3. Write your bash script**  
 Use a text editor to define your `pre-commit` script. Start with the correct shebang:
@@ -290,9 +298,7 @@ launchctl setenv YOURVAR value
 
 To skip Git hooks during a commit, use the `Commit and skip hooks` option.
 
-<div class='callout callout--warning'>
-    <p>Note 📝 - This option disables all hooks triggered by the commit action.</p>
-</div>
+> **Warning:** Note 📝 - This option disables all hooks triggered by the commit action.
 
 <figure>
 <img src='/wp-content/uploads/skip-hook-2025@2x.png' class="help-center-img img-bordered" alt="GitKraken Desktop commit panel showing a checkbox to skip Git hooks during commit" />
@@ -309,13 +315,3 @@ To configure a global path, add the following to your `.gitconfig`:
 [core]
     hooksPath = /path/to/your/hooks
 ```
-
-
-<style>
-pre{position:relative;min-height:3em}
-.copy-btn{position:absolute;top:8px;right:8px;display:flex;align-items:center;justify-content:center;height:28px;padding:0 8px;background:rgba(128,128,128,.12);border:1px solid rgba(128,128,128,.2);border-radius:4px;cursor:pointer;color:#999;opacity:0;transition:opacity .15s,background .15s,color .15s;font-size:11px;font-family:sans-serif}
-pre:hover .copy-btn{opacity:1}
-.copy-btn:hover{background:rgba(128,128,128,.25);color:#555}
-.copy-btn.copied{color:#22c55e;border-color:rgba(34,197,94,.3)}
-</style>
-<script>(function(){var C='Copy',K='Copied!';function cp(t){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t);var x=document.createElement('textarea');x.value=t;x.style.cssText='position:fixed;opacity:0';document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(x);return Promise.resolve()}function init(){document.querySelectorAll('pre').forEach(function(p){if(p.querySelector('.copy-btn'))return;var b=document.createElement('button');b.className='copy-btn';b.setAttribute('aria-label','Copy code');b.innerHTML=C;p.appendChild(b);b.addEventListener('click',function(){var el=p.querySelector('code')||p,cl=el.cloneNode(true),bn=cl.querySelector('.copy-btn');if(bn)bn.remove();cp((cl.innerText||cl.textContent).trimEnd()).then(function(){b.innerHTML=K;b.classList.add('copied');setTimeout(function(){b.innerHTML=C;b.classList.remove('copied')},2000)})})})}document.readyState==='loading'?document.addEventListener('DOMContentLoaded',init):init()})()</script>

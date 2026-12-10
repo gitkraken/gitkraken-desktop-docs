@@ -1,6 +1,8 @@
 ---
 title: Add, Delete, and Filter Files in GitKraken Desktop
-description: Learn how to create, delete, and manage files and folders in GitKraken Desktop using the Command Palette, context menu, and file filter. This page covers file and folder operations only — for adding or removing remotes, see the Remotes documentation.
+description: "In GitKraken Desktop, you can create files and folders from the Command Palette or Commit Panel, delete any repository file, and filter the file list."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "In GitKraken Desktop, you can create files and folders from the Command Palette or Commit Panel, delete any repository file, and filter the file list."
 product: GitKraken Desktop
 feature: File Management
 content_type: how-to
@@ -16,14 +18,22 @@ llms_include: true
 tags: [files, folders, create, delete, filter]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-working-with-files"
+    nav_label: "Add, Delete, and Filter Files"
+    nav_order: 10
+    nav_parent: "desktop-working-with-files"
+    page_type: "content"
+    card_icon: "file-plus"
+    card_color: "blue"
+    card_description: "Create, delete and filter files and folders"
+    rank_math_description: "In GitKraken Desktop, you can create files and folders from the Command Palette or Commit Panel, delete any repository file, and filter the file list."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-<div class="callout callout--note">
-<p><strong>Note:</strong> This page covers creating, deleting, and filtering files inside a repository. To add or remove a remote repository, see <a href="/gitkraken-desktop/pushing-and-pulling/">Remote Repositories and Pushing/Pulling</a>.</p>
-</div>
+> **Note:** To add or remove a remote repository, see <a href="/gitkraken-desktop/pushing-and-pulling/">Remote Repositories and Pushing/Pulling</a>.
 
-Use this page to create files, create folders, delete files, and filter repository contents from inside GitKraken Desktop. It covers both Command Palette and context-menu workflows, plus the `View all files` mode you need when you want to delete or locate files outside the current staged or changed set.
+Create files and folders in GitKraken Desktop from the Command Palette or the Commit Panel context menu, and delete files from the Commit Panel. To delete or filter files outside the current staged or changed set, turn on `View all files` first.
 
 ## Requirements and limits
 

@@ -1,6 +1,8 @@
 ---
 title: Improve GitKraken Desktop Performance
 description: Troubleshoot and fix performance issues in GitKraken Desktop with maintenance tips and optimization settings.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Troubleshoot and fix performance issues in GitKraken Desktop with maintenance tips and optimization settings."
 product: GitKraken Desktop
 feature: Performance Troubleshooting
 content_type: troubleshooting
@@ -16,10 +18,20 @@ llms_include: true
 tags: [performance, troubleshooting, optimization, maintenance, large-repos]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-known-issues"
+    nav_label: "Improving Performance"
+    nav_order: 20
+    nav_parent: "desktop-known-issues"
+    page_type: "content"
+    card_icon: "gauge"
+    card_color: "red"
+    card_description: "Speed up large repositories and the Commit Graph"
+    rank_math_description: "Troubleshoot and fix performance issues in GitKraken Desktop with maintenance tips and optimization settings."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to diagnose slow or unresponsive behavior in GitKraken Desktop, especially in large or complex repositories. It focuses on practical fixes such as repository maintenance, graph-size limits, auto-fetch changes, branch cleanup, LFS cleanup, and build verification for macOS systems.
+GitKraken Desktop can become slow or unresponsive in large or complex repositories. Repository maintenance, a lower graph-size limit, disabling auto-fetch, branch cleanup, and LFS cleanup can improve responsiveness, and on macOS you can check that the installed build matches your chip.
 
 ## Requirements and limits
 
@@ -91,6 +103,4 @@ It’s an easy check:
 
 
 
-<div class='callout callout--basic'>
-    <p><strong>Note:</strong> Performance issues may also be impacted by file system speed, antivirus scanning, or external integrations. If the above steps don’t help, reach out to <a href="https://help.gitkraken.com/gitkraken-desktop/contact-support/">GitKraken support</a>.</p>
-</div>
+> **Note:** Performance issues may also be impacted by file system speed, antivirus scanning, or external integrations. If the steps do not help, reach out to <a href="https://help.gitkraken.com/gitkraken-desktop/contact-support/">GitKraken support</a>.

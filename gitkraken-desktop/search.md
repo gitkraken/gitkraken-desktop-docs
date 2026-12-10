@@ -1,6 +1,8 @@
 ---
 title: How to Search Git Commits in GitKraken Desktop
-description: Discover how to find commits by message, SHA, or author in GitKraken Desktop. Learn how to configure graph limits and use the search bar or Command Palette.
+description: "Commit search in GitKraken Desktop finds commits by message, SHA, or author, and you can load more Commit Graph history when results look incomplete."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Commit search in GitKraken Desktop finds commits by message, SHA, or author, and you can load more Commit Graph history when results look incomplete."
 product: GitKraken Desktop
 feature: Commit Search
 content_type: reference
@@ -16,10 +18,20 @@ llms_include: true
 tags: [search, commits, graph, command-palette, history]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-working-with-commits"
+    nav_label: "Search Git Commits"
+    nav_order: 40
+    nav_parent: "desktop-working-with-commits"
+    page_type: "content"
+    card_icon: "search"
+    card_color: "green"
+    card_description: "Find commits by message, SHA or author"
+    rank_math_description: "Commit search in GitKraken Desktop finds commits by message, SHA, or author, and you can load more Commit Graph history when results look incomplete."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to search commit history in GitKraken Desktop by message, SHA, or author and to control how much history is loaded into the Commit Graph. It is useful when search results seem incomplete because the graph depth is limited or when you want to jump into commit search from anywhere in the app.
+Search commit history in GitKraken Desktop by message, SHA, or author from the search bar or the Command Palette. If the Commit Graph has not loaded enough history, results can look incomplete, so you can set how many commits the graph loads in Preferences.
 
 ## Requirements and limits
 
@@ -34,9 +46,7 @@ Use this page to search commit history in GitKraken Desktop by message, SHA, or 
 
 By default, GitKraken Desktop displays up to 2000 commits on the Commit Graph. To view a deeper history of your repo, set the initial number of commits to display on the graph to your preference. 
 
-<div class='callout callout--basic'>
-  <p><strong>Increase graph depth when:</strong> search results look incomplete because GitKraken Desktop has not loaded enough history. <strong>Don't raise the limit unnecessarily when:</strong> the missing result is likely due to the query itself rather than the current graph depth.</p>
-</div>
+> **Note:** **Increase graph depth when:** search results look incomplete because GitKraken Desktop has not loaded enough history. <strong>Don't raise the limit unnecessarily when:</strong> the missing result is likely due to the query itself rather than the current graph depth.
 
 Navigate to <kbd>Preferences</kbd> from the gear menu in the upper right corner, and find <kbd>Initial Commits in Graph</kbd> under <kbd>General</kbd>. There is no limit to how many commits can be displayed. 
 
@@ -53,9 +63,7 @@ Above this setting, you'll also find an option to <kbd>Show All Commits in Graph
 
 The search bar in the upper right of the application defaults to commit search.
 
-<div class='callout callout--basic'>
-  <p><strong>Use commit search when:</strong> you know part of a message, SHA, or author and want to jump directly to matching commits. <strong>Use the Command Palette when:</strong> you need to start a search workflow from anywhere in the app instead of from the current repo view.</p>
-</div>
+> **Note:** **Use commit search when:** you know part of a message, SHA, or author and want to jump directly to matching commits. <strong>Use the Command Palette when:</strong> you need to start a search workflow from anywhere in the app instead of from the current repo view.
 
 <figure>
   <img src='/wp-content/uploads/commit-search-2025.png' 

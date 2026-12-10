@@ -1,6 +1,8 @@
 ---
 title: Azure DevOps Integration with GitKraken Desktop
 description: Connect GitKraken Desktop to Azure DevOps to manage repositories, SSH keys, and pull requests using OAuth or Personal Access Tokens.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Connect GitKraken Desktop to Azure DevOps to manage repositories, SSH keys, and pull requests using OAuth or Personal Access Tokens."
 product: GitKraken Desktop
 feature: Azure DevOps Integration
 content_type: how-to
@@ -16,10 +18,20 @@ llms_include: true
 tags: [azure-devops, integration, oauth, pat, ssh]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-integrations-with-git-providers"
+    nav_label: "Azure DevOps"
+    nav_order: 70
+    nav_parent: "desktop-integrations-with-git-providers"
+    page_type: "content"
+    card_icon: "brand-azure"
+    card_color: "blue"
+    card_description: "Connect Azure DevOps with OAuth or a personal access token"
+    rank_math_description: "Connect GitKraken Desktop to Azure DevOps to manage repositories, SSH keys, and pull requests using OAuth or Personal Access Tokens."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to connect GitKraken Desktop to Azure DevOps for repository access, pull request work, and SSH setup by using OAuth or a personal access token. The integration requires a Pro subscription or higher, and PAT authentication is the fallback when an Azure DevOps organization blocks third-party OAuth access.
+Connect GitKraken Desktop to Azure DevOps with OAuth or a personal access token for repository access, pull request work, and SSH setup. The integration requires a Pro subscription or higher, and PAT authentication is the fallback when an Azure DevOps organization blocks third-party OAuth access.
 
 ## Requirements and limits
 
@@ -64,17 +76,13 @@ After connecting, GitKraken Desktop can browse your Azure DevOps repositories wh
 - Add remotes for Azure DevOps repositories.
 - Create and view pull requests, and add reviewers.
 
-<div class='callout callout--warning'>
-  <p><strong>Note:</strong> The Azure DevOps integration requires a <a href="https://www.gitkraken.com/pricing?source=help_center&product=gitkraken" target="_blank">Pro subscription</a> tier or higher.</p>
-</div>
+> **Note:** The Azure DevOps integration requires a <a href="https://www.gitkraken.com/pricing?source=help_center&product=gitkraken" target="_blank">Pro subscription</a> tier or higher.
 
 ***
 
 ## How to authenticate with Azure DevOps
 
-<div class='callout callout--basic'>
-  <p><strong>Use OAuth when:</strong> your Azure DevOps organization allows third-party application access and you want the simplest browser-based setup. <strong>Use a PAT when:</strong> OAuth is blocked by policy or you need token-based access that matches your organization's security controls.</p>
-</div>
+> **Note:** **Use OAuth when:** your Azure DevOps organization allows third-party application access and you want the simplest browser-based setup. <strong>Use a PAT when:</strong> OAuth is blocked by policy or you need token-based access that matches your organization's security controls.
 
 To authenticate with Azure DevOps:
 
@@ -150,9 +158,7 @@ After you connect, generate a new SSH key:
 
 ## What Azure DevOps OAuth enables in GitKraken Desktop
 
-<div class='callout callout--basic'>
-  <p><strong>Use the Azure DevOps integration when:</strong> you want repository discovery, remotes, and pull request workflows directly in GitKraken Desktop. <strong>Do not rely on it alone when:</strong> your Azure DevOps setup requires organization-specific workflows outside the features surfaced here.</p>
-</div>
+> **Note:** **Use the Azure DevOps integration when:** you want repository discovery, remotes, and pull request workflows directly in GitKraken Desktop. <strong>Do not rely on it alone when:</strong> your Azure DevOps setup requires organization-specific workflows outside the features surfaced here.
 
 When you are authenticated, GitKraken Desktop lets you:
 
@@ -178,9 +184,7 @@ You can still enter a remote URL manually.
 
 GitKraken Desktop supports 1 Azure DevOps account per profile. With a paid Pro, Teams, or Enterprise plan, use multiple [profiles](/gitkraken-desktop/profiles/) to switch between accounts.
 
-<div class='callout callout--basic'>
-  <p><strong>Use multiple profiles when:</strong> you need to switch cleanly between separate Azure DevOps identities or organizations. <strong>Do not use multiple profiles when:</strong> one account already covers the repos you need and profile switching would only add overhead.</p>
-</div>
+> **Note:** **Use multiple profiles when:** you need to switch cleanly between separate Azure DevOps identities or organizations. <strong>Do not use multiple profiles when:</strong> one account already covers the repos you need and profile switching would only add overhead.
 
 ***
 

@@ -1,6 +1,8 @@
 ---
 title: GitKraken Desktop + GitLab Self-Managed Issues Integration
-description: Connect GitKraken with GitLab Self-Managed to preview, manage, and filter issues directly from your Git workflow.
+description: "GitKraken Desktop shows issues from GitLab Self-Managed 13.1 or newer in the Left Panel, view-only for Community users and editable on paid plans."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "GitKraken Desktop shows issues from GitLab Self-Managed 13.1 or newer in the Left Panel, view-only for Community users and editable on paid plans."
 product: GitKraken Desktop
 feature: GitLab Self-Managed Issues Integration
 content_type: how-to
@@ -16,15 +18,23 @@ llms_include: true
 tags: [gitlab-self-managed, issues, self-hosted, filters, branching]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-integrations-with-issue-trackers"
+    nav_label: "GitLab Self-Managed Issues"
+    nav_order: 70
+    nav_parent: "desktop-integrations-with-issue-trackers"
+    page_type: "content"
+    card_icon: "brand-gitlab"
+    card_color: "green"
+    card_description: "Issues from GitLab Self-Managed"
+    rank_math_description: "GitKraken Desktop shows issues from GitLab Self-Managed 13.1 or newer in the Left Panel, view-only for Community users and editable on paid plans."
 ---
 
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to connect GitKraken Desktop to GitLab Self-Managed Issues so you can preview, manage, filter, and branch from issues alongside your repository work. This integration shares the GitLab Self-Managed connection, requires GitLab Self-Managed 13.1 or newer, and is view-only for Community users.
+Issues from your GitLab Self-Managed instance load in the ISSUES section of the GitKraken Desktop Left Panel, where you can preview, filter, and open issue details. This integration shares the GitLab Self-Managed connection, requires GitLab Self-Managed 13.1 or newer, and is view-only for Community users.
 
-<div class='callout callout--basic'>
-    <p>The GitLab Self-Managed Issues integration is view-only for Community users. To unlock all features, consider upgrading to a <a href="https://gitkraken.com/pricing?source=help_center&product=gitkraken">paid GitKraken license</a>.</p>
-</div>
+> **Note:** The GitLab Self-Managed Issues integration is view-only for Community users. To unlock all features, consider upgrading to a <a href="https://gitkraken.com/pricing?source=help_center&product=gitkraken">paid GitKraken license</a>.
 
 ## Requirements and limits
 
@@ -46,9 +56,7 @@ Use this page to connect GitKraken Desktop to GitLab Self-Managed Issues so you 
 
 ## Requirements
 
-<div class='callout callout--warning'>
-    <p>This integration requires GitLab Self-Managed version 13.1 or newer.</p>
-</div>
+> **Warning:** This integration requires GitLab Self-Managed version 13.1 or newer.
 
 ---
 
@@ -67,9 +75,7 @@ To edit issues, create issue-based branches, or open issues in GitLab Self-Manag
 
 The GitLab Self-Managed and GitLab Self-Managed Issues integrations share the same connection.
 
-<div class='callout callout--basic'>
-    <p><strong>Use GitLab Self-Managed Issues in GitKraken Desktop when:</strong> you already have the self-managed GitLab integration connected and want issue workflows next to your repository work. <strong>Don't use this page when:</strong> you still need to configure the underlying self-managed GitLab connection first.</p>
-</div>
+> **Note:** **Use GitLab Self-Managed Issues in GitKraken Desktop when:** you already have the self-managed GitLab integration connected and want issue workflows next to your repository work. <strong>Connect GitLab Self-Managed first when:</strong> you still need to configure the underlying self-managed GitLab connection.
 
 Set up the integration from the ISSUES section in the Left Panel or from <kbd>Preferences > Integrations</kbd>.
 
@@ -81,9 +87,7 @@ Follow these [GitLab Self-Managed authentication steps](/gitkraken-desktop/gitla
 
 Once connected, the GitLab Self-Managed Issues integration provides the same functionality as the GitLab Issues integration:
 
-<div class='callout callout--basic'>
-    <p><strong>Use the in-app issue workflow when:</strong> you want issue context, filtering, and branching without leaving GitKraken Desktop. <strong>Don't rely on it alone when:</strong> you need broader project-management features outside the issue workflows documented here.</p>
-</div>
+> **Note:** **Use the in-app issue workflow when:** you want issue context, filtering, and branching without leaving GitKraken Desktop. <strong>Don't rely on it alone when:</strong> you need broader project-management features outside the issue workflows documented here.
 
 - [Preview GitLab Issues](/gitkraken-desktop/gitlab-issues/#how-to-preview-gitlab-issues)
 - [View and Edit GitLab Issue Details](/gitkraken-desktop/gitlab-issues/#how-to-view-and-edit-gitlab-issue-details)

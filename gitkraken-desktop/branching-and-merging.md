@@ -1,6 +1,8 @@
 ---
 title: Branch, Merge, and Rebase in GitKraken Desktop
-description: Learn how to create branches, merge code, and rebase commits using GitKraken Desktop. Includes merge conflict resolution and external tool setup.
+description: "Create branches in GitKraken Desktop, then merge or rebase them by drag and drop and resolve conflicts in the Merge Tool or an external merge tool."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Create branches in GitKraken Desktop, then merge or rebase them by drag and drop and resolve conflicts in the Merge Tool or an external merge tool."
 product: GitKraken Desktop
 feature: Branching and Merging
 content_type: how-to
@@ -16,12 +18,23 @@ llms_include: true
 tags: [branches, merge, rebase, conflicts, squash]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-working-with-repositories"
+    nav_label: "Branch, Merge, and Rebase"
+    nav_order: 40
+    nav_parent: "desktop-working-with-repositories"
+    page_type: "content"
+    card_icon: "git-branch"
+    card_color: "amber"
+    card_description: "Create branches, merge, rebase and resolve conflicts"
+    rank_math_description: "Create branches in GitKraken Desktop, then merge or rebase them by drag and drop and resolve conflicts in the Merge Tool or an external merge tool."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to create, rename, delete, merge, and rebase branches in GitKraken Desktop, resolve merge conflicts, and set up an external merge tool. Compare merge-based and rebase-based workflows to choose the right history strategy for your branch.
+Drag one branch onto another in GitKraken Desktop to merge or rebase it, and create, rename, or delete branches from the Commit Graph or the Left Panel. When a merge has conflicts, resolve them in the built-in Merge Tool or in an external merge tool.
 
-**Key constraints:**
+## Key constraints
+
 - Merge strategy: Use merge to preserve branch history; use rebase to move commits onto a new base and keep history more linear
 - Merge conflict editor: The in-app merge conflict output editor requires a paid GitKraken license
 - Squash merge behavior: With **Squash** enabled, GitKraken Desktop stages the merge result but does not create the final commit automatically
@@ -68,9 +81,7 @@ To delete a branch, first check out a different branch, then right-click the tar
 
 Create a new branch when working on a feature or fix. Right-click any commit to open the context menu and create a branch.
 
-<div class='callout callout--basic'>
-  <p><strong>Use branches when:</strong> you want to isolate a feature, fix, or experiment from the main line of development. <strong>Do not keep branches around when:</strong> the work is complete and the branch can be merged or deleted to reduce graph clutter.</p>
-</div>
+> **Note:** **Use branches when:** you want to isolate a feature, fix, or experiment from the main line of development. <strong>Do not keep branches around when:</strong> the work is complete and the branch can be merged or deleted to reduce graph clutter.
 
 <figure>
   <img src="/wp-content/uploads/add-branch@2x.png" class="help-center-img img-bordered" alt="Right-click menu in GitKraken Desktop showing option to create a new branch from a selected commit">
@@ -132,9 +143,7 @@ Use multi-select in the Left Panel to delete several branches at once:
   <figcaption style="text-align:center; color:#888">Select and delete multiple branches</figcaption>
 </figure>
 
-<div class='callout callout--warning'>
-  <p><strong>Caution:</strong> Deleting a branch is permanent.</p>
-</div>
+> **Caution:** Deleting a branch is permanent.
 
 ### How to pin a branch to the left
 
@@ -183,13 +192,10 @@ Merging combines changes from one branch into another. To merge:
 - Drag and drop one branch onto your target branch
 - Right-click the source branch and choose **Merge**
 
-<div class='callout callout--basic'>
-  <p><strong>Use merge when:</strong> you want to preserve the full branch history. <strong>Use rebase when:</strong> you want to move commits onto a new base and keep the history more linear before sharing or merging.</p>
-</div>
+> **Note:** **Use merge when:** you want to preserve the full branch history. <strong>Use rebase when:</strong> you want to move commits onto a new base and keep the history more linear before sharing or merging.
 
-<div class='callout callout--basic'>
-  <p><strong>Do not use merge when:</strong> your team expects a rebased, linear branch before review or integration. <strong>Do not use rebase when:</strong> collaborators are already building on the commits you plan to rewrite.</p>
-</div>
+
+> **Note:** **Do not use merge when:** your team expects a rebased, linear branch before review or integration. <strong>Do not use rebase when:</strong> collaborators are already building on the commits you plan to rewrite.
 
 <figure>
   <img src="/wp-content/uploads/merge-right@2x.png" class="help-center-img img-bordered" alt="Context menu showing option to merge dev branch into production branch in GitKraken Desktop">
@@ -198,17 +204,13 @@ Merging combines changes from one branch into another. To merge:
 
 If the branches have no conflicts, GitKraken Desktop merges the changes automatically.
 
-<div class='callout callout--warning'>
-  <p>The in-app merge conflict output editor is available with a <a href="https://gitkraken.com/pricing?product=gitkraken&source=help_center" target="_blank">Paid</a> license.</p>
-</div>
+> **Warning:** The in-app merge conflict output editor is available with a <a href="https://gitkraken.com/pricing?product=gitkraken&source=help_center" target="_blank">Paid</a> license.
 
 ### When to use squash merges
 
 When you enable the **Squash** setting, GitKraken Desktop stages all changes from the source branch locally without creating a merge commit automatically. You then commit the squashed result manually, which produces a single, clean commit on the target branch.
 
-<div class='callout callout--basic'>
-  <p><strong>Use squash merges when:</strong> you want one clean commit on the target branch and do not need to preserve each feature-branch commit. <strong>Do not use squash when:</strong> the individual commits matter for auditing, review context, or future debugging.</p>
-</div>
+> **Note:** **Use squash merges when:** you want one clean commit on the target branch and do not need to preserve each feature-branch commit. <strong>Do not use squash when:</strong> the individual commits matter for auditing, review context, or future debugging.
 
 Squash merges keep a linear history on your main branch without the individual commits from a feature branch.
 
@@ -223,9 +225,7 @@ To enable squash merges:
 
 After merging with squash enabled, review the staged changes in the Commit Panel and commit them manually.
 
-<div class='callout callout--basic'>
-  <p><strong>Note:</strong> With squash enabled, GitKraken Desktop stages all changes but does not create the merge commit for you. You must commit manually to complete the merge.</p>
-</div>
+> **Note:** With squash enabled, GitKraken Desktop stages all changes but does not create the merge commit for you. You must commit manually to complete the merge.
 
 ### How to resolve conflicts in the Merge Conflict Editor
 
@@ -255,9 +255,7 @@ Use checkboxes or click <button class='button button--success button--ui button-
 
 After resolving, save and commit the output.
 
-<div class='callout callout--basic'>
-  <p><strong>Tip:</strong> Use <kbd>Ctrl/⌘ + F</kbd> to search inside the Merge Tool.</p>
-</div>
+> **Tip:** Use <kbd>Ctrl/⌘ + F</kbd> to search inside the Merge Tool.
 
 <figure>
   <img src="/wp-content/uploads/merge-tool-gif.gif" class="help-center-img img-bordered" alt="Resolving a merge conflict in the GitKraken Desktop Merge Tool by selecting side B, saving, and clicking Commit and Merge.">
@@ -268,9 +266,7 @@ After resolving, save and commit the output.
 
 Set your preferred merge tool under <em>Preferences > External Tools</em>.
 
-<div class='callout callout--basic'>
-  <p><strong>Use the built-in merge tool when:</strong> you want to stay inside GitKraken Desktop and the supported editor meets your needs. <strong>Use an external merge tool when:</strong> your team already relies on a supported third-party tool or you need a workflow GitKraken Desktop does not provide directly.</p>
-</div>
+> **Note:** **Use the built-in merge tool when:** you want to stay inside GitKraken Desktop and the supported editor meets your needs. <strong>Use an external merge tool when:</strong> your team already relies on a supported third-party tool or you need a workflow GitKraken Desktop does not provide directly.
 
 Supported tools:
 - Beyond Compare
@@ -317,9 +313,7 @@ Right-click a conflicted file and select:
 
 **Conflict Prevention** in GitKraken Desktop warns you about potential conflicts before a merge. See [Conflict Prevention](/gitkraken-desktop/conflict-prevention/).
 
-<div class='callout callout--warning'>
-  <p>Conflict Prevention is available on the Advanced plan or higher.</p>
-</div>
+> **Warning:** Conflict Prevention is available on the Advanced plan or higher.
 
 ***
 
@@ -355,7 +349,8 @@ You can rebase a specific range of commits onto another branch without performin
 
 GitKraken Desktop provides 2 ways to do this:
 
-**Option 1:** Multi-select a range of commits:
+#### Option 1: Multi-select a range of commits
+
 1. Check out the target branch.
 2. In the Commit Graph, hold <kbd>Shift</kbd> and click to select a range of commits on the source branch.
 3. Right-click the base branch and select **Rebase N commits onto [branch]**.
@@ -365,7 +360,8 @@ GitKraken Desktop provides 2 ways to do this:
   <figcaption style="text-align:center; color:#888">Right-click the target branch after selecting a commit range to rebase</figcaption>
 </figure>
 
-**Option 2:** Select a single pivot commit:
+#### Option 2: Select a single pivot commit
+
 1. Select one commit in the middle of your current branch. The commits between the selected commit and the head of the branch must not include a merge commit.
 2. Right-click the target branch.
 3. Select **Rebase N commits onto [branch]**.

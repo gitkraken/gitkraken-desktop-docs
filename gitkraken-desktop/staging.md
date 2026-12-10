@@ -1,6 +1,8 @@
 ---
 title: Stage, Unstage, and Ignore Files in GitKraken Desktop
-description: Learn how to stage, unstage, discard changes, and manage .gitignore rules when committing in GitKraken Desktop. Includes line-by-line diff staging.
+description: "In GitKraken Desktop, stage or unstage whole files or single lines, discard changes, and add ignore rules to the root-level .gitignore file."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "In GitKraken Desktop, stage or unstage whole files or single lines, discard changes, and add ignore rules to the root-level .gitignore file."
 product: GitKraken Desktop
 feature: Staging
 content_type: how-to
@@ -16,11 +18,21 @@ llms_include: true
 tags: [staging, unstage, gitignore, wip, diff]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-working-with-commits"
+    nav_label: "Stage, Unstage, and Ignore Files"
+    nav_order: 10
+    nav_parent: "desktop-working-with-commits"
+    page_type: "content"
+    card_icon: "list-check"
+    card_color: "green"
+    card_description: "Stage, unstage, discard and ignore changes"
+    rank_math_description: "In GitKraken Desktop, stage or unstage whole files or single lines, discard changes, and add ignore rules to the root-level .gitignore file."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to stage, unstage, discard, and ignore files in GitKraken Desktop from the Commit Panel and diff view.
+Stage, unstage, discard, and ignore files in GitKraken Desktop from the Commit Panel, and work with single lines or hunks in the diff view. Select the `//WIP` node in the Commit Graph to open the Commit Panel with your uncommitted changes.
 
 ## Requirements and limits
 
@@ -88,9 +100,7 @@ You can also:
     <figcaption style="text-align: center; color: #888;">Right-click to stage specific lines or hunks.</figcaption>
 </figure>
 
-<div class='callout callout--success'>
-<p><strong>Tip:</strong> Use <a href="/gitkraken-desktop/keyboard-shortcuts/#keyboard-shortcuts-for-repo-actions">keyboard shortcuts</a> to speed up staging actions.</p>
-</div>
+> **Tip:** Use <a href="/gitkraken-desktop/keyboard-shortcuts/#keyboard-shortcuts-for-repo-actions">keyboard shortcuts</a> to speed up staging actions.
 
 ***
 
@@ -160,9 +170,7 @@ You can choose to:
 
 GitKraken Desktop adds the rule to the `.gitignore` file at the root of your repository.
 
-<div class='callout callout--note'>
-<p><strong>Note:</strong> GitKraken Desktop uses only the root-level <code>.gitignore</code> file. It does not read nested <code>.gitignore</code> files.</p>
-</div>
+> **Note:** GitKraken Desktop uses only the root-level <code>.gitignore</code> file. It does not read nested <code>.gitignore</code> files.
 
 ### How to ignore previously tracked files
 

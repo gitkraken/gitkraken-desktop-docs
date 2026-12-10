@@ -1,6 +1,8 @@
 ---
 title: GitHub Enterprise Integration with GitKraken Desktop
-description: Connect GitKraken Desktop with your GitHub Enterprise Server to manage repos, pull requests, SSH keys, and profiles using OAuth or access tokens.
+description: "A personal access token connects GitKraken Desktop to GitHub Enterprise Server, so you can clone repos, add remotes, upload SSH keys, and create pull requests."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "A personal access token connects GitKraken Desktop to GitHub Enterprise Server, so you can clone repos, add remotes, upload SSH keys, and create pull requests."
 product: GitKraken Desktop
 feature: GitHub Enterprise Server Integration
 content_type: how-to
@@ -16,14 +18,22 @@ llms_include: true
 tags: [github-enterprise-server, self-hosted, token, ssh, pull-requests]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-integrations-with-git-providers"
+    nav_label: "GitHub Enterprise Server"
+    nav_order: 20
+    nav_parent: "desktop-integrations-with-git-providers"
+    page_type: "content"
+    card_icon: "brand-github"
+    card_color: "blue"
+    card_description: "Connect GitHub Enterprise Server with a personal access token"
+    rank_math_description: "A personal access token connects GitKraken Desktop to GitHub Enterprise Server, so you can clone repos, add remotes, upload SSH keys, and create pull requests."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-This page explains how to connect GitKraken Desktop to GitHub Enterprise Server so you can authenticate, browse repositories, manage remotes, upload SSH keys, and work with pull requests from one interface. Use it when setting up a self-hosted GitHub Enterprise Server connection or switching between enterprise accounts with profiles.
+To connect GitKraken Desktop to GitHub Enterprise Server, enter your server's host domain and a personal access token in <kbd>Preferences > Integrations</kbd>. Once connected, you can browse repositories when cloning, add remotes, upload SSH keys, and create and view pull requests, with one GitHub Enterprise Server account per profile.
 
-<div class='callout callout--warning'>
-    <p><strong>Note:</strong> GitHub Enterprise Server integration is available on Advanced, Business, and Enterprise plans.</p>
-</div>
+> **Note:** GitHub Enterprise Server integration is available on Advanced, Business, and Enterprise plans.
 
 ## Requirements and limits
 
@@ -73,13 +83,10 @@ Once connected, you can browse repositories when cloning, add remotes, and creat
 
 ## How to connect GitHub Enterprise Server
 
-<div class='callout callout'>
-    <p><strong>Note:</strong> GitKraken supports any GitHub Enterprise Server version released within the past year.</p>
-</div>
+> **Note:** GitKraken supports any GitHub Enterprise Server version released within the past year.
 
-<div class='callout callout--basic'>
-    <p><strong>Use GitHub Enterprise Server integration when:</strong> your repositories live on a self-hosted GitHub Enterprise Server instance and require token-based access. <strong>Don't use the GitHub.com integration when:</strong> your environment depends on enterprise host domains, self-hosted server compatibility, or enterprise-specific credentials.</p>
-</div>
+
+> **Note:** **Use GitHub Enterprise Server integration when:** your repositories live on a self-hosted GitHub Enterprise Server instance and require token-based access. <strong>Don't use the GitHub.com integration when:</strong> your environment depends on enterprise host domains, self-hosted server compatibility, or enterprise-specific credentials.
 
 To authenticate with GitHub Enterprise Server:
 
@@ -111,9 +118,7 @@ To authenticate with GitHub Enterprise Server:
 
 ## How to generate or upload an SSH key for GitHub Enterprise Server
 
-<div class='callout callout'>
-    <p><strong>Note:</strong> GitKraken uses the SSH key set in <kbd>Preferences > SSH</kbd> unless you configure a GitHub-specific key or enable your system’s SSH Agent.</p>
-</div>
+> **Note:** GitKraken uses the SSH key set in <kbd>Preferences > SSH</kbd> unless you configure a GitHub-specific key or enable your system’s SSH Agent.
 
 After connecting your GitHub Enterprise Server account, you can generate a new SSH key and upload it directly:
 
@@ -134,6 +139,4 @@ You can:
 
 GitKraken supports one GitHub Enterprise Server account per profile. Use [multiple profiles](/gitkraken-desktop/profiles/) to switch between accounts.
 
-<div class='callout callout--basic'>
-    <p><strong>Use multiple profiles when:</strong> you need to switch between separate enterprise servers or distinct enterprise identities. <strong>Don't use multiple profiles when:</strong> one enterprise account already covers the repositories you work with.</p>
-</div>
+> **Note:** **Use multiple profiles when:** you need to switch between separate enterprise servers or distinct enterprise identities. <strong>Don't use multiple profiles when:</strong> one enterprise account already covers the repositories you work with.

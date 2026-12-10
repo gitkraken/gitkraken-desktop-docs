@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop Tips | Productivity Shortcuts & Power Features
+title: GitKraken Desktop Tips
 description: GitKraken Desktop tips for Profiles, the Command Palette, keyboard shortcuts, coding agents, cherry pick, integrations, and the Commit Graph.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "GitKraken Desktop tips for Profiles, the Command Palette, keyboard shortcuts, coding agents, cherry pick, integrations, and the Commit Graph."
 product: GitKraken Desktop
 feature: Tips and Power Features
 content_type: overview
@@ -16,6 +18,16 @@ llms_include: true
 tags: [tips, productivity, shortcuts, integrations, advanced]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-start-here"
+    nav_label: "Tips"
+    nav_order: 100
+    nav_parent: "desktop-start-here"
+    page_type: "content"
+    card_icon: "bulb"
+    card_color: "purple"
+    card_description: "Shortcuts and power features worth knowing"
+    rank_math_description: "GitKraken Desktop tips for Profiles, the Command Palette, keyboard shortcuts, coding agents, cherry pick, integrations, and the Commit Graph."
 ---
 <kbd>Last updated: December 2026</kbd>
 
@@ -41,9 +53,7 @@ Use [Profiles](/gitkraken-desktop/profiles/) to keep work and personal repositor
 
 Each profile keeps its own Git config, preferences, and open tabs.
 
-<div class='callout callout--success'>
-  <p>Note: Access to multiple profiles requires a <a href="https://www.gitkraken.com/pricing" target="_blank">GitKraken subscription</a>.</p>
-</div>
+> **Note:** Access to multiple profiles requires a <a href="https://www.gitkraken.com/pricing" target="_blank">GitKraken subscription</a>.
 
 ***
 

@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop – Common Issues and Fixes
+title: Common Issues and Fixes in GitKraken Desktop
 description: Troubleshoot common GitKraken Desktop problems, including login errors, GitHub integrations, performance issues, and the Git version GitKraken Desktop runs.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Troubleshoot common GitKraken Desktop problems, including login errors, GitHub integrations, performance issues, and the Git version GitKraken Desktop runs."
 product: GitKraken Desktop
 feature: Common Issues
 content_type: troubleshooting
@@ -16,12 +18,22 @@ llms_include: true
 tags: [troubleshooting, login, github, performance, issues]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-known-issues"
+    nav_label: "Common Issues and Fixes"
+    nav_order: 30
+    nav_parent: "desktop-known-issues"
+    page_type: "content"
+    card_icon: "help-circle"
+    card_color: "red"
+    card_description: "Fixes for sign-in, integration and Git problems"
+    rank_math_description: "Troubleshoot common GitKraken Desktop problems, including login errors, GitHub integrations, performance issues, and the Git version GitKraken Desktop runs."
 ---
 <kbd>Last updated: November 2026</kbd>
 
 ***
 
-Use this page to troubleshoot common GitKraken Desktop problems related to licensing, integrations, SSH, WSL, platform-specific behavior, and known error messages. For the most frequent fixes, start with the Quick Start checklist.
+When GitKraken Desktop does not recognize your license, shows a 1000-series integration error, clones over HTTPS instead of SSH, or does not launch in WSL, try the matching fix before you contact GitKraken Support. For the most frequent fixes, start with the Quick Start checklist.
 
 ## Requirements and limits
 
@@ -233,7 +245,7 @@ If the problem persists, report it to [GitKraken Support](https://help.gitkraken
 
 ## How to fix 1000-series integration errors
 
-These integration errors have the following codes:
+The 1000-series integration errors in GitKraken Desktop have the following codes:
 - 1002
 - 1003
 - 1005

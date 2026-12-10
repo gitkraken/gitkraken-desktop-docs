@@ -1,6 +1,8 @@
 ---
 title: Installing Self-Signed Certificates for GitKraken Desktop
-description: Learn how to install a self-signed SSL certificate so GitKraken Desktop can recognize it. Follow step-by-step guides for Windows, macOS, and Linux.
+description: "Install a self-signed SSL certificate on Windows, macOS, or Linux so GitKraken Desktop trusts your private remote host, and fix common SSL errors."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Install a self-signed SSL certificate on Windows, macOS, or Linux so GitKraken Desktop trusts your private remote host, and fix common SSL errors."
 product: GitKraken Desktop
 feature: Self-Signed Certificates
 content_type: how-to
@@ -16,10 +18,20 @@ llms_include: true
 tags: [certificates, ssl, self-signed, trust, troubleshooting]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-integrations-with-git-providers"
+    nav_label: "Self-Signed Certificates"
+    nav_order: 80
+    nav_parent: "desktop-integrations-with-git-providers"
+    page_type: "content"
+    card_icon: "certificate"
+    card_color: "blue"
+    card_description: "Trust a self-signed certificate on Windows, macOS and Linux"
+    rank_math_description: "Install a self-signed SSL certificate on Windows, macOS, or Linux so GitKraken Desktop trusts your private remote host, and fix common SSL errors."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to install a self-signed SSL certificate so GitKraken Desktop can trust a private or internally signed remote host. You export the certificate with a browser, add it to your system's trusted certificates, and fix the most common SSL errors.
+To let GitKraken Desktop trust a private or internally signed remote host, install its self-signed SSL certificate. You export the certificate with a browser, add it to your system's trusted certificates, and fix the most common SSL errors.
 
 ## Requirements and limits
 
@@ -67,9 +79,7 @@ GitKraken Desktop also honors SSL settings in your global `.gitconfig` for Git a
 
 GitKraken Desktop trusts a self-signed certificate only after you add it to your system's trusted root certificates. You can add it through your operating system or through a browser.
 
-<div class='callout callout--basic'>
-    <p><strong>Note:</strong> GitKraken Desktop runs Git actions with the Git selected in <a href="https://help.gitkraken.com/gitkraken-desktop/preferences/#how-general-preferences-work">Git Executable</a>, so it honors SSL settings in the global <code>.gitconfig</code> file for those actions.</p>
-</div>
+> **Note:** GitKraken Desktop runs Git actions with the Git selected in <a href="https://help.gitkraken.com/gitkraken-desktop/preferences/#how-general-preferences-work">Git Executable</a>, so it honors SSL settings in the global <code>.gitconfig</code> file for those actions.
 
 ### How to use Google Chrome on Windows
 
@@ -221,12 +231,3 @@ For more help installing certificates on your operating system, see:
         </tr>
     </tbody>
 </table>
-
-<style>
-pre{position:relative;min-height:3em}
-.copy-btn{position:absolute;top:8px;right:8px;display:flex;align-items:center;justify-content:center;height:28px;padding:0 8px;background:rgba(128,128,128,.12);border:1px solid rgba(128,128,128,.2);border-radius:4px;cursor:pointer;color:#999;opacity:0;transition:opacity .15s,background .15s,color .15s;font-size:11px;font-family:sans-serif}
-pre:hover .copy-btn{opacity:1}
-.copy-btn:hover{background:rgba(128,128,128,.25);color:#555}
-.copy-btn.copied{color:#22c55e;border-color:rgba(34,197,94,.3)}
-</style>
-<script>(function(){var C='Copy',K='Copied!';function cp(t){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t);var x=document.createElement('textarea');x.value=t;x.style.cssText='position:fixed;opacity:0';document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(x);return Promise.resolve()}function init(){document.querySelectorAll('pre').forEach(function(p){if(p.querySelector('.copy-btn'))return;var b=document.createElement('button');b.className='copy-btn';b.setAttribute('aria-label','Copy code');b.innerHTML=C;p.appendChild(b);b.addEventListener('click',function(){var el=p.querySelector('code')||p,cl=el.cloneNode(true),bn=cl.querySelector('.copy-btn');if(bn)bn.remove();cp((cl.innerText||cl.textContent).trimEnd()).then(function(){b.innerHTML=K;b.classList.add('copied');setTimeout(function(){b.innerHTML=C;b.classList.remove('copied')},2000)})})})}document.readyState==='loading'?document.addEventListener('DOMContentLoaded',init):init()})()</script>

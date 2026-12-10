@@ -1,6 +1,8 @@
 ---
 title: Gitflow in GitKraken Desktop
-description: Learn how to use Gitflow in GitKraken Desktop to manage features, releases, and hotfixes with organized branching workflows.
+description: "Initialize Gitflow in GitKraken Desktop, then start and finish feature, release, and hotfix branches, with tags created for releases and hotfixes."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Initialize Gitflow in GitKraken Desktop, then start and finish feature, release, and hotfix branches, with tags created for releases and hotfixes."
 product: GitKraken Desktop
 feature: Gitflow
 content_type: how-to
@@ -16,11 +18,21 @@ llms_include: true
 tags: [gitflow, branching, releases, hotfixes, workflow]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-git-workflows-and-extensions"
+    nav_label: "Gitflow"
+    nav_order: 10
+    nav_parent: "desktop-git-workflows-and-extensions"
+    page_type: "content"
+    card_icon: "git-merge"
+    card_color: "amber"
+    card_description: "Feature, release and hotfix branches with Gitflow"
+    rank_math_description: "Initialize Gitflow in GitKraken Desktop, then start and finish feature, release, and hotfix branches, with tags created for releases and hotfixes."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to configure and run Gitflow in GitKraken Desktop when your team organizes work into feature, release, and hotfix branches.
+Gitflow in GitKraken Desktop organizes work into feature, release, and hotfix branches. Initialize it in <kbd>Preferences > Gitflow</kbd>, then start and finish Gitflow branches from the **GITFLOW** section of the Left Panel.
 
 ## Requirements and limits
 
@@ -98,9 +110,7 @@ Branches with a Gitflow prefix appear in the **GITFLOW** section of the Left Pan
   <figcaption style="text-align: center; color: #888">Branch name prefixes.</figcaption>
 </figure>
 
-<div class='callout callout--basic'>
-    <p><strong>Note:</strong> The <strong>GITFLOW</strong> section groups feature, release, and hotfix branches into separate folders.</p>
-</div>
+> **Note:** The <strong>GITFLOW</strong> section groups feature, release, and hotfix branches into separate folders.
 
 To publish a Gitflow branch, push it to a remote the same way as any other branch.
 

@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop Interface Guide | Toolbar, Panels, and Graph
-description: Learn the GitKraken Desktop interface, including the toolbar, Left Panel, Commit Panel, and Commit Graph, where your work and coding agent work appear together.
+title: GitKraken Desktop Interface Guide
+description: "Find your way around the GitKraken Desktop toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and repository tabs."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Find your way around the GitKraken Desktop toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and repository tabs."
 product: GitKraken Desktop
 feature: Interface
 content_type: overview
@@ -16,10 +18,20 @@ llms_include: true
 tags: [interface, toolbar, left-panel, commit-graph, commit-panel, status-bar]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-start-here"
+    nav_label: "Interface Guide"
+    nav_order: 10
+    nav_parent: "desktop-start-here"
+    page_type: "content"
+    card_icon: "layout-dashboard"
+    card_color: "purple"
+    card_description: "Toolbar, Left Panel, Commit Graph and Commit Panel"
+    rank_math_description: "Find your way around the GitKraken Desktop toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and repository tabs."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to find your way around the main areas of the GitKraken Desktop interface: the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Each area links to a task guide when you need the full steps.
+The main areas of the GitKraken Desktop interface are the toolbar, Left Panel, Commit Graph, Commit Panel, Status Bar, and tabs. Most of these controls appear only when a repository is open.
 
 ## Requirements and limits
 
@@ -81,7 +93,7 @@ The main toolbar has buttons for common repository actions, including Undo, Redo
 * Pull (fast-forward only): same as `git fetch && git merge --ff-only`
 * Pull (rebase): same as `git fetch && git rebase`
 
-<div class='callout callout--basic'><p><strong>Tip:</strong> Click the <i class="fa fa-circle"></i> next to a pull type to make it the default. The selected default displays a <i class="fa fa-dot-circle"></i>.</p></div>
+> **Tip:** Click the <i class="fa fa-circle"></i> next to a pull type to make it the default. The selected default displays a <i class="fa fa-dot-circle"></i>.
 
 ### Branch actions
 
@@ -102,7 +114,7 @@ The main toolbar has buttons for common repository actions, including Undo, Redo
 | --- | --- | --- |
 | <img alt="" src='/wp-content/uploads/gk-lfs-icon.svg' class='img-responsive' style='width: 36px; height: 36px; object-fit: contain;'> | **LFS** | This button appears if <a href="/gitkraken-desktop/git-lfs/">LFS</a> is enabled for your repository. |
 
-<div class='callout callout--basic'><p><strong>Note:</strong> To show labels under the toolbar icons, go to <kbd><strong>Preferences > UI Customization</strong></kbd> and enable <code>Show toolbar icon labels</code>.</p></div>
+> **Note:** To show labels under the toolbar icons, go to <kbd><strong>Preferences > UI Customization</strong></kbd> and enable <code>Show toolbar icon labels</code>.
 
 ***
 
@@ -121,14 +133,12 @@ The Left Panel shows repository references, such as local branches, remotes, and
 
 To switch the Left Panel mode, use the `List | Agents` segmented control at the top of the panel:
 
-* Click **List** for the traditional reference-based view described below.
+* Click **List** for the traditional reference-based view.
 * Click **Agents** to open the **Agents view**, which organizes the same worktrees around coding agent sessions, status, and quick actions. See [Coding Agents in GitKraken Desktop](/gitkraken-desktop/agents/) for agent session setup and workflows.
 
 To hide the segmented control, go to <kbd>Preferences > UI Customization</kbd>. For general worktree management, see [Manage Git Worktrees in GitKraken Desktop](/gitkraken-desktop/worktrees/).
 
-<div class='callout callout--basic'>
-    <p><strong>List view and the Agents view use the same underlying worktrees.</strong> Use List view for general branch and worktree management. Use the Agents view for coding agent sessions, agent status, and related quick actions.</p>
-</div>
+> **Note:** **List view and the Agents view use the same underlying worktrees.** Use List view for general branch and worktree management. Use the Agents view for coding agent sessions, agent status, and related quick actions.
 
 For in-app terminal behavior, worktree-specific terminal sessions, and manual coding agent workflows, see [GitKraken Terminal Guide](/gitkraken-desktop/terminal/).
 

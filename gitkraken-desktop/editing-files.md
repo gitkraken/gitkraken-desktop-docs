@@ -1,6 +1,8 @@
 ---
 title: Edit and Save Files in GitKraken Desktop
-description: Learn how to open, edit, save, discard, and stage file changes using GitKraken Desktop’s built-in code editor. Includes shortcuts and encoding options.
+description: "The built-in editor in GitKraken Desktop is where you edit, save, discard, and stage file changes, preview Markdown, and choose a file's encoding."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "The built-in editor in GitKraken Desktop is where you edit, save, discard, and stage file changes, preview Markdown, and choose a file's encoding."
 product: GitKraken Desktop
 feature: File Editing
 content_type: how-to
@@ -16,11 +18,21 @@ llms_include: true
 tags: [editing, files, save, discard, encoding]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-working-with-files"
+    nav_label: "Edit Files"
+    nav_order: 60
+    nav_parent: "desktop-working-with-files"
+    page_type: "content"
+    card_icon: "edit"
+    card_color: "blue"
+    card_description: "Edit, save and stage files in the built-in editor"
+    rank_math_description: "The built-in editor in GitKraken Desktop is where you edit, save, discard, and stage file changes, preview Markdown, and choose a file's encoding."
 ---
 
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to open, edit, save, discard, stage, and preview files in GitKraken Desktop’s built-in editor. It covers the different ways to enter edit mode, what the editor indicators mean, how save-and-stage behaves, and how to review or override file encoding when UTF-8 is not enough.
+GitKraken Desktop has a built-in editor where you open, edit, save, discard, and stage files, and preview Markdown files as you edit them. The editor expects UTF-8 encoding, and you can pick another encoding from the editor dropdown or <kbd>Preferences > Encoding</kbd>, though GitKraken Desktop does not convert a file's encoding when you save.
 
 ## Requirements and limits
 
@@ -92,9 +104,7 @@ Click the <button class='button button--primary button--ui button--nolink'>Edit 
     <figcaption style="text-align: center; color: #888;">Click Edit this file from the Diff/File view panel.</figcaption>
 </figure>
 
-<div class='callout callout--success'>
-<p><strong>Note:</strong> If viewing a file on a different branch, the button will read <kbd>Edit in working directory</kbd>. It opens the file version from your current branch.</p>
-</div>
+> **Note:** If viewing a file on a different branch, the button will read <kbd>Edit in working directory</kbd>. It opens the file version from your current branch.
 
 ***
 
@@ -159,9 +169,7 @@ GitKraken Desktop expects most files to use `UTF-8` encoding. To review or adjus
     <figcaption style="text-align: center; color: #888;">Encoding dropdown available from file editor.</figcaption>
 </figure>
 
-<div class='callout callout--warning'>
-<p><strong>Note:</strong> GitKraken Desktop does not change a file’s encoding upon save. Use an external editor like VS Code if you need to convert encodings.</p>
-</div>
+> **Note:** GitKraken Desktop does not change a file’s encoding upon save. Use an external editor like VS Code if you need to convert encodings.
 
 <figure class='figure center'>
     <img src='/wp-content/uploads/preferences-encoding-select-2025.png' class="help-center-img img-bordered" alt="Preferences panel in GitKraken Desktop showing a dropdown list of available default encodings including UTF-8 and ISO-8859 variants">

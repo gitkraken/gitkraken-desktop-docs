@@ -1,6 +1,8 @@
 ---
 title: GitKraken On-Premise Serverless (Stand-Alone) Setup
-description: Learn how to install, license, and run GitKraken On-Premise Serverless on Windows, macOS, and Linux in offline or secure environments.
+description: "Install GitKraken On-Premise Serverless on Windows, macOS, or Linux and activate it with a .dat license file in offline or tightly controlled environments."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Install GitKraken On-Premise Serverless on Windows, macOS, or Linux and activate it with a .dat license file in offline or tightly controlled environments."
 product: GitKraken Serverless
 feature: Serverless Setup
 content_type: overview
@@ -16,10 +18,20 @@ llms_include: true
 tags: [serverless, on-premise, offline, setup, enterprise]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-on-premise"
+    nav_label: "On-Premise Serverless"
+    nav_order: 50
+    nav_parent: "desktop-on-premise"
+    page_type: "content"
+    card_icon: "cloud-off"
+    card_color: "purple"
+    card_description: "Install and license the stand-alone edition"
+    rank_math_description: "Install GitKraken On-Premise Serverless on Windows, macOS, or Linux and activate it with a .dat license file in offline or tightly controlled environments."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to install and license GitKraken On-Premise Serverless, also called GitKraken Stand-Alone, when your team works in offline or tightly controlled environments.
+GitKraken On-Premise Serverless, also called GitKraken Stand-Alone, is the edition of GitKraken Desktop for teams that work in offline or tightly controlled environments. You install it without a server or an account, and you activate it by loading a `.dat` license file at first launch.
 
 ## Requirements and limits
 
@@ -55,13 +67,10 @@ If your license expires, replace the `.dat` file in one of the supported directo
   <figcaption style="text-align: center; color: #888;">Example view of GitKraken Serverless in use.</figcaption>
 </figure>
 
-<div class='callout callout--warning'>
-    <p><strong>Note:</strong> GitKraken Desktop Self-Hosted and On-Premise Serverless versions are sold separately from standard subscriptions. To purchase, see the <a href='https://www.gitkraken.com/git-client/on-premise-pricing'>On-Premise Pricing</a> page.</p>
-</div>
+> **Note:** GitKraken Desktop Self-Hosted and On-Premise Serverless versions are sold separately from standard subscriptions. To purchase, see the <a href='https://www.gitkraken.com/git-client/on-premise-pricing'>On-Premise Pricing</a> page.
 
-<div class='callout callout--basic'>
-    <p>To request a trial key, email <a href="mailto:sales@gitkraken.com">sales@gitkraken.com</a>.</p>
-</div>
+
+> **Note:** To request a trial key, email <a href="mailto:sales@gitkraken.com">sales@gitkraken.com</a>.
 
 ***
 

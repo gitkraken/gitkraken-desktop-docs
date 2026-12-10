@@ -1,6 +1,8 @@
 ---
-title: GitKraken Terminal Guide
-description: Use the GitKraken Desktop in-app terminal to run Git commands in the open repository or worktree, manage terminal tabs, run coding agents manually, and customize shell preferences.
+title: In-App Terminal in GitKraken Desktop
+description: "The GitKraken Desktop in-app terminal runs Git commands and coding agent CLIs in the open repository or worktree, with tabs, autocomplete, and shell settings."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "The GitKraken Desktop in-app terminal runs Git commands and coding agent CLIs in the open repository or worktree, with tabs, autocomplete, and shell settings."
 product: GitKraken Desktop
 feature: Terminal
 content_type: how-to
@@ -16,10 +18,20 @@ llms_include: true
 tags: [terminal, shell, git, commands, auto-complete]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-working-with-repositories"
+    nav_label: "Terminal"
+    nav_order: 170
+    nav_parent: "desktop-working-with-repositories"
+    page_type: "content"
+    card_icon: "terminal-2"
+    card_color: "amber"
+    card_description: "Run Git commands and coding agents in the in-app terminal"
+    rank_math_description: "The GitKraken Desktop in-app terminal runs Git commands and coding agent CLIs in the open repository or worktree, with tabs, autocomplete, and shell settings."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to run commands in the open repository or worktree from the GitKraken Desktop in-app terminal. You can open several terminal tabs, use command and flag autocomplete, keep separate terminals for each worktree, run coding agents manually, and change the shell and terminal appearance.
+The in-app terminal in GitKraken Desktop, called GitKraken Terminal in earlier versions, runs commands in the open repository or worktree. You can open several terminal tabs, use command and flag autocomplete, keep separate terminals for each worktree, run coding agents manually, and change the shell and terminal appearance.
 
 ## Requirements and limits
 
@@ -89,9 +101,7 @@ Flag suggestions are also supported:
   <figcaption style="text-align:center; color:#888">Flag suggestions for a Git command</figcaption>
 </figure>
 
-<div class='callout callout--warning'>
-    <p><strong>Note:</strong> Other autocomplete programs can conflict with the terminal and disable its suggestions. If suggestions do not appear, uninstall or disable those programs.</p>
-</div>
+> **Note:** Other autocomplete programs can conflict with the terminal and disable its suggestions. If suggestions do not appear, uninstall or disable those programs.
 
 ---
 

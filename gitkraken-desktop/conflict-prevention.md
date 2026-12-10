@@ -1,6 +1,8 @@
 ---
 title: Conflict Prevention in GitKraken Desktop
-description: Discover how GitKraken Desktop prevents merge conflicts by alerting users to overlapping changes, target branch issues, and Org Member edits.
+description: "Conflict Prevention in GitKraken Desktop warns you when your changes overlap with an Org Member's work or your target branch, before you merge."
+post_date: "2025-03-07 20:55:08"
+post_excerpt: "Conflict Prevention in GitKraken Desktop warns you when your changes overlap with an Org Member's work or your target branch, before you merge."
 product: GitKraken Desktop
 feature: Conflict Prevention
 content_type: overview
@@ -16,10 +18,20 @@ llms_include: true
 tags: [conflict-prevention, conflicts, branches, collaboration, warnings]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-working-with-repositories"
+    nav_label: "Conflict Prevention"
+    nav_order: 50
+    nav_parent: "desktop-working-with-repositories"
+    page_type: "content"
+    card_icon: "shield-check"
+    card_color: "amber"
+    card_description: "Spot overlapping changes before they conflict"
+    rank_math_description: "Conflict Prevention in GitKraken Desktop warns you when your changes overlap with an Org Member's work or your target branch, before you merge."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to detect likely merge conflicts in GitKraken Desktop before they reach the merge step. Conflict Prevention alerts you when your work overlaps with Org Members or a target branch, shows what changed, and provides early actions such as pushing, rebasing, merging, or sharing a Cloud Patch.
+Conflict Prevention in GitKraken Desktop detects likely merge conflicts before they reach the merge step. It alerts you when your work overlaps with Org Members or a target branch, shows what changed, and provides early actions such as pushing, rebasing, merging, or sharing a Cloud Patch.
 
 ## Requirements and limits
 
@@ -38,9 +50,7 @@ Use this page to detect likely merge conflicts in GitKraken Desktop before they 
 
 ***
 
-<div class='callout callout--warning'>
-  <p><strong>GitKraken On-Premise users:</strong> Target-branch conflict detection is available in Serverless and Self-Hosted Server deployments. The following features require cloud connectivity and are not available in those environments: Org Member conflict detection (requires a cloud GitKraken Org) and Cloud Patch sharing (requires gitkraken.dev).</p>
-</div>
+> **Warning:** **GitKraken On-Premise users:** Target-branch conflict detection is available in Serverless and Self-Hosted Server deployments. The following features require cloud connectivity and are not available in those environments: Org Member conflict detection (requires a cloud GitKraken Org) and Cloud Patch sharing (requires gitkraken.dev).
 
 ## Quick Start
 
@@ -75,9 +85,7 @@ Clicking the icon opens a menu with options to investigate and address the confl
   <figcaption style="text-align:center; color:#888">Conflict details with management options</figcaption>
 </figure>
 
-<div class='callout callout--success'>
-  <p>Active conflicts with the target branch take priority over Org Member alerts.</p>
-</div>
+> **Tip:** Active conflicts with the target branch take priority over Org Member alerts.
 
 ### How to resolve conflicts early
 
@@ -86,9 +94,7 @@ From the conflict detection menu, you can:
 - Push changes to make them visible to others
 - Copy summaries of overlapping edits for your team
 
-<div class='callout callout--basic'>
-  <p><strong>Note:</strong> Cloud Patch sharing is not available in GitKraken On-Premise deployments. In those environments, pushing changes and copying the conflict summary are the available options.</p>
-</div>
+> **Note:** Cloud Patch sharing is not available in GitKraken On-Premise deployments. In those environments, pushing changes and copying the conflict summary are the available options.
 
 ***
 

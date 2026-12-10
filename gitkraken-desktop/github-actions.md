@@ -1,6 +1,8 @@
 ---
 title: Create and Manage GitHub Actions Workflows in GitKraken Desktop
-description: Learn how to automate tasks with GitHub Actions in GitKraken Desktop. Covers creating, editing, and deleting workflow files directly in your repository.
+description: "Create, edit, and delete GitHub Actions workflows from GitKraken Desktop by committing the YAML files in your repository's .github/workflows directory."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Create, edit, and delete GitHub Actions workflows from GitKraken Desktop by committing the YAML files in your repository's .github/workflows directory."
 product: GitKraken Desktop
 feature: GitHub Actions
 content_type: how-to
@@ -16,11 +18,21 @@ llms_include: true
 tags: [github-actions, workflows, yaml, automation, github]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-git-workflows-and-extensions"
+    nav_label: "GitHub Actions"
+    nav_order: 40
+    nav_parent: "desktop-git-workflows-and-extensions"
+    page_type: "content"
+    card_icon: "brand-github"
+    card_color: "amber"
+    card_description: "Manage GitHub Actions workflow files"
+    rank_math_description: "Create, edit, and delete GitHub Actions workflows from GitKraken Desktop by committing the YAML files in your repository's .github/workflows directory."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
-GitHub Actions workflows in GitKraken Desktop are managed by editing the YAML files stored in your repository's `.github/workflows` directory. As of GitKraken Desktop 11.10, workflow management is no longer available from the Left Panel, so use this page when you need the current file-based workflow for creating, editing, or deleting Actions definitions.
+GitHub Actions workflows in GitKraken Desktop are managed by editing the YAML files stored in your repository's `.github/workflows` directory. As of GitKraken Desktop 11.10, workflow management is no longer available from the Left Panel, so you create, edit, and delete workflows by committing changes to those files.
 
 ## Requirements and limits
 
@@ -35,9 +47,7 @@ GitHub Actions workflows in GitKraken Desktop are managed by editing the YAML fi
 
 ***
 
-<div class='callout callout--warning'>
-  <p><strong>Deprecation notice 🧟 — GitKraken Desktop 11.10:</strong> GitHub Actions has been removed from the Left Panel to simplify navigation. Existing workflows will continue to run normally. To update workflow files, edit and commit them directly within your repository.</p>
-</div>
+> **Warning:** **Deprecation notice 🧟 — GitKraken Desktop 11.10:** GitHub Actions has been removed from the Left Panel to simplify navigation. Existing workflows will continue to run normally. To update workflow files, edit and commit them directly within your repository.
 
 
 ## Quick Start

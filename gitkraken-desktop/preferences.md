@@ -1,6 +1,8 @@
 ---
-title: GitKraken Desktop Preferences | Customize Settings & Workflow
+title: GitKraken Desktop Preferences
 description: Find where each GitKraken Desktop setting lives in Preferences, including themes, integrations, profiles, commit signing, notifications, and terminal settings.
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Find where each GitKraken Desktop setting lives in Preferences, including themes, integrations, profiles, commit signing, notifications, and terminal settings."
 product: GitKraken Desktop
 feature: Preferences
 content_type: reference
@@ -16,10 +18,20 @@ llms_include: true
 tags: [preferences, settings, ssh, integrations, profiles]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-start-here"
+    nav_label: "Preferences"
+    nav_order: 60
+    nav_parent: "desktop-start-here"
+    page_type: "content"
+    card_icon: "settings"
+    card_color: "purple"
+    card_description: "Where each setting lives in Preferences"
+    rank_math_description: "Find where each GitKraken Desktop setting lives in Preferences, including themes, integrations, profiles, commit signing, notifications, and terminal settings."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to find where a setting lives in GitKraken Desktop Preferences and what each Preferences section controls, before you change your workflow or environment.
+Preferences in GitKraken Desktop hold app-wide, profile-specific, and repository-specific settings, grouped into sections such as General and UI Customization. Open them from the gear icon in the top-right corner.
 
 ## Requirements and limits
 
@@ -61,9 +73,7 @@ The organization section takes your organization's name and shows its members an
 - Invite users and assign licenses
 - Create and manage teams
 
-<div class='callout callout--warning'>
-  <p><strong>Note:</strong> Organization settings are available on the <strong>Pro</strong> plan and above.</p>
-</div>
+> **Note:** Organization settings are available on the <strong>Pro</strong> plan and above.
 
 ***
 
@@ -113,9 +123,7 @@ Control access and connections to remote repositories:
 
 ## How GitKraken AI preferences work
 
-<div class='callout callout--warning'>
-  <p>This feature is available for <strong>Pro</strong> plans or higher.</p>
-</div>
+> **Warning:** This feature is available for <strong>Pro</strong> plans or higher.
 
 Use [GitKraken AI](/gitkraken-desktop/gkd-gitkraken-ai) to automate repetitive Git tasks.
 
@@ -126,9 +134,7 @@ When you reach your weekly credit limit, the card shows **You've reached your we
 - Organization Owners and Admins on a paid plan can click **Get more AI credits** to add credits.
 - Users on a trial can click **Upgrade to get more credits**.
 
-<div class='callout callout--basic'>
-  <p>See the <a href="https://help.gitkraken.com/general/gitkraken-ai-faq/">GitKraken AI FAQ</a> for common questions.</p>
-</div>
+> **Note:** See the <a href="https://help.gitkraken.com/general/gitkraken-ai-faq/">GitKraken AI FAQ</a> for common questions.
 
 ***
 
@@ -143,9 +149,7 @@ Configure your preferred editors, terminals, coding agent commands, and diff/mer
 - **Coding Agent**: Configure custom commands or arguments used when GitKraken Desktop starts a coding agent session. GitKraken Desktop detects the supported coding agent CLIs installed on your machine, such as Claude Code, Codex CLI, Copilot CLI, Cursor CLI, Gemini CLI, and OpenCode. You choose the coding agent for a session in the **Start an Agent Session** modal. In on-premises environments, available options depend on what your organization allows and can reach. See [Coding Agents in GitKraken Desktop](/gitkraken-desktop/agents/).
 - **Agent Status Integrations**: Install, reinstall, or uninstall the plugins that let Claude Code, Codex CLI, Copilot CLI, and OpenCode report live session status in the Agents view. See [How to manage agent status plugins and hooks](/gitkraken-desktop/agents/#how-to-manage-agent-status-plugins-and-hooks).
 
-<div class='callout callout--warning'>
-  <p><strong>macOS Note:</strong> Use the executable file, not the .app, when selecting a custom editor.</p>
-</div>
+> **Warning:** **macOS Note:** Use the executable file, not the .app, when selecting a custom editor.
 
 ***
 
@@ -155,9 +159,7 @@ Control product and marketing messages:
 - **Enable Desktop Notifications**
 - **Receive Marketing Notifications**
 
-<div class='callout callout--basic'>
-  <p><strong>Note:</strong> Only Pro, Advanced, Business, and Enterprise users can turn off marketing notifications.</p>
-</div>
+> **Note:** Only Pro, Advanced, Business, and Enterprise users can turn off marketing notifications.
 
 ***
 
@@ -220,7 +222,7 @@ The self-hosted and standalone versions of GitKraken Desktop do not show the Exp
 
 ## How repo-specific preferences work
 
-These settings apply only to the open repository, so you can configure each repository differently:
+Repo-specific preferences apply only to the open repository, so you can configure each repository differently:
 
 - [Encoding](/gitkraken-desktop/editing-files/#how-file-encoding-works)
 - [Gitflow](/gitkraken-desktop/git-flow/)

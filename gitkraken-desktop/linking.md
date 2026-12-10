@@ -1,6 +1,8 @@
 ---
 title: Deep Linking in GitKraken Desktop
-description: Learn how to share and open deep links to specific branches, commits, tags, and repositories in GitKraken Desktop for faster collaboration.
+description: "Deep links in GitKraken Desktop take a teammate to a specific repository, branch, commit, or tag, and offer to clone the repository if needed."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Deep links in GitKraken Desktop take a teammate to a specific repository, branch, commit, or tag, and offer to clone the repository if needed."
 product: GitKraken Desktop
 feature: Deep Linking
 content_type: reference
@@ -16,10 +18,20 @@ llms_include: true
 tags: [deep-linking, links, branches, commits, repositories]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-working-with-repositories"
+    nav_label: "Deep Linking"
+    nav_order: 100
+    nav_parent: "desktop-working-with-repositories"
+    page_type: "content"
+    card_icon: "link"
+    card_color: "amber"
+    card_description: "Share links to repositories, branches, commits and tags"
+    rank_math_description: "Deep links in GitKraken Desktop take a teammate to a specific repository, branch, commit, or tag, and offer to clone the repository if needed."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use deep links in GitKraken Desktop to share or open specific remote repositories, commits, branches, or tags. This allows your team to quickly access relevant project context with a single click.
+Use deep links in GitKraken Desktop to share or open specific remote repositories, commits, branches, or tags.
 
 ## Requirements and limits
 

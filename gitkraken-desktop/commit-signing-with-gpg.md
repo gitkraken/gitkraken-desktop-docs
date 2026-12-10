@@ -1,6 +1,8 @@
 ---
 title: Sign Commits with GPG or SSH in GitKraken Desktop
-description: Learn how to verify your commits using GPG or SSH keys in GitKraken Desktop. Includes setup, configuration, and troubleshooting for Git commit signing.
+description: "Sign commits and tags in GitKraken Desktop with a GPG or SSH key, then add the public key to your hosting service so it shows your commits as verified."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Sign commits and tags in GitKraken Desktop with a GPG or SSH key, then add the public key to your hosting service so it shows your commits as verified."
 product: GitKraken Desktop
 feature: Commit Signing
 content_type: how-to
@@ -16,13 +18,23 @@ llms_include: true
 tags: [commit-signing, gpg, ssh, verification, security]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-git-workflows-and-extensions"
+    nav_label: "Commit Signing"
+    nav_order: 30
+    nav_parent: "desktop-git-workflows-and-extensions"
+    page_type: "content"
+    card_icon: "certificate"
+    card_color: "amber"
+    card_description: "Sign commits and tags with GPG or SSH keys"
+    rank_math_description: "Sign commits and tags in GitKraken Desktop with a GPG or SSH key, then add the public key to your hosting service so it shows your commits as verified."
 ---
 
 <kbd>Last updated: November 2026</kbd>
 
 ***
 
-Use this page to sign Git commits and tags in GitKraken Desktop with either GPG or SSH keys so hosting providers can verify your identity.
+GitKraken Desktop signs Git commits and tags with either GPG or SSH keys so hosting providers can verify your identity.
 
 ## Requirements and limits
 
@@ -71,9 +83,7 @@ To sign with GPG, install GPG, set up a key in GitKraken Desktop, and upload the
 
 Before signing commits, install and configure GPG.
 
-<div class='callout callout--warning'>
-    <p><strong>Note:</strong> Close GitKraken Desktop before installing GPG.</p>
-</div>
+> **Note:** Close GitKraken Desktop before installing GPG.
 
 - **Windows:** Use [Gpg4win](https://gpg4win.org/download.html) and follow the installer.
 - **Mac:** Use [Homebrew](https://brew.sh/):
@@ -97,9 +107,7 @@ gpg --version
   <figcaption style="text-align: center; color: #888">GPG version output.</figcaption>
 </figure>
 
-<div class='callout callout--success'>
-    <p><strong>Note:</strong> If <code>gpg</code> is not an alias for <code>gpg2</code>, run the commands with <code>gpg2</code> instead.</p>
-</div>
+> **Note:** If <code>gpg</code> is not an alias for <code>gpg2</code>, run the commands with <code>gpg2</code> instead.
 
 ### How to generate a GPG key in GitKraken Desktop
 
@@ -114,9 +122,7 @@ After you install GPG:
   <figcaption style="text-align: center; color: #888">Generate new GPG key in Preferences.</figcaption>
 </figure>
 
-<div class='callout callout--success'>
-    <p><strong>Note:</strong> Make sure GPG is configured in GitKraken Desktop. See <a href="#how-to-configure-gpg-in-gitkraken-desktop">How to configure GPG in GitKraken Desktop</a>.</p>
-</div>
+> **Note:** Make sure GPG is configured in GitKraken Desktop. See <a href="#how-to-configure-gpg-in-gitkraken-desktop">How to configure GPG in GitKraken Desktop</a>.
 
 ### How to configure GPG in GitKraken Desktop
 
@@ -259,12 +265,3 @@ GitKraken Desktop signs with SSH through the Git selected in <kbd>Preferences > 
    - [GitHub SSH setup](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
    - [GitLab SSH setup](https://docs.gitlab.com/ee/user/project/repository/signed_commits/gpg.html#add-a-gpg-key-to-your-account)
    - ⚠️ Bitbucket does **not** support SSH-signed commit verification.
-
-<style>
-pre{position:relative;min-height:3em}
-.copy-btn{position:absolute;top:8px;right:8px;display:flex;align-items:center;justify-content:center;height:28px;padding:0 8px;background:rgba(128,128,128,.12);border:1px solid rgba(128,128,128,.2);border-radius:4px;cursor:pointer;color:#999;opacity:0;transition:opacity .15s,background .15s,color .15s;font-size:11px;font-family:sans-serif}
-pre:hover .copy-btn{opacity:1}
-.copy-btn:hover{background:rgba(128,128,128,.25);color:#555}
-.copy-btn.copied{color:#22c55e;border-color:rgba(34,197,94,.3)}
-</style>
-<script>(function(){var C='Copy',K='Copied!';function cp(t){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t);var x=document.createElement('textarea');x.value=t;x.style.cssText='position:fixed;opacity:0';document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(x);return Promise.resolve()}function init(){document.querySelectorAll('pre').forEach(function(p){if(p.querySelector('.copy-btn'))return;var b=document.createElement('button');b.className='copy-btn';b.setAttribute('aria-label','Copy code');b.innerHTML=C;p.appendChild(b);b.addEventListener('click',function(){var el=p.querySelector('code')||p,cl=el.cloneNode(true),bn=cl.querySelector('.copy-btn');if(bn)bn.remove();cp((cl.innerText||cl.textContent).trimEnd()).then(function(){b.innerHTML=K;b.classList.add('copied');setTimeout(function(){b.innerHTML=C;b.classList.remove('copied')},2000)})})})}document.readyState==='loading'?document.addEventListener('DOMContentLoaded',init):init()})()</script>

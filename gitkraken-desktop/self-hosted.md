@@ -1,6 +1,8 @@
 ---
 title: Set Up GitKraken Self-Hosted Server (On-Premise)
-description: Learn how to install and configure GitKraken On-Premise Self-Hosted Server, including system requirements, supported OS versions, and benefits for secure environments.
+description: "Check which GitKraken Desktop features, integrations, and AI options work in GitKraken On-Premise Self-Hosted Server, and the Linux server it needs."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Check which GitKraken Desktop features, integrations, and AI options work in GitKraken On-Premise Self-Hosted Server, and the Linux server it needs."
 product: GitKraken Self-Hosted
 feature: Self-Hosted Server Setup
 content_type: overview
@@ -16,10 +18,20 @@ llms_include: true
 tags: [self-hosted, on-premise, setup, enterprise, server]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-on-premise"
+    nav_label: "On-Premise Self-Hosted Server"
+    nav_order: 10
+    nav_parent: "desktop-on-premise"
+    page_type: "content"
+    card_icon: "server"
+    card_color: "purple"
+    card_description: "What Self-Hosted Server is and what it supports"
+    rank_math_description: "Check which GitKraken Desktop features, integrations, and AI options work in GitKraken On-Premise Self-Hosted Server, and the Linux server it needs."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to understand what GitKraken On-Premise Self-Hosted Server is, when to choose it, and what infrastructure it requires before installation.
+GitKraken On-Premise Self-Hosted Server is a version of GitKraken Desktop that operates entirely within your internal network, with a central server that handles authentication and license management. The server runs in Docker containers on a lightweight Linux server or virtual machine.
 
 ## Requirements and limits
 
@@ -45,9 +57,7 @@ Use this page to understand what GitKraken On-Premise Self-Hosted Server is, whe
   <figcaption style="text-align: center; color: #888;">Manage users and settings within your private GitKraken instance.</figcaption>
 </figure>
 
-<div class='callout callout--warning'>
-  <p><strong>Note:</strong> GitKraken Desktop Self-Hosted and On-Premise Serverless versions are sold separately from standard subscriptions. To purchase, see the <a href='https://www.gitkraken.com/git-client/on-premise-pricing?_gl=1*vtr4xk*_up*MQ..*_gs*MQ..&gclid=Cj0KCQjwqIm_BhDnARIsAKBYcmv98H0EKgytPnuCPuTqdL2vy4GQaCsizBMO9m8mz2n1hMMXO3AAw7YaAiyKEALw_wcB?source=help_center&product=gitkraken'>On-Premise Pricing</a> page.</p>
-</div>
+> **Note:** GitKraken Desktop Self-Hosted and On-Premise Serverless versions are sold separately from standard subscriptions. To purchase, see the <a href='https://www.gitkraken.com/git-client/on-premise-pricing?_gl=1*vtr4xk*_up*MQ..*_gs*MQ..&gclid=Cj0KCQjwqIm_BhDnARIsAKBYcmv98H0EKgytPnuCPuTqdL2vy4GQaCsizBMO9m8mz2n1hMMXO3AAw7YaAiyKEALw_wcB?source=help_center&product=gitkraken'>On-Premise Pricing</a> page.
 
 ## Feature support
 
@@ -172,9 +182,9 @@ GitKraken Self-Hosted Server runs on a lightweight Linux server or virtual machi
 - Red Hat Enterprise Linux 7 (RHEL7)
 
 ### Minimum specifications
-- 2 CPU cores
-- 4 GB RAM
-- 5 GB disk space
+- CPU: 2 cores
+- RAM: 4 GB
+- Disk space: 5 GB
 
 To install Docker CE, the host system must meet Docker's requirements:
 
@@ -187,6 +197,4 @@ To install Docker CE, the host system must meet Docker's requirements:
   - Xenial 16.04 (LTS)
   - Trusty 14.04 (LTS)
 
-<div class='callout callout--neutral'>
-  <p>To skip server installation and maintenance, see the <a href="/gitkraken-desktop/serverless/">Serverless option</a>.</p>
-</div>
+> **Note:** To skip server installation and maintenance, see the <a href="/gitkraken-desktop/serverless/">Serverless option</a>.

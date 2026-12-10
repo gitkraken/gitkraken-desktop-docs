@@ -1,27 +1,37 @@
 ---
 title: Fork GitHub Repositories from GitKraken Desktop
-description: Learn how to fork public or private GitHub repositories directly from GitKraken Desktop and manage them as remotes.
+description: "Fork a GitHub or GitHub Enterprise Server repository from GitKraken Desktop, or add an existing fork, and use it as a remote for pull requests."
+post_date: "2022-04-22 21:13:28"
+post_excerpt: "Fork a GitHub or GitHub Enterprise Server repository from GitKraken Desktop, or add an existing fork, and use it as a remote for pull requests."
 product: GitKraken Desktop
 feature: Fork
 content_type: how-to
 audience: developer
 plan_required: all
 os_support: [Windows, macOS, Linux]
-git_hosts: [GitHub]
-integrations: [GitHub]
-hosted_variant: cloud
+git_hosts: [GitHub, GitHub Enterprise Server]
+integrations: [GitHub, GitHub Enterprise Server]
+hosted_variant: both
 status: GA
 last_verified: 2026-12
 llms_include: true
 tags: [fork, github, remotes, repositories, integration]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-working-with-repositories"
+    nav_label: "Fork GitHub Repos"
+    nav_order: 60
+    nav_parent: "desktop-working-with-repositories"
+    page_type: "content"
+    card_icon: "git-fork"
+    card_color: "amber"
+    card_description: "Fork GitHub repositories and add them as remotes"
+    rank_math_description: "Fork a GitHub or GitHub Enterprise Server repository from GitKraken Desktop, or add an existing fork, and use it as a remote for pull requests."
 ---
 <kbd>Last updated: December 2026</kbd>
 
-Use this page to fork GitHub or GitHub Enterprise Server repositories from GitKraken Desktop and add the fork as a remote without leaving the app. Forking is useful when you need your own copy of a repository to contribute changes, open pull requests, or maintain a separate version of a project.
-
-With the [GitHub integration](/gitkraken-desktop/github-gitkraken-desktop/) or [GitHub Enterprise Server integration](/gitkraken-desktop/github-enterprise/), you can fork repositories directly from GitKraken Desktop.
+With the [GitHub integration](/gitkraken-desktop/github-gitkraken-desktop/) or [GitHub Enterprise Server integration](/gitkraken-desktop/github-enterprise/), you can fork repositories directly from GitKraken Desktop and add the fork as a remote.
 
 ## Requirements and limits
 

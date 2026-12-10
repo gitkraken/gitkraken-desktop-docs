@@ -1,6 +1,8 @@
 ---
 title: Review and Undo AI Coding Agent Changes in GitKraken Desktop
-description: See exactly what an AI coding agent changed in your Git repository and safely undo it in GitKraken Desktop with discard, reset, or revert.
+description: "See what an AI coding agent changed in your Git repository and undo it in GitKraken Desktop with discard, reset, or revert."
+post_date: "2026-11-02 14:52:18"
+post_excerpt: "See what an AI coding agent changed in your Git repository and undo it in GitKraken Desktop with discard, reset, or revert."
 product: GitKraken Desktop
 feature: Review and Undo Agent Changes
 content_type: how-to
@@ -16,10 +18,20 @@ llms_include: true
 tags: [agents, coding-agents, ai, review, undo, revert, reset, discard, diff, worktrees]
 taxonomy:
     category: gitkraken-desktop
+custom_fields:
+    nav_category: "desktop-agent-workflows"
+    nav_label: "Review and Undo Agent Changes"
+    nav_order: 20
+    nav_parent: "desktop-agent-workflows"
+    page_type: "content"
+    card_icon: "git-compare"
+    card_color: "purple"
+    card_description: "See what an agent changed and undo it"
+    rank_math_description: "See what an AI coding agent changed in your Git repository and undo it in GitKraken Desktop with discard, reset, or revert."
 ---
 <kbd>Last updated: November 2026</kbd>
 
-Use this page to see exactly what an AI coding agent changed in your repository and to undo those changes safely if something went wrong. It works with any agent that edits files in a Git repository. GitKraken Desktop reads the changes from Git, so it does not matter which agent made them.
+When an AI coding agent edits your repository, GitKraken Desktop shows what it changed and lets you discard, reset, or revert the work you do not want. GitKraken Desktop reads the changes from Git, so this works with any agent that edits files in a Git repository.
 
 ## Requirements and limits
 
@@ -28,9 +40,7 @@ Use this page to see exactly what an AI coding agent changed in your repository 
 - Limits: Git does not record whether a person or an agent wrote a change, so give each agent its own session or branch.
 - Limits: AI summaries require a [paid GitKraken subscription](https://www.gitkraken.com/pricing?source=help_center&product=gitkraken). Reviewing diffs and undoing changes do not.
 
-<div class='callout callout--warning'>
-  <p>Discarding changes and hard resets remove work from the worktree you have open, including uncommitted changes that are not the agent's. Review the diff first.</p>
-</div>
+> **Warning:** Discarding changes and hard resets remove work from the worktree you have open, including uncommitted changes that are not the agent's. Review the diff first.
 
 ***
 
@@ -147,9 +157,7 @@ If the agent committed work you have not pushed, reset its branch to the last go
    - **Mixed** keeps the changes in your working directory, unstaged.
    - **Hard** removes the agent's commits and every uncommitted change in the worktree.
 
-<div class='callout callout--warning'>
-  <p><strong>Hard</strong> also deletes uncommitted changes in that worktree that the agent did not make. If you might want to keep any part of the work, start with <strong>Soft</strong> or <strong>Mixed</strong>.</p>
-</div>
+> **Warning:** **Hard** also deletes uncommitted changes in that worktree that the agent did not make. If you might want to keep any part of the work, start with <strong>Soft</strong> or <strong>Mixed</strong>.
 
 See [How to reset commits](/gitkraken-desktop/commits/#resetting-commits) for more on reset types.
 
