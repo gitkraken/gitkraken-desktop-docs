@@ -241,7 +241,7 @@ If the page is inaccessible, contact your GitKraken administrator for internal d
   - Arm64: Ubuntu 22.04+ LTS or Debian 12+
 - `.rpm`:
   - x64: RHEL 8+ or Fedora 39+
-  - Arm64: RHEL 9+ or Fedora 39+
+  - Arm64: RHEL 10+ or Fedora 39+
 
 **Install Commands:**
 
