@@ -55,9 +55,9 @@ GitKraken On-Premise Serverless, also called GitKraken Stand-Alone, is the editi
 
 1. Get the GitKraken Serverless installer for your operating system from your GitKraken administrator.
 2. Install the application:
-   - **Windows**: Double-click the `.exe` file and follow the setup prompts.
+   - **Windows**: Double-click the `.exe` file. GitKraken Serverless installs and starts automatically.
    - **macOS**: Open the DMG and drag the GitKraken icon to your Applications folder.
-   - **Linux (.deb)**: Run `dpkg -i gitkraken-amd64.deb`.
+   - **Linux (.deb)**: Run `sudo dpkg -i gitkraken-amd64.deb` (on Arm64, use `gitkraken-aarch64.deb`).
 3. At first launch, load your `.dat` license file when prompted. If you do not have the file, contact your GitKraken administrator.
 
 If your license expires, replace the `.dat` file in one of the supported directories or click the license text in the bottom-left corner of the app and select **Update License**.
@@ -206,7 +206,7 @@ Your GitKraken administrator provides the GitKraken Serverless installer for you
 
 **System Requirements:** Windows 10+
 
-**Install:** Double-click the `.exe` file and follow the setup instructions.
+**Install:** Double-click the `.exe` file. GitKraken Serverless installs and starts automatically.
 
 **Data Location:**
 - `C:\Users\{user}\AppData\Roaming`
@@ -243,9 +243,11 @@ Your GitKraken administrator provides the GitKraken Serverless installer for you
 
 **Install Commands:**
 
+These commands use the x64 file names. On Arm64, the files are `gitkraken-aarch64.deb`, `gitkraken-aarch64.tar.gz`, and `gitkraken-aarch64.rpm`.
+
 `.deb`
 ```
-dpkg -i gitkraken-amd64.deb
+sudo dpkg -i gitkraken-amd64.deb
 ```
 
 `.tar.gz`
