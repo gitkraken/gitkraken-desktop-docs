@@ -51,7 +51,7 @@ A Workspace in GitKraken Desktop groups repositories so you can run multi-reposi
 ## Quick Start
 
 
-**To open the Workspaces view:** Click the **Repo Management** folder icon in the tab bar, or press <kbd>Ctrl + Alt + O</kbd> (Windows/Linux) or <kbd>Cmd + Option + O</kbd> (Mac).
+**To open the Workspaces view:** Click the **Repo Management** folder icon in the tab bar, or press <kbd>Ctrl/⌘ + Alt/⌥ + O</kbd>.
 
 **To create a Cloud Workspace:**
 1. Click **+ New Workspace** and select **Cloud Workspace**.
@@ -84,7 +84,7 @@ Workspaces are in the Repo Management tab.
 To open the Repo Management tab, do one of the following:
 
 - Click the **Repo Management** folder icon in the tab bar.
-- Press <kbd>Ctrl + Alt + O</kbd> (Windows/Linux) or <kbd>Cmd + Option + O</kbd> (Mac).
+- Press <kbd>Ctrl/⌘ + Alt/⌥ + O</kbd>.
 
 <figure>
   <img src="/wp-content/uploads/open-workspaces-2025@2x.png" 
@@ -116,7 +116,9 @@ Cloud Workspaces are available from any machine, and you can share them with sel
 1. Click <button class="button button--success button--ui button--nolink">+ New Workspace</button>.
 2. Select **Cloud Workspace**.
 3. Name your Workspace and select the hosting service.
-4. Choose repositories to add.
+4. Choose repositories to add. For Azure DevOps, first select how to add them:
+   - **Sync with a single Azure project** (the default): select the project, and the Workspace adds and syncs all of its repositories.
+   - **Manually select Azure repos**: select repositories from one or more Azure projects.
 5. (Optional) Add an icon and description, and share the Workspace with teams or users.
 
 <figure>
@@ -246,7 +248,7 @@ To create a Local Workspace:
   </figcaption>
 </figure>
 
-To automatically add all repositories in a selected folder, enable the <strong>Sync with local directory</strong> option.
+To automatically add all repositories in a selected folder, select the <strong>Sync with local directory</strong> checkbox.
 
 ### How to run multi-repository actions in a Local Workspace
 
