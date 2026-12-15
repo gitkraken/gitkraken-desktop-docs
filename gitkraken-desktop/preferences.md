@@ -77,7 +77,7 @@ The **Search settings** box in the GitKraken Desktop Preferences sidebar finds a
 Press <kbd>Ctrl/⌘ + F</kbd> to go back to the **Search settings** box from elsewhere in Preferences. Press <kbd>Esc</kbd> to clear the search and bring back the tab list. Press <kbd>Esc</kbd> again to close Preferences.
 
 <figure>
-  <img src='/wp-content/uploads/gkd-preferences-search.png' class="help-center-img img-bordered" alt="GitKraken Desktop Preferences with dark mode typed in the Search settings box and the matching settings listed under their tabs in the sidebar.">
+  <img src='/wp-content/uploads/gkd-preferences-search-01-v2@2x.png' class="help-center-img img-bordered" alt="GitKraken Desktop Preferences with dark mode typed in the Search settings box and the matching settings listed under their tabs in the sidebar.">
   <figcaption style="text-align: center; color: #888">Search results grouped by tab, with Theme under UI Customization as the closest match.</figcaption>
 </figure>
 
