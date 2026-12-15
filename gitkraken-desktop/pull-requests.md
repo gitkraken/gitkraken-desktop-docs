@@ -129,7 +129,7 @@ GitKraken Desktop shows a pull request's place in its stack in GitHub Pull Reque
 
 In GitHub Pull Request View, the header shows the pull request's position in the stack, such as **3/3**. Use the arrows next to it to move to the previous or next pull request in the stack, including merged and closed ones.
 
-Above **Merge Pull Request**, GitKraken Desktop lists each pull request in the stack down to the base branch, with a status for each one: **Ready**, **Not ready**, **Draft**, **Merged**, **Closed**, or **Blocked downstack**. Click another pull request in the list to open it. The arrows and the list open a pull request only after GitKraken Desktop has loaded it.
+While the pull request is open, GitKraken Desktop lists the pull requests in the stack above the merge button. The list runs down to the base branch and shows a status for each pull request: **Ready**, **Not ready**, **Draft**, **Merged**, **Closed**, or **Blocked downstack**. Click another pull request in the list to open it. The arrows and the list open a pull request only after GitKraken Desktop has loaded it.
 
 <figure>
   <img src='/wp-content/uploads/gkd-stacked-pr-view-01-v2@2x.png' 

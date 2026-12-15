@@ -35,7 +35,7 @@ Find quick answers to common GitKraken Desktop questions about coding agents and
 
 | Topic | Current answer |
 |-------|----------------|
-| Supported Linux distributions | Ubuntu 20.04+ LTS, Debian 12+, RHEL 8+, Fedora 39+ |
+| Supported Linux distributions | Ubuntu 20.04+ LTS, Debian 12+, RHEL 8+, and Fedora 39+ on x64; Ubuntu 22.04+ LTS, Debian 12+, RHEL 9+, and Fedora 39+ on Arm64 |
 | Multiple accounts | Supported with a paid license by using Profiles |
 | Windows SSH agent | Pageant is the supported SSH agent on Windows |
 | Subscription shows Community | Make sure you are signed in with the email address associated with your subscription |
@@ -95,11 +95,9 @@ Yes. GitKraken Desktop integrates with [Azure DevOps](/gitkraken-desktop/azure-d
 For more information, see [SSH and HTTPS authentication](/gitkraken-desktop/authentication/).
 
 ### What Linux distributions are supported?
-GitKraken Desktop supports:
-- Ubuntu 20.04+ LTS
-- Debian 12+
-- RHEL 8+
-- Fedora 39+
+GitKraken Desktop supports these Linux distributions:
+- x64: Ubuntu 20.04+ LTS, Debian 12+, RHEL 8+, and Fedora 39+
+- Arm64: Ubuntu 22.04+ LTS, Debian 12+, RHEL 9+, and Fedora 39+
 
 Other distributions may work but are not officially supported.
 

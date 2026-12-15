@@ -72,7 +72,7 @@ The **Search settings** box in the GitKraken Desktop Preferences sidebar finds a
 
 1. Open Preferences from the gear icon in the top-right corner. The **Search settings** box has focus when Preferences opens.
 2. Type what you're looking for. The sidebar lists the matching settings under their tabs, closest match first.
-3. Click a result, or move to it with the arrow keys and press <kbd>Enter</kbd>. GitKraken Desktop opens the setting's tab, scrolls to the setting, and highlights it.
+3. Click a result, or move to it with the arrow keys and press <kbd>Enter</kbd>. GitKraken Desktop opens the setting's tab, scrolls to the setting, and highlights it. For an integration, such as GitHub, it opens the **Integrations** tab with that integration selected.
 
 Press <kbd>Ctrl/⌘ + F</kbd> to go back to the **Search settings** box from elsewhere in Preferences. Press <kbd>Esc</kbd> to clear the search and bring back the tab list. Press <kbd>Esc</kbd> again to close Preferences.
 

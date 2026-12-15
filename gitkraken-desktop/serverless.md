@@ -236,8 +236,12 @@ If the page is inaccessible, contact your GitKraken administrator for internal d
 #### Linux (.deb, .rpm, .tar.gz)
 
 **System Requirements:**
-- `.deb`: Ubuntu 20.04+ LTS, Debian 12+
-- `.rpm`: RHEL 8+, Fedora 39+
+- `.deb`:
+  - x64: Ubuntu 20.04+ LTS or Debian 12+
+  - Arm64: Ubuntu 22.04+ LTS or Debian 12+
+- `.rpm`:
+  - x64: RHEL 8+ or Fedora 39+
+  - Arm64: RHEL 9+ or Fedora 39+
 
 **Install Commands:**
 

@@ -34,8 +34,12 @@ Download GitKraken Desktop for Windows 10+, macOS 13+ on Intel or Apple Silicon,
 
 - Windows: Windows 10+
 - macOS: macOS 13+ on Intel and Apple Silicon
-- Linux `.deb`: Ubuntu 20.04+ LTS or Debian 12+
-- Linux `.rpm`: RHEL 8+ or Fedora 39+
+- Linux `.deb`:
+  - x64: Ubuntu 20.04+ LTS or Debian 12+
+  - Arm64: Ubuntu 22.04+ LTS or Debian 12+
+- Linux `.rpm`:
+  - x64: RHEL 8+ or Fedora 39+
+  - Arm64: RHEL 9+ or Fedora 39+
 - Linux support note: Other distributions may work but are not officially supported
 - Advanced features note: Git command-line tools are optional for basic use, but recommended for features such as the terminal, experimental tools, or Git LFS
 - Coding agent note: Coding agent CLIs such as Claude Code, Codex CLI, Copilot CLI, Gemini CLI, and OpenCode are installed separately from GitKraken Desktop. In on-premises environments, availability depends on what your organization allows and can reach
@@ -139,10 +143,14 @@ or using the shorthand:
 ## How to install GitKraken Desktop on Linux
 
 **System requirements:**
-- **.deb**: Ubuntu 20.04+ LTS or Debian 12+
-- **.rpm**: RHEL 8+ or Fedora 39+
+- **.deb**:
+  - x64: Ubuntu 20.04+ LTS or Debian 12+
+  - Arm64: Ubuntu 22.04+ LTS or Debian 12+
+- **.rpm**:
+  - x64: RHEL 8+ or Fedora 39+
+  - Arm64: RHEL 9+ or Fedora 39+
 
-> **Note:** GitKraken Desktop officially supports Ubuntu 20.04+ LTS, Debian 12+, RHEL 8+, and Fedora 39+. It may run on other distributions, but compatibility is not guaranteed.
+> **Note:** On x64, GitKraken Desktop officially supports Ubuntu 20.04+ LTS, Debian 12+, RHEL 8+, and Fedora 39+. On Arm64, it officially supports Ubuntu 22.04+ LTS, Debian 12+, RHEL 9+, and Fedora 39+. It may run on other distributions, but compatibility is not guaranteed.
 
 <div class='embed-container embed-container--16-9'>
     <iframe width="560" height="315" src="https://www.youtube.com/embed/Cx4aQzlMSw4?ecver=1" frameborder="0" allowfullscreen></iframe>
