@@ -110,7 +110,7 @@ GitKraken Desktop shows the [Gravatar](https://gravatar.com/) linked to the emai
 ### Can I use GitKraken on multiple computers?
 Yes. Subscriptions are linked to your email address, not a specific machine.
 
-### Why can’t I see remotes under the integration drop-down?
+### Why are some remotes missing from the integration drop-down?
 The drop-down shows only forks. Use the [URL option](/gitkraken-desktop/pushing-and-pulling/#how-to-add-a-remote) to add other remotes.
 
 ### How do I push a local project to GitHub or other remotes?
@@ -145,7 +145,7 @@ Fix common launch, authentication, connection, and display problems.
 ### Why am I getting a repo compatibility error? 
 Close other tools, such as IDEs, then relaunch GitKraken Desktop. Run `git status` to check for uncommitted changes. You can also try switching branches or cloning the repository to a new directory.
 
-### Why won’t GitKraken launch on Linux?
+### Why does GitKraken fail to launch on Linux?
 Launch GitKraken Desktop from a terminal to check for missing dependencies. See the [installation guide](/gitkraken-desktop/how-to-install/).
 
 ### Why does my subscription show COMMUNITY?  
@@ -156,16 +156,16 @@ Make sure you are signed in with the email address associated with your subscrip
   <figcaption style="text-align: center; color: #888;">Check your account and sign out from the profile menu.</figcaption>
 </figure>
 
-### Why isn’t GitKraken authenticating my SSH key?
+### Why is GitKraken not authenticating my SSH key?
 - Confirm remote URLs start with `ssh://` or `{user}@{host}:{repo}`.
 - On Windows, GitKraken Desktop supports only the Pageant SSH agent. [Download Pageant](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html).
 - For Bitbucket Cloud, confirm SSH remotes use `ssh.bitbucket.org`. Bitbucket stops accepting SSH connections to `bitbucket.org` on November 12, 2026. See [how to move SSH remotes to ssh.bitbucket.org](/gitkraken-desktop/bitbucket/).
 
-### Why can’t GitKraken access my GitHub remote?
+### Why does GitKraken fail to access my GitHub remote?
 - Confirm that GitKraken Desktop is [authorized in your GitHub application settings](https://github.com/settings/applications).
 - Organization access may require approval from an organization owner. [Request organization access](https://github.com/settings/connections/applications/a7557949433b7d282a76).
 
-### Why can’t GitKraken connect to the internet (firewall or proxy)?
+### Why does GitKraken fail to connect to the internet (firewall or proxy)?
 - GitKraken Desktop works with most firewalls, but some proxy auto-config (PAC) files or proxy settings need manual configuration.
 - Use `http.proxy` or `remote.<name>.proxy` in Git config. See [Authentication](/gitkraken-desktop/authentication/).
 
@@ -188,7 +188,7 @@ In the repository's **Encoding** preference, set the encoding to `UTF-8` or choo
 4. Reproduce the issue.
 5. Find the logs in the new `logs` folder.
 
-### I can't select repo folders on Ubuntu 20.04 or prior versions. How do I fix this?
+### I cannot select repo folders on Ubuntu 20.04 or earlier. How do I fix this?
 This is a known issue. To work around it, start GitKraken Desktop with:
 ```bash
 gitkraken --xdg-portal-required-version=3
