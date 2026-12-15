@@ -53,11 +53,11 @@ GitKraken On-Premise Serverless, also called GitKraken Stand-Alone, is the editi
 ## Quick Start
 
 
-1. Download the GitKraken Serverless installer for your operating system from the [downloads page](https://www.gitkraken.com/download-on-premise-serverless).
+1. Get the GitKraken Serverless installer for your operating system from your GitKraken administrator.
 2. Install the application:
    - **Windows**: Double-click the `.exe` file and follow the setup prompts.
    - **macOS**: Open the DMG and drag the GitKraken icon to your Applications folder.
-   - **Linux (.deb)**: Run `wget https://release.gitkraken.com/linux-standalone/gitkraken-amd64.deb && dpkg -i gitkraken-amd64.deb`.
+   - **Linux (.deb)**: Run `dpkg -i gitkraken-amd64.deb`.
 3. At first launch, load your `.dat` license file when prompted. If you do not have the file, contact your GitKraken administrator.
 
 If your license expires, replace the `.dat` file in one of the supported directories or click the license text in the bottom-left corner of the app and select **Update License**.
@@ -187,7 +187,7 @@ The cloud-hosted counterparts of these services (GitHub.com, GitLab.com, Bitbuck
 To install GitKraken Serverless:
 
 <ol>
-<li><a href="https://www.gitkraken.com/download-on-premise-serverless" target=_blank>Download GitKraken Serverless</a></li>
+<li>Get the GitKraken Serverless installer</li>
 <li>Install GitKraken Serverless</li>
 <li>Load your <code>.dat</code> license file</li>
 </ol>
@@ -196,9 +196,7 @@ To install GitKraken Serverless:
 
 ### How to download GitKraken Serverless
 
-Download the client for your operating system from the <a href="https://www.gitkraken.com/download-on-premise-serverless" target=_blank>downloads page</a>.
-
-If the page is inaccessible, contact your GitKraken administrator for internal distribution options.
+Your GitKraken administrator provides the GitKraken Serverless installer for your operating system.
 
 ---
 
@@ -208,7 +206,7 @@ If the page is inaccessible, contact your GitKraken administrator for internal d
 
 **System Requirements:** Windows 10+
 
-**Install:** Double-click the downloaded `.exe` file and follow the setup instructions.
+**Install:** Double-click the `.exe` file and follow the setup instructions.
 
 **Data Location:**
 - `C:\Users\{user}\AppData\Roaming`
@@ -247,19 +245,16 @@ If the page is inaccessible, contact your GitKraken administrator for internal d
 
 `.deb`
 ```
-wget https://release.gitkraken.com/linux-standalone/gitkraken-amd64.deb
 dpkg -i gitkraken-amd64.deb
 ```
 
 `.tar.gz`
 ```
-wget https://release.gitkraken.com/linux-standalone/gitkraken-amd64.tar.gz
 tar -xvzf gitkraken-amd64.tar.gz
 ```
 
 `.rpm`
 ```
-wget https://release.gitkraken.com/linux-standalone/gitkraken-amd64.rpm
 sudo dnf install ./gitkraken-amd64.rpm
 ```
 

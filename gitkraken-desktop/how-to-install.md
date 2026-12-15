@@ -152,7 +152,7 @@ or using the shorthand:
 
 > **Note:** Other distributions may work, but they are not officially supported.
 
-The commands below download the x64 packages. On Arm64, download `gitkraken-aarch64.deb`, `gitkraken-aarch64.rpm`, or `gitkraken-aarch64.tar.gz` from `https://api.gitkraken.dev/releases/production/linux/arm64/active/` instead. Then use that file name in the install command.
+The commands below download the x64 packages. On Arm64, download the Arm64 package from the [GitKraken download page](https://www.gitkraken.com/download) instead. Then use that file name in the install command.
 
 <div class='embed-container embed-container--16-9'>
     <iframe width="560" height="315" src="https://www.youtube.com/embed/Cx4aQzlMSw4?ecver=1" frameborder="0" allowfullscreen></iframe>
