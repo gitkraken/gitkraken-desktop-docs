@@ -35,7 +35,7 @@ Find quick answers to common GitKraken Desktop questions about coding agents and
 
 | Topic | Current answer |
 |-------|----------------|
-| Supported Linux distributions | Ubuntu 18.04 LTS+, RHEL 8+, Fedora 39+ |
+| Supported Linux distributions | Ubuntu 20.04+ LTS, Debian 12+, RHEL 8+, Fedora 39+ |
 | Multiple accounts | Supported with a paid license by using Profiles |
 | Windows SSH agent | Pageant is the supported SSH agent on Windows |
 | Subscription shows Community | Make sure you are signed in with the email address associated with your subscription |
@@ -96,7 +96,8 @@ For more information, see [SSH and HTTPS authentication](/gitkraken-desktop/auth
 
 ### What Linux distributions are supported?
 GitKraken Desktop supports:
-- Ubuntu 18.04 LTS+
+- Ubuntu 20.04+ LTS
+- Debian 12+
 - RHEL 8+
 - Fedora 39+
 

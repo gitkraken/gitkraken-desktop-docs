@@ -13,7 +13,7 @@ git_hosts: [n/a]
 integrations: []
 hosted_variant: self-hosted
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [serverless, on-premise, offline, setup, enterprise]
 taxonomy:
@@ -29,7 +29,7 @@ custom_fields:
     card_description: "Install and license the stand-alone edition"
     rank_math_description: "Install GitKraken On-Premise Serverless on Windows, macOS, or Linux and activate it with a .dat license file in offline or tightly controlled environments."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 GitKraken On-Premise Serverless, also called GitKraken Stand-Alone, is the edition of GitKraken Desktop for teams that work in offline or tightly controlled environments. You install it without a server or an account, and you activate it by loading a `.dat` license file at first launch.
 
@@ -63,7 +63,7 @@ GitKraken On-Premise Serverless, also called GitKraken Stand-Alone, is the editi
 If your license expires, replace the `.dat` file in one of the supported directories or click the license text in the bottom-left corner of the app and select **Update License**.
 
 <figure class='figure center'>
-  <img alt="Example view of GitKraken Serverless in use" src="/wp-content/uploads/serverless-example-2025@2x.png" class="help-center-img img-bordered">
+  <img alt="GitKraken Serverless with a repository open in the Commit Graph, and the license text and SERVERLESS badge in the footer." src="/wp-content/uploads/serverless-example-2025@2x.png" class="help-center-img img-bordered">
   <figcaption style="text-align: center; color: #888;">Example view of GitKraken Serverless in use.</figcaption>
 </figure>
 
@@ -215,7 +215,7 @@ If the page is inaccessible, contact your GitKraken administrator for internal d
 - `%APPDATA%\.gitkraken` (for older versions)
 
 <figure class='figure center'>
-  <img alt="Prompt to load license file after install" src="/wp-content/uploads/license.png" class="help-center-img img-bordered">
+  <img alt="The Enterprise License dialog says this copy of GitKraken is unlicensed and offers Add License and Quit GitKraken buttons." src="/wp-content/uploads/license.png" class="help-center-img img-bordered">
   <figcaption style="text-align: center; color: #888;">Prompt to load license file after install.</figcaption>
 </figure>
 
@@ -236,7 +236,7 @@ If the page is inaccessible, contact your GitKraken administrator for internal d
 #### Linux (.deb, .rpm, .tar.gz)
 
 **System Requirements:**
-- `.deb`: Ubuntu 18.04+ LTS, Debian 10+
+- `.deb`: Ubuntu 20.04+ LTS, Debian 12+
 - `.rpm`: RHEL 8+, Fedora 39+
 
 **Install Commands:**
@@ -259,7 +259,7 @@ wget https://release.gitkraken.com/linux-standalone/gitkraken-amd64.rpm
 sudo dnf install ./gitkraken-amd64.rpm
 ```
 
-**Note:** For older distros, use `yum` if `dnf` is not available.
+> **Note:** For older distributions, use `yum` if `dnf` is not available.
 
 **Data Location:** `/home/{user}/.gitkraken` (or `~/.gitkraken`)
 
@@ -269,10 +269,10 @@ sudo dnf install ./gitkraken-amd64.rpm
 
 At first launch, GitKraken Serverless prompts you to load the `.dat` license file.
 
-If you do not have the file, contact your GitKraken admin. Admins can retrieve it from app.gitkraken.com. For older accounts or help locating the file, <a href="https://help.gitkraken.com/gitkraken-desktop/contact-support/">contact support</a>.
+If you do not have the file, contact your GitKraken administrator. Administrators can get it from app.gitkraken.com. For older accounts or help locating the file, <a href="https://help.gitkraken.com/gitkraken-desktop/contact-support/">contact support</a>.
 
 <figure class='figure center'>
-  <img alt="GitKraken Serverless ready after license activation" src="/wp-content/uploads/serverless-2025@2x.png" class="help-center-img img-bordered">
+  <img alt="The GitKraken Serverless New Tab with Repositories and Workspaces options, and the license text in the footer." src="/wp-content/uploads/serverless-2025@2x.png" class="help-center-img img-bordered">
   <figcaption style="text-align: center; color: #888;">GitKraken Serverless ready after license activation.</figcaption>
 </figure>
 
@@ -305,6 +305,6 @@ If your license expires, do one of the following:
 - In GitKraken Serverless, click the license text in the bottom-left corner and select <kbd>Update License</kbd>.
 
 <figure class='figure center'>
-  <img alt="Update your license manually from the client footer" src="/wp-content/uploads/serverless-license-2025@2x.png" class="help-center-img img-bordered">
+  <img alt="The Serverless License dialog, opened from the license text in the footer, shows the licensee, number of users, expiry date, and an Update License button." src="/wp-content/uploads/serverless-license-2025@2x.png" class="help-center-img img-bordered">
   <figcaption style="text-align: center; color: #888;">Update your license manually from the client footer.</figcaption>
 </figure>

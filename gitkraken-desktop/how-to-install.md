@@ -34,7 +34,7 @@ Download GitKraken Desktop for Windows 10+, macOS 13+ on Intel or Apple Silicon,
 
 - Windows: Windows 10+
 - macOS: macOS 13+ on Intel and Apple Silicon
-- Linux `.deb`: Ubuntu 18.04+ LTS or Debian 10+
+- Linux `.deb`: Ubuntu 20.04+ LTS or Debian 12+
 - Linux `.rpm`: RHEL 8+ or Fedora 39+
 - Linux support note: Other distributions may work but are not officially supported
 - Advanced features note: Git command-line tools are optional for basic use, but recommended for features such as the terminal, experimental tools, or Git LFS
@@ -61,17 +61,15 @@ No Git command-line tools are required for basic use. For advanced features like
 
 ## How to install GitKraken Desktop on each platform
 
-There are three simple steps to get started with GitKraken Desktop:
+Installing GitKraken Desktop takes 3 steps:
 
 1. [Download GitKraken Desktop](https://gitkraken.com/download?product=gitkraken&source=help_center)
 2. Install GitKraken Desktop
 3. Launch and start using GitKraken Desktop
 
-No Git command-line tools are required. Once you run the installer, you can open the app and start working with your repositories.
+No Git command-line tools are required for basic use. After you run the installer, you can open the app and start working with your repositories.
 
 If you want to use advanced features such as the terminal, experimental tools, or Git LFS, we recommend you [download Git from git-scm.com](https://git-scm.com/). If you want to use coding agents, install the coding agent CLI separately from GitKraken Desktop.
-
-Below are platform-specific installation instructions and system requirements.
 
 > **Note:** Looking for <em>GitKraken On-Premise Self-Hosted</em> installation instructions? Please begin with our <a href="/gitkraken-desktop/system-requirements/">On-Premise System Requirements</a> page.
 
@@ -89,7 +87,7 @@ Below are platform-specific installation instructions and system requirements.
 
 ### How to run the Windows installer
 
-Double-click the downloaded executable file. A splash screen will appear while GitKraken Desktop is installed. The application will automatically start when installation completes.
+Double-click the downloaded executable file. A splash screen appears while GitKraken Desktop installs. The app starts automatically when installation completes.
 
 ### Where GitKraken Desktop stores data on Windows
 
@@ -141,10 +139,10 @@ or using the shorthand:
 ## How to install GitKraken Desktop on Linux
 
 **System requirements:**
-- **.deb**: Ubuntu 18.04+ LTS or Debian 10+
+- **.deb**: Ubuntu 20.04+ LTS or Debian 12+
 - **.rpm**: RHEL 8+ or Fedora 39+
 
-> **Warning:** Note 📝 - GitKraken Desktop officially supports Ubuntu 18.04+ LTS, RHEL 8+, and Fedora 39+. While it may run on other distributions, compatibility is not guaranteed.
+> **Note:** GitKraken Desktop officially supports Ubuntu 20.04+ LTS, Debian 12+, RHEL 8+, and Fedora 39+. It may run on other distributions, but compatibility is not guaranteed.
 
 <div class='embed-container embed-container--16-9'>
     <iframe width="560" height="315" src="https://www.youtube.com/embed/Cx4aQzlMSw4?ecver=1" frameborder="0" allowfullscreen></iframe>
@@ -165,7 +163,7 @@ sudo dnf install ./gitkraken-amd64.rpm
 ```
 Or [download the .rpm installation package](https://gitkraken.com/download/linux-rpm?product=gitkraken&source=help_center).
 
-> For older distributions without `dnf`, use `yum` instead.
+> **Note:** For older distributions without `dnf`, use `yum` instead.
 
 ### How to install the .tar.gz archive
 ```bash
