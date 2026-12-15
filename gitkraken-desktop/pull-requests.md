@@ -127,7 +127,9 @@ If you change the target branch, GitKraken Desktop clears the stacking option. I
 
 GitKraken Desktop shows a pull request's place in its stack in GitHub Pull Request View, the Commit Panel, the graph, and the Left Panel, so you can move between related pull requests.
 
-In GitHub Pull Request View, the header shows the pull request's position in the stack, such as **3/3**. Use the arrows next to it to move between the open pull requests in the stack. Above **Merge Pull Request**, GitKraken Desktop lists each pull request in the stack down to the base branch, with a status for each one: **Ready**, **Not ready**, **Draft**, **Merged**, **Closed**, or **Blocked downstack**.
+In GitHub Pull Request View, the header shows the pull request's position in the stack, such as **3/3**. Use the arrows next to it to move to the previous or next pull request in the stack, including merged and closed ones.
+
+While the pull request is still open, its merge section lists the pull requests in the stack. The list runs down to the base branch and shows a status for each pull request: **Ready**, **Not ready**, **Draft**, **Merged**, **Closed**, or **Blocked downstack**. Click another pull request in the list to open it. You can select an arrow or a pull request in the list only after GitKraken Desktop finishes loading the pull request it opens.
 
 <figure>
   <img src='/wp-content/uploads/gkd-stacked-pr-view-01-v2@2x.png' 
@@ -138,7 +140,7 @@ In GitHub Pull Request View, the header shows the pull request's position in the
 
 When you select a commit that has a stacked pull request, the Commit Panel shows the stack position, such as **1/2**, next to the pull request. Hover over the position to see every pull request in the stack, its status, and its branch, down to the base branch of the stack:
 
-- Click an open pull request to open it in GitHub Pull Request View.
+- Click a pull request, including a merged or closed one, to open it in GitHub Pull Request View.
 - Click a branch to select it in the graph.
 - Double-click a branch to check it out.
 

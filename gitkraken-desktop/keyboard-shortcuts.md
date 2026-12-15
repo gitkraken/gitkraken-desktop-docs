@@ -13,7 +13,7 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [keyboard-shortcuts, shortcuts, navigation, command-palette, tabs]
 taxonomy:
@@ -29,7 +29,7 @@ custom_fields:
     card_description: "Shortcuts for macOS, Windows and Linux"
     rank_math_description: "Keyboard shortcuts for GitKraken Desktop on macOS, Windows, and Linux for staging, committing, navigating the Commit Graph, and managing tabs and terminal tabs."
 ---
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Use these keyboard shortcuts to work in GitKraken Desktop on macOS, Windows, and Linux without leaving the keyboard. They cover staging, committing, navigating the Commit Graph, opening the Command Palette, managing tabs, toggling interface panels, and opening the terminal.
 
@@ -321,7 +321,12 @@ Use these keyboard shortcuts to work in GitKraken Desktop on macOS, Windows, and
             <td><kbd>Ctrl</kbd><kbd>K</kbd></td>
         </tr>
         <tr>
-            <td>Focus the search bar</td>
+            <td>Search the open text file or diff, Preferences, the keyboard shortcuts list, or Repository Management</td>
+            <td><kbd>&#8984;</kbd><kbd>F</kbd></td>
+            <td><kbd>Ctrl</kbd><kbd>F</kbd></td>
+        </tr>
+        <tr>
+            <td>Search commits (with no file or file history open)</td>
             <td><kbd>&#8984;</kbd><kbd>F</kbd></td>
             <td><kbd>Ctrl</kbd><kbd>F</kbd></td>
         </tr>
@@ -332,6 +337,11 @@ Use these keyboard shortcuts to work in GitKraken Desktop on macOS, Windows, and
         </tr>
         <tr>
             <td>Close the current panel (if one is open)</td>
+            <td><kbd>Esc</kbd></td>
+            <td><kbd>Esc</kbd></td>
+        </tr>
+        <tr>
+            <td>Clear the Preferences settings search, or close Preferences when the search is empty</td>
             <td><kbd>Esc</kbd></td>
             <td><kbd>Esc</kbd></td>
         </tr>

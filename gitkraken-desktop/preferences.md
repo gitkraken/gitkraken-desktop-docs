@@ -37,6 +37,7 @@ Preferences in GitKraken Desktop hold app-wide, profile-specific, and repository
 
 - Scope: Preferences overview for app-wide, profile-specific, and repository-specific settings
 - Access point: Gear icon in the top-right corner of GitKraken Desktop
+- Search: **Search settings** box in the Preferences sidebar
 - Profile behavior: Preferences are stored per profile, so switching profiles changes integrations and UI configuration
 - Repo-specific settings: Some settings apply only to the currently open repository
 - Plan-gated sections: Organization settings, GitKraken AI, and some notification controls depend on plan level
@@ -45,7 +46,6 @@ Preferences in GitKraken Desktop hold app-wide, profile-specific, and repository
 ***
 
 ## Quick Start
-
 
 - **General**: Set auto-fetch intervals, conflict detection behavior, Commit Graph limits, tab retention, and the Git executable GitKraken Desktop uses.
 - **Profiles**: Create and switch between profiles to separate Git identities, integrations, and tab sets.
@@ -62,6 +62,23 @@ Each profile has its own preferences, so switching profiles switches integration
 <figure>
   <img src="/wp-content/uploads/preferences@2x.png" class="help-center-img img-bordered" alt="GitKraken Desktop window with the gear icon that opens Preferences highlighted.">
   <figcaption style="text-align:center; color:#888">Access Preferences from the gear icon in the top right corner</figcaption>
+</figure>
+
+***
+
+## How to search Preferences
+
+The **Search settings** box in the GitKraken Desktop Preferences sidebar finds a setting by its name, its description, or a related word.
+
+1. Open Preferences from the gear icon in the top-right corner. The **Search settings** box has focus when Preferences opens.
+2. Type what you're looking for. The sidebar lists the matching settings under their tabs, closest match first.
+3. Click a result, or move to it with the arrow keys and press <kbd>Enter</kbd>. GitKraken Desktop opens the setting's tab, scrolls to the setting, and highlights it. For an integration, such as GitHub, it opens the **Integrations** tab with that integration selected.
+
+Press <kbd>Ctrl/⌘ + F</kbd> to go back to the **Search settings** box from elsewhere in Preferences. Press <kbd>Esc</kbd> to clear the search and bring back the tab list. Press <kbd>Esc</kbd> again to close Preferences.
+
+<figure>
+  <img src='/wp-content/uploads/gkd-preferences-search-01-v3@2x.png' class="help-center-img img-bordered" alt="GitKraken Desktop Preferences with dark mode typed in the Search settings box and the matching settings listed under their tabs in the sidebar.">
+  <figcaption style="text-align: center; color: #888">Search results grouped by tab, with Theme under UI Customization as the closest match.</figcaption>
 </figure>
 
 ***
@@ -145,11 +162,11 @@ Configure your preferred editors, terminals, coding agent commands, and diff/mer
 - **External Merge Tool**: [View supported tools](/gitkraken-desktop/branching-and-merging/#how-to-use-an-external-merge-tool)
 - **External Diff Tool**: [View supported tools](/gitkraken-desktop/diff/#how-to-use-external-diff-tools)
 - **External Editor**: Choose from VS Code, Atom, Sublime, IntelliJ, or custom path
-- **External Terminal**: The terminal that opens from <kbd>File > Open External Terminal</kbd> or <kbd>Alt</kbd>/<kbd>Option</kbd> + <kbd>T</kbd>. For a custom terminal, set **Terminal Executable** and **Terminal Arguments**
+- **External Terminal**: The terminal that opens from <kbd>File > Open External Terminal</kbd> or <kbd>Alt/⌥ + T</kbd>. For a custom terminal, set **Terminal Executable** and **Terminal Arguments**.
 - **Coding Agent**: Configure custom commands or arguments used when GitKraken Desktop starts a coding agent session. GitKraken Desktop detects the supported coding agent CLIs installed on your machine, such as Claude Code, Codex CLI, Copilot CLI, Cursor CLI, Gemini CLI, and OpenCode. You choose the coding agent for a session in the **Start an Agent Session** modal. In on-premises environments, available options depend on what your organization allows and can reach. See [Coding Agents in GitKraken Desktop](/gitkraken-desktop/agents/).
 - **Agent Status Integrations**: Install, reinstall, or uninstall the plugins that let Claude Code, Codex CLI, Copilot CLI, and OpenCode report live session status in the Agents view. See [How to manage agent status plugins and hooks](/gitkraken-desktop/agents/#how-to-manage-agent-status-plugins-and-hooks).
 
-> **Warning:** **macOS Note:** Use the executable file, not the .app, when selecting a custom editor.
+> **Warning:** On macOS, select the executable file, not the .app, when you choose a custom editor.
 
 ***
 

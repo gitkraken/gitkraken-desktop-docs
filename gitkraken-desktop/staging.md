@@ -13,7 +13,7 @@ git_hosts: [generic]
 integrations: []
 hosted_variant: both
 status: GA
-last_verified: 2026-11
+last_verified: 2026-12
 llms_include: true
 tags: [staging, unstage, gitignore, wip, diff]
 taxonomy:
@@ -30,7 +30,7 @@ custom_fields:
     rank_math_description: "In GitKraken Desktop, stage or unstage whole files or single lines, discard changes, and add ignore rules to the root-level .gitignore file."
 ---
 
-<kbd>Last updated: November 2026</kbd>
+<kbd>Last updated: December 2026</kbd>
 
 Stage, unstage, discard, and ignore files in GitKraken Desktop from the Commit Panel, and work with single lines or hunks in the diff view. Select the `//WIP` node in the Commit Graph to open the Commit Panel with your uncommitted changes.
 
@@ -40,7 +40,7 @@ Stage, unstage, discard, and ignore files in GitKraken Desktop from the Commit P
 - Starting point: Select the `//WIP` node to work with current uncommitted changes
 - Line-level actions: Stage, unstage, and discard selected lines or hunks from the diff view
 - Ignore behavior: GitKraken Desktop writes ignore rules to the root-level `.gitignore`
-- Ignore limitation: GitKraken Desktop does not read nested `.gitignore` files
+- Nested `.gitignore` files: their rules still apply, so untracked files they match do not appear in Unstaged Files
 - Tracked-file behavior: **Ignore and Stop Tracking** removes the file from the Git index in addition to adding the ignore rule
 
 | Action | Scope | Where to do it | Notes |
@@ -170,7 +170,7 @@ You can choose to:
 
 GitKraken Desktop adds the rule to the `.gitignore` file at the root of your repository.
 
-> **Note:** GitKraken Desktop uses only the root-level <code>.gitignore</code> file. It does not read nested <code>.gitignore</code> files.
+> **Note:** Rules in nested <code>.gitignore</code> files still apply: untracked files they match do not appear in Unstaged Files.
 
 ### How to ignore previously tracked files
 
