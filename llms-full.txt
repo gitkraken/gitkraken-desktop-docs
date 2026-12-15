@@ -2,7 +2,7 @@
 
 > Official documentation for GitKraken Desktop, a visual Git client for Windows, macOS, and Linux. Developers use it for everyday Git work and to run coding agents such as Claude Code and Codex CLI, each on its own branch and worktree, so agent changes can be reviewed and undone with the same Git tools they use for their own work.
 
-Generated: 2026-12-10
+Generated: 2026-12-15
 
 ---
 
@@ -80,8 +80,12 @@ Download GitKraken Desktop for Windows 10+, macOS 13+ on Intel or Apple Silicon,
 
 - Windows: Windows 10+
 - macOS: macOS 13+ on Intel and Apple Silicon
-- Linux `.deb`: Ubuntu 18.04+ LTS or Debian 10+
-- Linux `.rpm`: RHEL 8+ or Fedora 39+
+- Linux `.deb`:
+  - x64: Ubuntu 20.04+ LTS or Debian 12+
+  - Arm64: Ubuntu 22.04+ LTS or Debian 12+
+- Linux `.rpm`:
+  - x64: RHEL 8+ or Fedora 39+
+  - Arm64: RHEL 10+ or Fedora 39+
 - Linux support note: Other distributions may work but are not officially supported
 - Advanced features note: Git command-line tools are optional for basic use, but recommended for features such as the terminal, experimental tools, or Git LFS
 - Coding agent note: Coding agent CLIs such as Claude Code, Codex CLI, Copilot CLI, Gemini CLI, and OpenCode are installed separately from GitKraken Desktop. In on-premises environments, availability depends on what your organization allows and can reach
@@ -106,17 +110,15 @@ No Git command-line tools are required for basic use. For advanced features like
 
 ## How to install GitKraken Desktop on each platform
 
-There are three simple steps to get started with GitKraken Desktop:
+Installing GitKraken Desktop takes 3 steps:
 
 1. [Download GitKraken Desktop](https://gitkraken.com/download?product=gitkraken&source=help_center)
 2. Install GitKraken Desktop
 3. Launch and start using GitKraken Desktop
 
-No Git command-line tools are required. Once you run the installer, you can open the app and start working with your repositories.
+No Git command-line tools are required for basic use. After you run the installer, you can open the app and start working with your repositories.
 
 If you want to use advanced features such as the terminal, experimental tools, or Git LFS, we recommend you [download Git from git-scm.com](https://git-scm.com/). If you want to use coding agents, install the coding agent CLI separately from GitKraken Desktop.
-
-Below are platform-specific installation instructions and system requirements.
 
 > **Note:** Looking for *GitKraken On-Premise Self-Hosted* installation instructions? Please begin with our [On-Premise System Requirements](/gitkraken-desktop/system-requirements/) page.
 
@@ -132,7 +134,7 @@ Below are platform-specific installation instructions and system requirements.
 
 ### How to run the Windows installer
 
-Double-click the downloaded executable file. A splash screen will appear while GitKraken Desktop is installed. The application will automatically start when installation completes.
+Double-click the downloaded executable file. A splash screen appears while GitKraken Desktop installs. The app starts automatically when installation completes.
 
 ### Where GitKraken Desktop stores data on Windows
 
@@ -179,10 +181,14 @@ or using the shorthand:
 ## How to install GitKraken Desktop on Linux
 
 **System requirements:**
-- **.deb**: Ubuntu 18.04+ LTS or Debian 10+
-- **.rpm**: RHEL 8+ or Fedora 39+
+- **.deb**:
+  - x64: Ubuntu 20.04+ LTS or Debian 12+
+  - Arm64: Ubuntu 22.04+ LTS or Debian 12+
+- **.rpm**:
+  - x64: RHEL 8+ or Fedora 39+
+  - Arm64: RHEL 10+ or Fedora 39+
 
-> **Warning:** Note 📝 - GitKraken Desktop officially supports Ubuntu 18.04+ LTS, RHEL 8+, and Fedora 39+. While it may run on other distributions, compatibility is not guaranteed.
+> **Note:** On x64, GitKraken Desktop officially supports Ubuntu 20.04+ LTS, Debian 12+, RHEL 8+, and Fedora 39+. On Arm64, it officially supports Ubuntu 22.04+ LTS, Debian 12+, RHEL 10+, and Fedora 39+. It may run on other distributions, but compatibility is not guaranteed.
 
     <iframe width="560" height="315" src="https://www.youtube.com/embed/Cx4aQzlMSw4?ecver=1" frameborder="0" allowfullscreen></iframe>
 
@@ -201,7 +207,7 @@ sudo dnf install ./gitkraken-amd64.rpm
 ```
 Or [download the .rpm installation package](https://gitkraken.com/download/linux-rpm?product=gitkraken&source=help_center).
 
-> For older distributions without `dnf`, use `yum` instead.
+> **Note:** For older distributions without `dnf`, use `yum` instead.
 
 ### How to install the .tar.gz archive
 ```bash
@@ -263,7 +269,7 @@ Find quick answers to common GitKraken Desktop questions about coding agents and
 
 | Topic | Current answer |
 |-------|----------------|
-| Supported Linux distributions | Ubuntu 18.04 LTS+, RHEL 8+, Fedora 39+ |
+| Supported Linux distributions | Ubuntu 20.04+ LTS, Debian 12+, RHEL 8+, and Fedora 39+ on x64; Ubuntu 22.04+ LTS, Debian 12+, RHEL 10+, and Fedora 39+ on Arm64 |
 | Multiple accounts | Supported with a paid license by using Profiles |
 | Windows SSH agent | Pageant is the supported SSH agent on Windows |
 | Subscription shows Community | Make sure you are signed in with the email address associated with your subscription |
@@ -323,10 +329,9 @@ Yes. GitKraken Desktop integrates with [Azure DevOps](/gitkraken-desktop/azure-d
 For more information, see [SSH and HTTPS authentication](/gitkraken-desktop/authentication/).
 
 ### What Linux distributions are supported?
-GitKraken Desktop supports:
-- Ubuntu 18.04 LTS+
-- RHEL 8+
-- Fedora 39+
+GitKraken Desktop supports these Linux distributions:
+- x64: Ubuntu 20.04+ LTS, Debian 12+, RHEL 8+, and Fedora 39+
+- Arm64: Ubuntu 22.04+ LTS, Debian 12+, RHEL 10+, and Fedora 39+
 
 Other distributions may work but are not officially supported.
 
@@ -1056,7 +1061,7 @@ GitKraken Desktop detects installed IDEs and lists each one as a separate **Open
 URL: https://help.gitkraken.com/gitkraken-desktop/keyboard-shortcuts/
 Description: Keyboard shortcuts for GitKraken Desktop on macOS, Windows, and Linux for staging, committing, navigating the Commit Graph, and managing tabs and terminal tabs.
 
-Last updated: November 2026
+Last updated: December 2026
 
 Use these keyboard shortcuts to work in GitKraken Desktop on macOS, Windows, and Linux without leaving the keyboard. They cover staging, committing, navigating the Commit Graph, opening the Command Palette, managing tabs, toggling interface panels, and opening the terminal.
 
@@ -1356,7 +1361,7 @@ Use these keyboard shortcuts to work in GitKraken Desktop on macOS, Windows, and
             <td><kbd>Ctrl</kbd><kbd>K</kbd></td>
         </tr>
         <tr>
-            <td>Focus the search bar</td>
+            <td>Search the open text file or diff, the Preferences settings, the keyboard shortcuts list, or Repository Management; with no file or file history open, search commits</td>
             <td><kbd>&#8984;</kbd><kbd>F</kbd></td>
             <td><kbd>Ctrl</kbd><kbd>F</kbd></td>
         </tr>
@@ -1367,6 +1372,11 @@ Use these keyboard shortcuts to work in GitKraken Desktop on macOS, Windows, and
         </tr>
         <tr>
             <td>Close the current panel (if one is open)</td>
+            <td><kbd>Esc</kbd></td>
+            <td><kbd>Esc</kbd></td>
+        </tr>
+        <tr>
+            <td>Clear the Preferences settings search, or close Preferences when the search is empty</td>
             <td><kbd>Esc</kbd></td>
             <td><kbd>Esc</kbd></td>
         </tr>
@@ -1483,6 +1493,7 @@ Preferences in GitKraken Desktop hold app-wide, profile-specific, and repository
 
 - Scope: Preferences overview for app-wide, profile-specific, and repository-specific settings
 - Access point: Gear icon in the top-right corner of GitKraken Desktop
+- Search: **Search settings** box in the Preferences sidebar
 - Profile behavior: Preferences are stored per profile, so switching profiles changes integrations and UI configuration
 - Repo-specific settings: Some settings apply only to the currently open repository
 - Plan-gated sections: Organization settings, GitKraken AI, and some notification controls depend on plan level
@@ -1505,6 +1516,20 @@ Preferences in GitKraken Desktop hold app-wide, profile-specific, and repository
 Each profile has its own preferences, so switching profiles switches integrations and UI options to that profile's configuration.
 
 Access Preferences from the gear icon in the top right corner
+
+***
+
+## How to search Preferences
+
+The **Search settings** box in the GitKraken Desktop Preferences sidebar finds a setting by its name, its description, or a related word.
+
+1. Open Preferences from the gear icon in the top-right corner. The **Search settings** box has focus when Preferences opens.
+2. Type what you're looking for. The sidebar lists the matching settings under their tabs, closest match first.
+3. Click a result, or move to it with the arrow keys and press <kbd>Enter</kbd>. GitKraken Desktop opens the setting's tab, scrolls to the setting, and highlights it. For an integration, such as GitHub, it opens the **Integrations** tab with that integration selected.
+
+Press <kbd>Ctrl/⌘ + F</kbd> to go back to the **Search settings** box from elsewhere in Preferences. Press <kbd>Esc</kbd> to clear the search and bring back the tab list. Press <kbd>Esc</kbd> again to close Preferences.
+
+Search results grouped by tab, with Theme under UI Customization as the closest match.
 
 ***
 
@@ -1587,11 +1612,11 @@ Configure your preferred editors, terminals, coding agent commands, and diff/mer
 - **External Merge Tool**: [View supported tools](/gitkraken-desktop/branching-and-merging/#how-to-use-an-external-merge-tool)
 - **External Diff Tool**: [View supported tools](/gitkraken-desktop/diff/#how-to-use-external-diff-tools)
 - **External Editor**: Choose from VS Code, Atom, Sublime, IntelliJ, or custom path
-- **External Terminal**: The terminal that opens from <kbd>File > Open External Terminal</kbd> or <kbd>Alt</kbd>/<kbd>Option</kbd> + <kbd>T</kbd>. For a custom terminal, set **Terminal Executable** and **Terminal Arguments**
+- **External Terminal**: The terminal that opens from <kbd>File > Open External Terminal</kbd> or <kbd>Alt/⌥ + T</kbd>. For a custom terminal, set **Terminal Executable** and **Terminal Arguments**.
 - **Coding Agent**: Configure custom commands or arguments used when GitKraken Desktop starts a coding agent session. GitKraken Desktop detects the supported coding agent CLIs installed on your machine, such as Claude Code, Codex CLI, Copilot CLI, Cursor CLI, Gemini CLI, and OpenCode. You choose the coding agent for a session in the **Start an Agent Session** modal. In on-premises environments, available options depend on what your organization allows and can reach. See [Coding Agents in GitKraken Desktop](/gitkraken-desktop/agents/).
 - **Agent Status Integrations**: Install, reinstall, or uninstall the plugins that let Claude Code, Codex CLI, Copilot CLI, and OpenCode report live session status in the Agents view. See [How to manage agent status plugins and hooks](/gitkraken-desktop/agents/#how-to-manage-agent-status-plugins-and-hooks).
 
-> **Warning:** **macOS Note:** Use the executable file, not the .app, when selecting a custom editor.
+> **Warning:** On macOS, select the executable file, not the .app, when you choose a custom editor.
 
 ***
 
@@ -3155,7 +3180,7 @@ Stage, squash, stash, search and undo commits in GitKraken Desktop.
 URL: https://help.gitkraken.com/gitkraken-desktop/staging/
 Description: In GitKraken Desktop, stage or unstage whole files or single lines, discard changes, and add ignore rules to the root-level .gitignore file.
 
-Last updated: November 2026
+Last updated: December 2026
 
 Stage, unstage, discard, and ignore files in GitKraken Desktop from the Commit Panel, and work with single lines or hunks in the diff view. Select the `//WIP` node in the Commit Graph to open the Commit Panel with your uncommitted changes.
 
@@ -3165,7 +3190,7 @@ Stage, unstage, discard, and ignore files in GitKraken Desktop from the Commit P
 - Starting point: Select the `//WIP` node to work with current uncommitted changes
 - Line-level actions: Stage, unstage, and discard selected lines or hunks from the diff view
 - Ignore behavior: GitKraken Desktop writes ignore rules to the root-level `.gitignore`
-- Ignore limitation: GitKraken Desktop does not read nested `.gitignore` files
+- Nested `.gitignore` files: their rules still apply, so untracked files they match do not appear in Unstaged Files
 - Tracked-file behavior: **Ignore and Stop Tracking** removes the file from the Git index in addition to adding the ignore rule
 
 | Action | Scope | Where to do it | Notes |
@@ -3270,7 +3295,7 @@ You can choose to:
 
 GitKraken Desktop adds the rule to the `.gitignore` file at the root of your repository.
 
-> **Note:** GitKraken Desktop uses only the root-level <code>.gitignore</code> file. It does not read nested <code>.gitignore</code> files.
+> **Note:** Rules in nested <code>.gitignore</code> files still apply: untracked files they match do not appear in Unstaged Files.
 
 ### How to ignore previously tracked files
 
@@ -5171,13 +5196,15 @@ Add a new pull request to an existing stack
 
 GitKraken Desktop shows a pull request's place in its stack in GitHub Pull Request View, the Commit Panel, the graph, and the Left Panel, so you can move between related pull requests.
 
-In GitHub Pull Request View, the header shows the pull request's position in the stack, such as **3/3**. Use the arrows next to it to move between the open pull requests in the stack. Above **Merge Pull Request**, GitKraken Desktop lists each pull request in the stack down to the base branch, with a status for each one: **Ready**, **Not ready**, **Draft**, **Merged**, **Closed**, or **Blocked downstack**.
+In GitHub Pull Request View, the header shows the pull request's position in the stack, such as **3/3**. Use the arrows next to it to move to the previous or next pull request in the stack, including merged and closed ones.
+
+While the pull request is open, GitKraken Desktop lists the pull requests in the stack above the merge button. The list runs down to the base branch and shows a status for each pull request: **Ready**, **Not ready**, **Draft**, **Merged**, **Closed**, or **Blocked downstack**. Click another pull request in the list to open it. The arrows and the list open a pull request only after GitKraken Desktop has loaded it.
 
 View and navigate a pull request stack in GitHub Pull Request View
 
 When you select a commit that has a stacked pull request, the Commit Panel shows the stack position, such as **1/2**, next to the pull request. Hover over the position to see every pull request in the stack, its status, and its branch, down to the base branch of the stack:
 
-- Click an open pull request to open it in GitHub Pull Request View.
+- Click a pull request, including a merged or closed one, to open it in GitHub Pull Request View.
 - Click a branch to select it in the graph.
 - Double-click a branch to check it out.
 
@@ -6421,7 +6448,7 @@ A Workspace in GitKraken Desktop groups repositories so you can run multi-reposi
 
 ## Quick Start
 
-**To open the Workspaces view:** Click the **Repo Management** folder icon in the tab bar, or press <kbd>Ctrl + Alt + O</kbd> (Windows/Linux) or <kbd>Cmd + Option + O</kbd> (Mac).
+**To open the Workspaces view:** Click the **Repo Management** folder icon in the tab bar, or press <kbd>Ctrl/⌘ + Alt/⌥ + O</kbd>.
 
 **To create a Cloud Workspace:**
 1. Click **+ New Workspace** and select **Cloud Workspace**.
@@ -6447,7 +6474,7 @@ Group your repos into a Workspace
 To open the Repo Management tab, do one of the following:
 
 - Click the **Repo Management** folder icon in the tab bar.
-- Press <kbd>Ctrl + Alt + O</kbd> (Windows/Linux) or <kbd>Cmd + Option + O</kbd> (Mac).
+- Press <kbd>Ctrl/⌘ + Alt/⌥ + O</kbd>.
 
 Opening Workspaces from the Repo Management tab
 
@@ -6470,7 +6497,9 @@ Watch the overview:
 1. Click <button class="button button--success button--ui button--nolink">+ New Workspace</button>.
 2. Select **Cloud Workspace**.
 3. Name your Workspace and select the hosting service.
-4. Choose repositories to add.
+4. Choose repositories to add. For Azure DevOps, first select how to add them:
+   - **Sync with a single Azure project** (the default): select the project, and the Workspace adds and syncs all of its repositories.
+   - **Manually select Azure repos**: select repositories from one or more Azure projects.
 5. (Optional) Add an icon and description, and share the Workspace with teams or users.
 
 Add a new Cloud Workspace
@@ -6556,7 +6585,7 @@ To create a Local Workspace:
 
 Creating a Local Workspace in GitKraken Desktop
 
-To automatically add all repositories in a selected folder, enable the **Sync with local directory** option.
+To automatically add all repositories in a selected folder, select the **Sync with local directory** checkbox.
 
 ### How to run multi-repository actions in a Local Workspace
 
@@ -11993,7 +12022,7 @@ Use the License tab to upload a new license file.
 URL: https://help.gitkraken.com/gitkraken-desktop/serverless/
 Description: Install GitKraken On-Premise Serverless on Windows, macOS, or Linux and activate it with a .dat license file in offline or tightly controlled environments.
 
-Last updated: November 2026
+Last updated: December 2026
 
 GitKraken On-Premise Serverless, also called GitKraken Stand-Alone, is the edition of GitKraken Desktop for teams that work in offline or tightly controlled environments. You install it without a server or an account, and you activate it by loading a `.dat` license file at first launch.
 
@@ -12191,8 +12220,12 @@ Prompt to load license file after install.
 #### Linux (.deb, .rpm, .tar.gz)
 
 **System Requirements:**
-- `.deb`: Ubuntu 18.04+ LTS, Debian 10+
-- `.rpm`: RHEL 8+, Fedora 39+
+- `.deb`:
+  - x64: Ubuntu 20.04+ LTS or Debian 12+
+  - Arm64: Ubuntu 22.04+ LTS or Debian 12+
+- `.rpm`:
+  - x64: RHEL 8+ or Fedora 39+
+  - Arm64: RHEL 10+ or Fedora 39+
 
 **Install Commands:**
 
@@ -12214,7 +12247,7 @@ wget https://release.gitkraken.com/linux-standalone/gitkraken-amd64.rpm
 sudo dnf install ./gitkraken-amd64.rpm
 ```
 
-**Note:** For older distros, use `yum` if `dnf` is not available.
+> **Note:** For older distributions, use `yum` if `dnf` is not available.
 
 **Data Location:** `/home/{user}/.gitkraken` (or `~/.gitkraken`)
 
@@ -12224,7 +12257,7 @@ sudo dnf install ./gitkraken-amd64.rpm
 
 At first launch, GitKraken Serverless prompts you to load the `.dat` license file.
 
-If you do not have the file, contact your GitKraken admin. Admins can retrieve it from app.gitkraken.com. For older accounts or help locating the file, [contact support](https://help.gitkraken.com/gitkraken-desktop/contact-support/).
+If you do not have the file, contact your GitKraken administrator. Administrators can get it from app.gitkraken.com. For older accounts or help locating the file, [contact support](https://help.gitkraken.com/gitkraken-desktop/contact-support/).
 
 GitKraken Serverless ready after license activation.
 
@@ -12781,6 +12814,37 @@ This release notes page tracks what's new and changing in the current version of
 [Download Current Version Now](https://www.gitkraken.com/download?product=gitkraken&source=help_center)
 
 Check out our [GitKraken Roadmap](https://www.gitkraken.com/git-client/roadmap?product=gitkraken&source=help_center) to see what we’re working on.
+
+***
+
+## Version 12.8.0
+
+<kbd>Tuesday, December 15th, 2026</kbd>
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/4AGe4J05lbY?rel=0&vq=hd1080" frameborder="0" allowfullscreen></iframe>
+
+_"'Twas the night before Gitmas, and not a repo was stalling."_
+
+### New ✨
+ - Preferences now has a search box at the top of the sidebar. Type what you're looking for, such as a setting's name, words from its description, or everyday terms like "dark mode", and the sidebar lists the matching settings under their tabs, best matches first. Choosing a result opens its tab, scrolls to the setting, and highlights it. Press Ctrl/⌘ + F to focus the search box, use the arrow keys and Enter to open a result, and press Escape to clear the search.
+
+### Improvements 🙌
+ - Updated Electron to v44.11.4 (macOS 12 is no longer supported).
+ - A pull with nothing to bring in now shows one message, "Already up to date.", instead of also saying it pulled successfully. A push with nothing to send now shows "Everything up-to-date" instead of "Pushed Successfully".
+ - Repositories with linked worktrees are faster to open, switch between, and come back to. GitKraken Desktop now checks for changes only in the worktrees where files changed. On Windows and macOS, it also keeps watching them while you work in another repository's tab. Running `git status` in one worktree no longer makes the others reload the worktree list.
+ - Repositories with many submodules are much faster, especially on Windows. In a repository with 40 submodules, switching back to the GitKraken Desktop window went from about 3.3 seconds to almost instant, and editing a file in one submodule from about 3 seconds to 0.2 seconds. Files a submodule ignores, such as its build output, no longer trigger a refresh.
+ - Repositories that use Git LFS are faster, especially those with many LFS files:
+   - Opening or reopening a repository, or another of its worktrees, no longer waits for LFS setup unless its hooks or settings are missing.
+   - Selecting a commit for the first time is much faster. With about 3,000 LFS files, it went from about 2.4 seconds to under 0.1 seconds.
+   - With *View all files* on, LFS files in a large repository's commit are marked faster. With about 69,000 files, it went from about 0.9 seconds to under 0.4 seconds.
+ - In large repositories with many branches, Conflict Prevention no longer slows down refreshes or switching between repository tabs, which can save several seconds each time.
+ - In repositories with Git's built-in file system monitor turned on (`core.fsmonitor=true`, common on Windows), GitKraken Desktop no longer refreshes in the background while you're idle.
+
+### Bug Fixes 🐛
+ - When *Discard changes* on a file fails, GitKraken Desktop now shows an error with Git's reason, such as a leftover `index.lock` file or a file another program has open. Before, the confirmation closed and nothing else happened.
+ - Cloud Workspaces set to *Sync with a single Azure project* list the project's repositories again, and the repository count in the *Repository Management* tab now matches.
+ - A repository with a merge in progress started by `git merge -m` (merge with a custom message) now opens. Before, GitKraken Desktop could not open it.
+ - When a commit is not made, because you cancelled the GPG passphrase prompt or the commit failed (for example, a pre-commit hook rejected it), your staged files now stay on screen. Before, GitKraken Desktop switched to the last commit as if the commit had gone through.
 
 ***
 
