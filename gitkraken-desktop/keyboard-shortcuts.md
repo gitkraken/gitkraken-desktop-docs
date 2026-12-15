@@ -321,7 +321,12 @@ Use these keyboard shortcuts to work in GitKraken Desktop on macOS, Windows, and
             <td><kbd>Ctrl</kbd><kbd>K</kbd></td>
         </tr>
         <tr>
-            <td>Search the open text file or diff, the Preferences settings, the keyboard shortcuts list, or Repository Management; with no file or file history open, search commits</td>
+            <td>Search the open text file or diff, Preferences, the keyboard shortcuts list, or Repository Management</td>
+            <td><kbd>&#8984;</kbd><kbd>F</kbd></td>
+            <td><kbd>Ctrl</kbd><kbd>F</kbd></td>
+        </tr>
+        <tr>
+            <td>Search commits (with no file or file history open)</td>
             <td><kbd>&#8984;</kbd><kbd>F</kbd></td>
             <td><kbd>Ctrl</kbd><kbd>F</kbd></td>
         </tr>

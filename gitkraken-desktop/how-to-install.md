@@ -150,7 +150,9 @@ or using the shorthand:
   - x64: RHEL 8+ or Fedora 39+
   - Arm64: RHEL 10+ or Fedora 39+
 
-> **Note:** On x64, GitKraken Desktop officially supports Ubuntu 20.04+ LTS, Debian 12+, RHEL 8+, and Fedora 39+. On Arm64, it officially supports Ubuntu 22.04+ LTS, Debian 12+, RHEL 10+, and Fedora 39+. It may run on other distributions, but compatibility is not guaranteed.
+> **Note:** Other distributions may work, but they are not officially supported.
+
+The commands below download the x64 packages. On Arm64, download `gitkraken-aarch64.deb`, `gitkraken-aarch64.rpm`, or `gitkraken-aarch64.tar.gz` from `https://api.gitkraken.dev/releases/production/linux/arm64/active/` instead. Then use that file name in the install command.
 
 <div class='embed-container embed-container--16-9'>
     <iframe width="560" height="315" src="https://www.youtube.com/embed/Cx4aQzlMSw4?ecver=1" frameborder="0" allowfullscreen></iframe>
